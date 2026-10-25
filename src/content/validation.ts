@@ -1,5 +1,5 @@
 import { validerEnigme } from "../engine/enigme";
-import { normaliser } from "../engine/matching";
+import { normaliser, textesInterditsNom } from "../engine/matching";
 import { validerListe } from "../engine/nomsPropres";
 import type { Brique, Enigme, ListeNomsPropres } from "../engine/types";
 import { controlerEnchainement, formaterEnchainement } from "./enchainement";
@@ -215,7 +215,7 @@ export function validerContenuNoms(liste: ListeNomsPropres): Probleme[] {
       ajouterA(`nom ${i + 1}, brique ${p.position}`)(p.niveau, `${p.message} [${chaine}]`, p.regle);
     }
     nom.briques.forEach((brique, k) => {
-      controlerMots(brique, [nom.reponse, ...(nom.variantes ?? []).filter((v) => !(nom.surnoms ?? []).includes(v)), ...(nom.partielles ?? [])], [], ajouterA(`nom ${i + 1}, brique ${k + 1}`), "noms");
+      controlerMots(brique, textesInterditsNom(nom.reponse, (nom.variantes ?? []).filter((v) => !(nom.surnoms ?? []).includes(v)), nom.partielles), [], ajouterA(`nom ${i + 1}, brique ${k + 1}`), "noms");
     });
   });
   return problemes;

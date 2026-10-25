@@ -116,3 +116,25 @@ export function briqueDeMemeFamille(reponse: string, briques: readonly string[])
       .some((mb) => motsReponse.some((mr) => memeFamille(mr, mb))),
   );
 }
+
+function distance(a: string, b: string): number {
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...new Array<number>(b.length).fill(0)]);
+  for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+  return d[a.length][b.length];
+}
+
+/**
+ * Textes interdits comme briques pour un nom propre : la référence est le nom MARQUÉ à deviner (`reponse`).
+ * Une variante n'interdit que ses mots qui sont une autre graphie d'un mot de la réponse (« Brueghel » pour
+ * « Bruegel »), pas les mots en plus (le prénom « Antoine » d'« Antoine de Saint-Exupéry » reste utilisable
+ * quand la réponse marquée est « Saint-Exupéry »).
+ */
+export function textesInterditsNom(reponse: string, variantes: readonly string[] = [], partielles: readonly string[] = []): string[] {
+  const mots = (t: string) => normaliser(t).split(" ").filter(Boolean);
+  const motsReponse = mots(reponse);
+  const memeMotQueLaReponse = (m: string) =>
+    motsReponse.some((r) => r === m || (m.length >= 4 && r.length >= 4 && (clePhonetique(m) === clePhonetique(r) || distance(m, r) <= 2)));
+  const gardes = variantes.map((v) => mots(v).filter(memeMotQueLaReponse).join(" ")).filter((v) => v !== "");
+  return [reponse, ...gardes, ...partielles];
+}

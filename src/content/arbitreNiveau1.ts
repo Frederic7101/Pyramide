@@ -1,5 +1,5 @@
 import type { Dictionnaire } from "../engine/dictionnaire";
-import { clePhonetique, normaliser } from "../engine/matching";
+import { clePhonetique, normaliser, textesInterditsNom } from "../engine/matching";
 import { estMotGrammatical } from "./enchainement";
 import { controlerBriqueJoueur } from "./validation";
 
@@ -72,7 +72,9 @@ function consonance(a: string, b: string): boolean {
 }
 
 export function analyserNiveau1(brique: string, mot: MotAJuger, contexte: ContexteNiveau1): AnalyseNiveau1 {
-  const interdits = [mot.reponse, ...(mot.variantes ?? []).filter((v) => !(mot.surnoms ?? []).includes(v))];
+  const sansSurnoms = (mot.variantes ?? []).filter((v) => !(mot.surnoms ?? []).includes(v));
+  // Noms propres : la référence est le nom marqué ; le prénom d'un nom officiel plus long reste utilisable.
+  const interdits = contexte.type === "nom" ? textesInterditsNom(mot.reponse, sansSurnoms) : [mot.reponse, ...sansSurnoms];
   const controle = controlerBriqueJoueur(brique, interdits, mot.famille ?? [], contexte.autresMots ?? [], contexte.type === "nom" ? "noms" : "enigme");
   const pisteConnue = (mot.briquesConnues ?? []).some((b) => normaliser(b) === normaliser(brique));
   const indices: Indice[] = [];

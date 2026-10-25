@@ -3,6 +3,7 @@ import type { Enigme } from "../engine/types";
 import { analyserNiveau1 } from "./arbitreNiveau1";
 import { assoc, consigneContraire, syn } from "./briques";
 import { controlerEnchainement } from "./enchainement";
+import { textesInterditsNom } from "../engine/matching";
 import { controlerBriqueJoueur, validerContenuEnigme } from "./validation";
 
 const erreurs = (texte: string, epreuve: "enigme" | "noms" = "enigme") => controlerBriqueJoueur(texte, ["chien"], [], [], epreuve).erreurs;
@@ -107,7 +108,9 @@ describe("surnoms d'un nom propre", () => {
   it("l'arbitre programmé applique la même règle", () => {
     const mot = { reponse: "Louis IX", variantes: ["Saint Louis"], surnoms: ["Saint Louis"] };
     expect(analyserNiveau1("Saint", mot, { type: "nom", precedentes: [] }).erreurs).toEqual([]);
-    expect(analyserNiveau1("Saint", { reponse: mot.reponse, variantes: mot.variantes }, { type: "nom", precedentes: [] }).erreurs).toHaveLength(1);
+    // Même sans surnom déclaré : seul le nom marqué (« Louis IX ») fait référence, « Saint » n'en fait pas partie.
+    expect(analyserNiveau1("Saint", { reponse: mot.reponse, variantes: mot.variantes }, { type: "nom", precedentes: [] }).erreurs).toEqual([]);
+    expect(analyserNiveau1("Louis", { reponse: mot.reponse, variantes: mot.variantes }, { type: "nom", precedentes: [] }).erreurs).toHaveLength(1);
   });
 });
 
@@ -115,5 +118,20 @@ describe("diminutifs", () => {
   it("un diminutif du nom reste interdit tant qu'il n'est pas déclaré comme surnom", () => {
     const interdits = ["Claude François", "Cloclo"];
     expect(controlerBriqueJoueur("Cloclo", interdits, [], [], "noms").erreurs).toHaveLength(1);
+  });
+});
+
+describe("nom marqué comme référence", () => {
+  const interdits = textesInterditsNom("Saint-Exupéry", ["Saint-Exupery", "Antoine de Saint-Exupéry", "Saint Exupéry"]);
+
+  it("le prénom d'un nom officiel plus long reste utilisable (« Antoine » pour « Saint-Exupéry »)", () => {
+    expect(controlerBriqueJoueur("Antoine", interdits, [], [], "noms").erreurs).toEqual([]);
+    expect(analyserNiveau1("Antoine", { reponse: "Saint-Exupéry", variantes: ["Antoine de Saint-Exupéry"] }, { type: "nom", precedentes: [] }).erreurs).toEqual([]);
+  });
+
+  it("les mots du nom marqué et leurs autres graphies restent interdits", () => {
+    expect(controlerBriqueJoueur("Exupéry", interdits, [], [], "noms").erreurs).toHaveLength(1);
+    expect(controlerBriqueJoueur("Exupery", interdits, [], [], "noms").erreurs).toHaveLength(1);
+    expect(textesInterditsNom("Bruegel", ["Brueghel"])).toContain("brueghel");
   });
 });
