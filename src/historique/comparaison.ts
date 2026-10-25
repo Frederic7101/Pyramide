@@ -114,3 +114,57 @@ export function comparerModeles(
   });
   return [joueur, ...lignes];
 }
+
+/** Résultat d'un modèle sur les parties terminées où il a une référence valable pour l'énigme ET la liste. */
+export interface BilanModele {
+  nom: string;
+  comparees: number;
+  moyenneJoueur: number | null;
+  moyenneModele: number | null;
+  /** Parties comparées où le joueur fait au moins aussi bien que le modèle. */
+  egaleOuMieux: number;
+}
+
+export interface BilanParModele {
+  /** Parties dont l'énigme et la liste sont terminées. */
+  terminees: number;
+  /** Parties dont la liste de noms propres n'a pas été terminée (non comparables). */
+  inachevees: number;
+  /** Parties terminées sans référence valable d'aucun modèle (contenu modifié depuis les tests, ou jamais testé). */
+  sansReference: number;
+  modeles: BilanModele[];
+}
+
+/** Bilan des parties face à chaque modèle, chacun sur les seules parties où il a une référence à jour. */
+export function bilanParModele(
+  parties: readonly Partie[],
+  referencesParModele: Record<string, Record<string, ReferenceSyno>>,
+  ordre: readonly string[] = ["Sonnet", "Opus"],
+): BilanParModele {
+  const terminees = parties.filter((p) => p.noms);
+  const moyenne = (xs: number[]) => (xs.length > 0 ? xs.reduce((a, b) => a + b, 0) / xs.length : null);
+  const modeles = ordre.map((nom): BilanModele => {
+    const refs = referencesParModele[nom] ?? {};
+    const comparees = terminees
+      .map((p) => {
+        const ce = comparerEnigme(p.enigme, refs);
+        const cn = comparerNoms(p.noms!, refs);
+        return ce.ordinateur === null || cn.ordinateur === null ? null : { joueur: ce.joueur + cn.joueur, modele: ce.ordinateur + cn.ordinateur };
+      })
+      .filter((c): c is { joueur: number; modele: number } => c !== null);
+    return {
+      nom,
+      comparees: comparees.length,
+      moyenneJoueur: moyenne(comparees.map((c) => c.joueur)),
+      moyenneModele: moyenne(comparees.map((c) => c.modele)),
+      egaleOuMieux: comparees.filter((c) => c.joueur >= c.modele).length,
+    };
+  });
+  const sansReference = terminees.filter((p) =>
+    ordre.every((nom) => {
+      const refs = referencesParModele[nom] ?? {};
+      return comparerEnigme(p.enigme, refs).ordinateur === null || comparerNoms(p.noms!, refs).ordinateur === null;
+    }),
+  ).length;
+  return { terminees: terminees.length, inachevees: parties.length - terminees.length, sansReference, modeles };
+}

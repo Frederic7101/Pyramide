@@ -3,7 +3,7 @@ import type { StockageCle } from "../arbitre/journal";
 import { ENIGMES, LISTES_NOMS_PROPRES } from "../content/index";
 import { creerEnigme, proposerSolution, repondre } from "../engine/enigme";
 import { creerNoms, repondreNom } from "../engine/nomsPropres";
-import { bilanParties, comparerEnigme, comparerModeles, comparerNoms, SCORE_MAX_ENIGME } from "./comparaison";
+import { bilanParModele, bilanParties, comparerEnigme, comparerModeles, comparerNoms, SCORE_MAX_ENIGME } from "./comparaison";
 import { empreinteEnigme, empreinteNoms } from "./empreinte";
 import { creerEnigmeDico, jouerBrique, miser, proposerSolutionDico, refuserBrique } from "../engine/enigmeDico";
 import { creerNomsDico, jouerBriqueNom } from "../engine/nomsDico";
@@ -154,5 +154,20 @@ describe("tableau des scores face aux modèles", () => {
     expect(lignes[0]).toMatchObject({ enigme: 5, noms: 4, total: 9 });
     expect(lignes[1]).toMatchObject({ enigme: null, noms: 3, total: null }); // référence périmée : pas de score d'énigme
     expect(lignes[2]).toMatchObject({ enigme: 12, noms: 3, total: 15 });
+  });
+});
+
+describe("bilan par modèle", () => {
+  it("compare chaque modèle sur ses seules parties à jour et compte les parties sans référence", () => {
+    const parties = creerParties(memoire());
+    const id = parties.commencer("facile", resumerEnigme(jouerEnigme()));
+    parties.terminer(id, resumerNoms(jouerNoms()));
+    parties.commencer("facile", resumerEnigme(jouerEnigme())); // liste non terminée
+    const refNoms: ReferenceSyno = { type: "noms", empreinte: empreinteNoms(liste), date: "2026-10-30", score: 3, trouveA: [1, 1, 2, null], reponses: [] };
+    const bilan = bilanParModele(parties.lister(), { Opus: { [enigme.id]: referenceEnigme(12), [liste.id]: refNoms }, Sonnet: {} });
+    expect(bilan).toMatchObject({ terminees: 1, inachevees: 1, sansReference: 0 });
+    expect(bilan.modeles[0]).toMatchObject({ nom: "Sonnet", comparees: 0 });
+    expect(bilan.modeles[1]).toMatchObject({ nom: "Opus", comparees: 1, moyenneJoueur: 9, moyenneModele: 15, egaleOuMieux: 0 });
+    expect(bilanParModele(parties.lister(), {}).sansReference).toBe(1);
   });
 });

@@ -1,7 +1,8 @@
-import { bilanParties, comparerEnigme, comparerModeles, comparerNoms, type Comparaison } from "../historique/comparaison";
+import { bilanParModele, comparerEnigme, comparerModeles, comparerNoms, type Comparaison } from "../historique/comparaison";
 import { roleDe, type Partie, type Parties, type Role } from "../historique/parties";
 import type { ReferenceSyno } from "../historique/reference";
 import { REFERENCES_MODELES } from "../content/referenceModeles";
+import { REFERENCE_SYNO } from "../content/referenceSyno";
 import type { EnigmeJouee, ListeJouee } from "../historique/parties";
 import { el } from "./dom";
 import { telecharger } from "./journalScreen";
@@ -58,8 +59,11 @@ export function tableauComparaison(titre: string, c: Comparaison, joueur: Detail
 }
 
 /** Tableau des scores : le joueur face à Sonnet et Opus jouant Syno à l'aveugle sur les mêmes contenus. */
+/** Références par modèle : Opus a des références sur davantage de fiches (tests plus anciens), Sonnet sur l'échantillon testé. */
+const REFERENCES_PAR_MODELE: Record<string, Record<string, ReferenceSyno>> = { ...REFERENCES_MODELES, Opus: { ...REFERENCES_MODELES.Opus, ...REFERENCE_SYNO } };
+
 export function tableauModeles(enigme: EnigmeJouee, noms: ListeJouee | null): HTMLElement {
-  const lignes = comparerModeles(enigme, noms, REFERENCES_MODELES);
+  const lignes = comparerModeles(enigme, noms, REFERENCES_PAR_MODELE);
   const val = (n: number | null) => (n === null ? "—" : String(n));
   const meilleur = Math.max(...lignes.map((l) => l.total ?? -1));
   return el(
@@ -96,19 +100,32 @@ function detailPartie(p: Partie, references: Record<string, ReferenceSyno>): HTM
   );
 }
 
-function phraseBilan(role: Role, parties: readonly Partie[], references: Record<string, ReferenceSyno>): HTMLElement {
-  const b = bilanParties(parties, references);
+function phraseBilan(role: Role, parties: readonly Partie[]): HTMLElement {
+  const b = bilanParModele(parties, REFERENCES_PAR_MODELE);
   const nom = role === "dico" ? "En Dico" : "En Syno";
-  if (b.parties === 0) return el("p", { class: "qui" }, `${nom} : aucune partie terminée.`);
-  if (b.comparees === 0) return el("p", { class: "qui" }, `${nom} : ${b.parties} partie(s), sans référence de l'ordinateur à jour pour les comparer.`);
+  const autre = role === "dico" ? "les pistes de l'ordinateur devinées par son Syno" : "Syno joué par l'ordinateur";
+  if (parties.length === 0) return el("p", { class: "qui" }, `${nom} : aucune partie.`);
+  const detail = [
+    `${b.terminees} partie(s) terminée(s)`,
+    ...(b.inachevees > 0 ? [`${b.inachevees} inachevée(s)`] : []),
+    ...(b.sansReference > 0 ? [`${b.sansReference} sans référence à jour d'aucun modèle (fiche modifiée ou jamais testée)`] : []),
+  ].join(", ");
   return el(
-    "p",
+    "div",
     {},
-    `${nom} : sur ${b.comparees} partie(s) comparable(s), ${b.moyenneJoueur!.toFixed(1)} point(s) en moyenne pour vous, ${b.moyenneOrdinateur!.toFixed(1)} pour l'ordinateur (score idéal de ses pistes devinées par son Syno). Vous faites au moins aussi bien dans ${b.egaleOuMieux} partie(s).`,
+    el("p", {}, el("b", {}, `${nom} : `), `${parties.length} partie(s) (${detail}).`),
+    ...b.modeles.map((m) =>
+      el(
+        "p",
+        { class: "qui" },
+        m.comparees === 0
+          ? `Face à ${m.nom} : aucune partie comparable pour l'instant.`
+          : `Face à ${m.nom} (${autre}), sur ${m.comparees} partie(s) comparable(s) : ${m.moyenneJoueur!.toFixed(1)} point(s) en moyenne pour vous, ${m.moyenneModele!.toFixed(1)} pour lui. Vous faites au moins aussi bien dans ${m.egaleOuMieux} partie(s).`,
+      ),
+    ),
   );
 }
 
-/** Onglet « Historique » : parties jouées en Syno et en Dico, comparées au score idéal obtenu par l'ordinateur. */
 export function montrerHistorique(racine: HTMLElement, parties: Parties, references: Record<string, ReferenceSyno>): void {
   let message = "";
 
@@ -137,9 +154,9 @@ export function montrerHistorique(racine: HTMLElement, parties: Parties, referen
         ),
       ),
       message ? el("p", { class: "message", role: "status" }, message) : "",
-      phraseBilan("syno", toutes.filter((p) => roleDe(p) === "syno"), references),
-      phraseBilan("dico", toutes.filter((p) => roleDe(p) === "dico"), references),
-      el("p", { class: "qui" }, "La comparaison porte sur les parties dont l'énigme et la liste ont une référence de l'ordinateur à jour."),
+      phraseBilan("syno", toutes.filter((p) => roleDe(p) === "syno")),
+      phraseBilan("dico", toutes.filter((p) => roleDe(p) === "dico")),
+      el("p", { class: "qui" }, "Chaque modèle est comparé sur les seules parties dont l'énigme et la liste ont une référence à jour de ce modèle."),
       toutes.length === 0 ? el("p", { class: "qui" }, "Aucune partie pour l'instant : elles s'enregistrent à la fin de chaque énigme et de chaque liste.") : "",
       ...toutes.map((p) => detailPartie(p, references)),
     );
