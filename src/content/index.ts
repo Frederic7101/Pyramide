@@ -23,6 +23,16 @@ const NIVEAUX_RECLASSES: Readonly<Record<string, Difficulte>> = {
   "e-319": "moyen",
   "e-505": "facile",
   "np-504": "difficile",
+  // Évaluations de novembre 2026 (niveau ressenti par l'utilisateur).
+  "np-326": "moyen",
+  "e-338": "moyen",
+  "np-307": "moyen",
+  "e-341": "moyen",
+  "e-536": "facile",
+  "e-510": "facile",
+  "e-519": "facile",
+  "e-524": "facile",
+  "e-538": "difficile",
 };
 const reclasser = <T extends { id: string; difficulte: Difficulte }>(contenus: readonly T[]): readonly T[] =>
   contenus.map((c) => (NIVEAUX_RECLASSES[c.id] ? { ...c, difficulte: NIVEAUX_RECLASSES[c.id] } : c));
