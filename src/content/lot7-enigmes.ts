@@ -1,0 +1,386 @@
+import type { Brique, Difficulte, Enigme, MotEnigme } from "../engine/types";
+import { assoc, contraire, inc, syn } from "./briques";
+
+/**
+ * Lot 7 : 25 énigmes de niveau moyen (e-551 à e-575) et 25 de niveau difficile (e-376 à e-400), rédigées par
+ * Claude, à relire (version 2026-11-15). Rédaction selon docs/brief-redaction.md, règles A à L comprises :
+ * un mot par brique, 1re brique synonyme, contraire ou association forte, incitation quand plusieurs mots
+ * conviennent encore, texte qui dit ce qu'on cherche.
+ */
+const VERSION = "2026-11-15";
+
+function m(rang: number, reponse: string, briques: Brique[], options: { variantes?: string[]; famille?: string[]; mise?: number } = {}): MotEnigme {
+  const { mise = briques.length, ...reste } = options;
+  return { rang, reponse, mise, briques, ...reste };
+}
+
+const fabrique =
+  (difficulte: Difficulte) =>
+  (id: string, titre: string, texte: string, solution: string, solutionVariantes: string[], mots: MotEnigme[]): Enigme => ({
+    id,
+    version: VERSION,
+    difficulte,
+    titre,
+    texte,
+    solution,
+    solutionVariantes,
+    mots,
+  });
+const moyen = fabrique("moyen");
+const difficile = fabrique("difficile");
+
+export const LOT7_ENIGMES_MOYEN: Enigme[] = [
+  moyen("e-551", "Jouet des airs", "Sur la {1}, l'enfant tient la {2} ; porté par le {3}, le losange de {4} danse au-dessus des {5}.", "le cerf-volant", ["cerf-volant", "cerf volant", "un cerf-volant"], [
+    m(1, "plage", [assoc("sable", "voisin"), assoc("parasol")], { famille: ["plagiste"] }),
+    m(2, "ficelle", [syn("cordelette"), assoc("baguette")], { famille: ["ficeler"] }),
+    m(3, "vent", [syn("brise"), assoc("girouette")], { famille: ["venteux", "venter", "éventail"] }),
+    m(4, "toile", [syn("tissu"), assoc("araignée")], { famille: ["toilette", "entoiler"] }),
+    m(5, "dunes", [assoc("Pilat", "exemple"), assoc("désert")], { variantes: ["dune"] }),
+  ]),
+  moyen("e-552", "Vaisseau de pierre", "Sous la {1} gothique, la {2} s'étire jusqu'au {3} ; les {4} filtrent la lumière ; la façade est flanquée de deux {5}.", "la cathédrale", ["cathédrale", "cathedrale", "une cathédrale"], [
+    m(1, "voûte", [syn("coupole"), assoc("céleste")], { variantes: ["voute"], famille: ["voûté", "voûter"] }),
+    m(2, "nef", [assoc("transept", "voisin"), inc("bouche", "nez", "ne")]),
+    m(3, "chœur", [assoc("stalles"), inc("poumon", "cœur", "chœur", "cœur")], { variantes: ["choeur"], famille: ["choral", "chorale", "choriste"] }),
+    m(4, "vitraux", [syn("verrières"), assoc("Chartres")], { variantes: ["vitrail"], famille: ["vitre", "vitrier", "vitrine"] }),
+    m(5, "tours", [syn("clochers"), assoc("Babel")], { variantes: ["tour"], famille: ["tourelle"] }),
+  ]),
+  moyen("e-553", "Quarante-deux kilomètres", "Au coup de {1}, des milliers de {2} s'élancent ; il faut de l'{3} pour tenir la {4} jusqu'à la {5} finale.", "le marathon", ["marathon", "un marathon"], [
+    m(1, "pistolet", [syn("revolver"), assoc("départ")], { famille: ["pistole"] }),
+    m(2, "coureurs", [syn("athlètes"), assoc("jogging")], { variantes: ["coureur"], famille: ["courir", "course", "courant"] }),
+    m(3, "endurance", [syn("résistance"), assoc("fond")], { famille: ["endurer", "endurant", "durer"] }),
+    m(4, "distance", [syn("éloignement"), assoc("kilomètres")], { famille: ["distant", "distancer"] }),
+    m(5, "médaille", [syn("décoration"), assoc("podium")], { variantes: ["medaille"], famille: ["médaillé", "médaillon"] }),
+  ]),
+  moyen("e-554", "Les frères d'Annonay", "Dans la {1} d'osier, on allume le {2} ; l'{3} chaud gonfle l'{4} ; et l'on s'élève au gré du {5}.", "la montgolfière", ["montgolfière", "montgolfiere", "une montgolfière"], [
+    m(1, "nacelle", [syn("panier"), assoc("dirigeable")]),
+    m(2, "brûleur", [syn("réchaud"), assoc("propane")], { variantes: ["bruleur"], famille: ["brûler", "brûlure", "brûlant"] }),
+    m(3, "air", [syn("atmosphère"), assoc("respirer")], { famille: ["aérer", "aérien", "aération"] }),
+    m(4, "enveloppe", [syn("pli"), assoc("timbre")], { famille: ["envelopper", "développer"] }),
+    m(5, "vent", [syn("bise"), assoc("moulin")], { famille: ["venteux", "venter", "éventail"] }),
+  ]),
+  moyen("e-555", "Vingt mille lieues", "Le {1} perce la surface ; on arme les {2} ; dans sa {3} d'acier, l'{4} vit des semaines en {5}.", "le sous-marin", ["sous-marin", "sous marin", "un sous-marin"], [
+    m(1, "périscope", [assoc("lunette", "genre"), assoc("tourelle")], { variantes: ["periscope"], famille: ["télescope", "microscope"] }),
+    m(2, "torpilles", [assoc("obus", "voisin"), assoc("poisson")], { variantes: ["torpille"], famille: ["torpiller", "torpilleur"] }),
+    m(3, "coque", [syn("carène"), assoc("œuf")], { famille: ["coquille", "coquillage"] }),
+    m(4, "équipage", [syn("matelots"), assoc("commandant")], { variantes: ["equipage"], famille: ["équipe", "équiper", "équipement"] }),
+    m(5, "plongée", [syn("immersion"), assoc("palmes")], { variantes: ["plongee"], famille: ["plonger", "plongeur", "plongeon"] }),
+  ]),
+  moyen("e-556", "L'antre de Vulcain", "Sur l'{1}, le {2} frappe le {3} rougi ; le {4} attise les braises et les {5} jaillissent.", "la forge", ["forge", "une forge"], [
+    m(1, "enclume", [assoc("étau", "voisin"), assoc("oreille")]),
+    m(2, "marteau", [syn("maillet"), assoc("clou")], { famille: ["marteler", "martèlement"] }),
+    m(3, "fer", [assoc("acier", "voisin"), assoc("repasser")], { famille: ["ferreux", "ferrer", "ferraille", "ferronnier"] }),
+    m(4, "soufflet", [syn("gifle"), assoc("cheminée")], { famille: ["souffler", "souffle", "souffleur"] }),
+    m(5, "étincelles", [syn("flammèches"), assoc("silex")], { variantes: ["étincelle", "etincelles"], famille: ["étinceler", "étincelant"] }),
+  ]),
+  moyen("e-557", "Les trois coups", "Le {1} se lève ; sur la {2}, les {3} entrent ; une longue {4}, et la salle croule sous les {5}.", "le théâtre", ["théâtre", "theatre", "le theatre"], [
+    m(1, "rideau", [syn("voilage"), assoc("fenêtre")], { famille: ["rideaux"] }),
+    m(2, "scène", [syn("planches"), assoc("ménage")], { variantes: ["scene"], famille: ["scénique", "scénario", "metteur"] }),
+    m(3, "comédiens", [syn("acteurs"), assoc("troupe")], { variantes: ["comédien", "comediens"], famille: ["comédie", "comique"] }),
+    m(4, "tirade", [syn("monologue"), assoc("Cyrano")], { famille: ["tirer"] }),
+    m(5, "applaudissements", [syn("ovation"), assoc("bravo")], { variantes: ["applaudissement"], famille: ["applaudir", "applaudimètre"] }),
+  ]),
+  moyen("e-558", "Le danger des cimes", "Une {1} trop lourde sur une {2} raide : une {3} se détache et emporte des {4} ; les {5} sondent le manteau blanc.", "l'avalanche", ["avalanche", "une avalanche"], [
+    m(1, "neige", [syn("poudreuse"), assoc("flocons")], { famille: ["neiger", "enneigé", "enneigement"] }),
+    m(2, "pente", [syn("inclinaison"), assoc("versant")], { famille: ["pentu", "pendre"] }),
+    m(3, "plaque", [syn("dalle"), assoc("immatriculation")], { famille: ["plaquer", "plaquette", "placage"] }),
+    m(4, "skieurs", [assoc("slalom"), assoc("bâtons")], { variantes: ["skieur"], famille: ["ski", "skier"] }),
+    m(5, "secouristes", [syn("sauveteurs"), assoc("brancard")], { variantes: ["secouriste"], famille: ["secours", "secourir", "secourisme"] }),
+  ]),
+  moyen("e-559", "Flux et reflux", "Un fort {1} annonce l'événement : la mer {2} loin et découvre le {3}, où l'on ramasse des {4} ; mais gare au {5} quand elle revient.", "la marée", ["marée", "maree", "les marées"], [
+    m(1, "coefficient", [syn("multiplicateur"), assoc("bac")], { famille: ["coefficients"] }),
+    m(2, "descend", [syn("baisse"), contraire("monte")], { famille: ["descendre", "descente", "descendant"] }),
+    m(3, "sable", [assoc("plage", "voisin"), assoc("château")], { famille: ["sablier", "sableux", "ensabler"] }),
+    m(4, "coquillages", [assoc("bigorneaux", "exemple"), assoc("collier")], { variantes: ["coquillage"], famille: ["coquille", "coque"] }),
+    m(5, "courant", [syn("flux"), assoc("électrique")], { famille: ["courir", "courante", "coureur"] }),
+  ]),
+  moyen("e-560", "Pâte molle, croûte fleurie", "Le {1} tourne grâce à la {2} ; on égoutte le {3} dans des moules ; le {4} fait son œuvre dans la {5} fraîche.", "le fromage", ["fromage", "un fromage"], [
+    m(1, "lait", [assoc("vache", "voisin"), assoc("biberon")], { famille: ["laitier", "laitage", "allaiter", "lacté"] }),
+    m(2, "présure", [assoc("enzyme", "genre"), inc("champs", "prés", "pré")], { variantes: ["presure"] }),
+    m(3, "caillé", [syn("coagulé"), assoc("sang")], { variantes: ["caille"], famille: ["cailler", "caillot"] }),
+    m(4, "temps", [syn("durée"), assoc("horloge")], { famille: ["temporel", "temporaire"] }),
+    m(5, "cave", [syn("cellier"), assoc("vin")], { famille: ["caveau", "caverne"] }),
+  ]),
+  moyen("e-561", "Septembre en Bourgogne", "On coupe les {1} au {2}, on les jette dans la {3} ; au {4}, le jus coule, puis il fermente en {5}.", "la vendange", ["vendange", "vendanges", "les vendanges"], [
+    m(1, "grappes", [assoc("raisin", "voisin"), assoc("lilas")], { variantes: ["grappe"], famille: ["grappiller", "grappin"] }),
+    m(2, "sécateur", [syn("cisailles"), assoc("rosier")], { variantes: ["secateur"] }),
+    m(3, "hotte", [assoc("cheminée", "voisin"), assoc("Noël")]),
+    m(4, "pressoir", [assoc("cidre"), assoc("vis")], { famille: ["presser", "presse", "pression"] }),
+    m(5, "cuve", [syn("citerne"), assoc("fioul")], { famille: ["cuvée", "cuvette", "cuver"] }),
+  ]),
+  moyen("e-562", "La lance et l'écu", "Revêtu de son {1}, monté sur son {2}, il brille au {3} ; son {4} l'assiste ; il porte les couleurs de sa {5}.", "le chevalier", ["chevalier", "un chevalier"], [
+    m(1, "armure", [syn("cuirasse"), assoc("heaume")], { famille: ["arme", "armer", "armée"] }),
+    m(2, "destrier", [syn("coursier"), assoc("galop")]),
+    m(3, "tournoi", [syn("joute"), assoc("tennis")], { famille: ["tourner", "tour"] }),
+    m(4, "écuyer", [assoc("valet", "voisin"), assoc("Saumur")], { variantes: ["ecuyer"], famille: ["écurie", "écu"] }),
+    m(5, "dame", [syn("demoiselle"), assoc("échecs")], { famille: ["madame", "damer"] }),
+  ]),
+  moyen("e-563", "Trois minutes pour un œuf", "Les {1} glissent d'une {2} à l'autre par un {3} étroit ; quand tout est tombé, on le {4} : c'est l'image du {5} qui passe.", "le sablier", ["sablier", "un sablier"], [
+    m(1, "grains", [syn("particules"), assoc("chapelet")], { variantes: ["grain"], famille: ["granulé", "grainetier"] }),
+    m(2, "ampoule", [assoc("lampe", "voisin"), assoc("cloque")]),
+    m(3, "goulot", [syn("col"), assoc("bouteille")], { famille: ["goulet", "goulée", "gueule"] }),
+    m(4, "retourne", [syn("renverse"), assoc("veste")], { famille: ["retourner", "retour", "tourner"] }),
+    m(5, "temps", [syn("durée"), assoc("météo")], { famille: ["temporel", "temporaire"] }),
+  ]),
+  moyen("e-564", "Égypte éternelle", "Ce {1} géant abrite le {2} du {3} ; des milliers de {4} hissèrent ses {5} de calcaire.", "la pyramide", ["pyramide", "une pyramide", "les pyramides"], [
+    m(1, "tombeau", [syn("sépulture"), assoc("Invalides")], { famille: ["tombe", "outre-tombe"] }),
+    m(2, "sarcophage", [syn("cercueil"), assoc("momie")]),
+    m(3, "pharaon", [syn("roi"), assoc("Nil"), assoc("Ramsès")], { variantes: ["pharaons"], famille: ["pharaonique"] }),
+    m(4, "bâtisseurs", [syn("constructeurs"), assoc("cathédrales")], { variantes: ["bâtisseur", "batisseurs"], famille: ["bâtir", "bâtiment", "bâtisse"] }),
+    m(5, "blocs", [syn("pierres"), assoc("Lego")], { variantes: ["bloc"], famille: ["bloquer", "blocage"] }),
+  ]),
+  moyen("e-565", "La fête foraine", "Sur le {1} qui tourne, les {2} de bois montent et descendent ; la {3} joue ; l'enfant tente d'attraper le {4} pour gagner un {5} gratuit.", "le carrousel", ["carrousel", "le manège", "manège", "manege"], [
+    m(1, "plateau", [syn("estrade"), assoc("fromages")], { famille: ["plat", "plateaux"] }),
+    m(2, "chevaux", [syn("montures"), assoc("vapeur")], { variantes: ["cheval"], famille: ["chevalin", "chevalier", "chevaucher"] }),
+    m(3, "musique", [syn("mélodie"), assoc("solfège")], { famille: ["musical", "musicien"] }),
+    m(4, "pompon", [assoc("bonnet"), assoc("marin")], { famille: ["pomponner"] }),
+    m(5, "tour", [syn("rotation"), assoc("Eiffel")], { famille: ["tourner", "tournée", "tourelle"] }),
+  ]),
+  moyen("e-566", "Grasse", "Dans un {1} de cristal, une {2} de rose ; ses {3} de tête s'envolent ; un {4} l'a composé ; il laisse un {5} derrière lui.", "le parfum", ["parfum", "un parfum"], [
+    m(1, "flacon", [syn("fiole"), assoc("ivresse")], { famille: ["flasque"] }),
+    m(2, "essence", [syn("carburant"), assoc("pompe")], { famille: ["essentiel", "essentiellement"] }),
+    m(3, "notes", [assoc("partition"), assoc("bulletin")], { variantes: ["note"], famille: ["noter", "notation"] }),
+    m(4, "nez", [assoc("bouche", "voisin"), assoc("Pinocchio")], { famille: ["nasal", "naseau"] }),
+    m(5, "sillage", [syn("trace"), assoc("bateau")], { famille: ["sillon", "sillonner"] }),
+  ]),
+  moyen("e-567", "Au bout du monde, tout en haut", "Cette immense étendue de {1} flotte sur l'{2} ; l'{3} blanc y chasse le {4} ; mais le {5} la fait fondre.", "la banquise", ["banquise"], [
+    m(1, "glace", [syn("miroir"), assoc("vanille")], { famille: ["glacier", "glacial", "glacer", "glaçon"] }),
+    m(2, "océan", [assoc("Pacifique", "exemple"), assoc("vagues")], { variantes: ["ocean"], famille: ["océanique", "océanographie"] }),
+    m(3, "ours", [assoc("grizzli", "exemple"), assoc("miel")], { famille: ["ourson", "nounours", "ourse"] }),
+    m(4, "phoque", [assoc("otarie", "voisin"), assoc("Bardot")]),
+    m(5, "réchauffement", [assoc("climatique"), contraire("refroidissement")], { variantes: ["rechauffement"], famille: ["réchauffer", "chauffer", "chaud", "chaleur"] }),
+  ]),
+  moyen("e-568", "Le dimanche matin", "Sur les {1}, les {2} disposent leurs {3} de fruits ; on pèse sur la {4} et l'on rend la {5}.", "le marché", ["marché", "marche", "un marché"], [
+    m(1, "étals", [syn("éventaires"), assoc("boucher")], { variantes: ["étal", "etals"], famille: ["étaler", "étalage"] }),
+    m(2, "maraîchers", [syn("jardiniers"), assoc("légumes")], { variantes: ["maraîcher", "maraichers"], famille: ["marais"] }),
+    m(3, "cageots", [syn("caisses"), assoc("clémentines")], { variantes: ["cageot"], famille: ["cage"] }),
+    m(4, "balance", [syn("bascule"), assoc("zodiaque")], { famille: ["balancer", "balancier", "équilibre"] }),
+    m(5, "monnaie", [syn("pièces"), assoc("euro")], { famille: ["monétaire", "monnayer"] }),
+  ]),
+  moyen("e-569", "Bel canto", "Sur un {1} en italien, la {2} et le {3} s'aiment ; l'{4} joue dans la fosse ; au dernier {5}, tout finit mal.", "l'opéra", ["opéra", "opera", "un opéra"], [
+    m(1, "livret", [syn("carnet"), assoc("épargne")], { famille: ["livre", "livresque"] }),
+    m(2, "soprano", [assoc("alto", "voisin"), assoc("cantatrice")], {}),
+    m(3, "ténor", [assoc("baryton", "voisin"), assoc("barreau")], { variantes: ["tenor"] }),
+    m(4, "orchestre", [syn("formation"), assoc("chef")], { famille: ["orchestrer", "orchestration"] }),
+    m(5, "acte", [assoc("scène"), assoc("notaire")], { famille: ["acteur", "action", "agir"] }),
+  ]),
+  moyen("e-570", "Silence, on lit", "Sur les {1}, des milliers d'{2} attendent leurs {3} ; avec sa {4}, chacun emprunte pour un mois ; gare à l'{5} si on rend en retard !", "la bibliothèque", ["bibliothèque", "bibliotheque"], [
+    m(1, "rayonnages", [syn("étagères"), assoc("supermarché")], { variantes: ["rayonnage"], famille: ["rayon"] }),
+    m(2, "ouvrages", [syn("livres"), assoc("chantier")], { variantes: ["ouvrage"], famille: ["ouvrier", "œuvre", "ouvrer"] }),
+    m(3, "lecteurs", [syn("liseurs"), assoc("DVD")], { variantes: ["lecteur"], famille: ["lire", "lecture"] }),
+    m(4, "carte", [assoc("menu"), assoc("vitale")], { famille: ["carton", "cartable"] }),
+    m(5, "amende", [syn("contravention"), inc("noix", "amande", "amende", "amande")]),
+  ]),
+  moyen("e-571", "Le savetier", "Il remplace les {1} et les {2} usés, coud le {3}, étale la {4} ; il reproduit même vos {5}. Quel est son métier ?", "le cordonnier", ["cordonnier", "un cordonnier"], [
+    m(1, "semelles", [assoc("chaussures", "voisin"), assoc("crêpe")], { variantes: ["semelle"], famille: ["ressemeler"] }),
+    m(2, "talons", [assoc("aiguilles", "paire"), assoc("Achille")], { variantes: ["talon"], famille: ["talonner", "talonnette"] }),
+    m(3, "cuir", [syn("peau"), assoc("chevelu")], { famille: ["cuirasse", "cuirassé", "cuirassier"] }),
+    m(4, "colle", [syn("glu"), assoc("tube")], { famille: ["coller", "décoller", "collage"] }),
+    m(5, "clés", [assoc("serrure", "paire"), assoc("trousseau")], { variantes: ["clefs", "clé", "clef", "cles"] }),
+  ]),
+  moyen("e-572", "Coup de tabac", "Les {1} arrachent les {2} ; la {3} est démontée ; les {4} restent au port ; on compte les {5} au matin.", "la tempête", ["tempête", "tempete", "l'ouragan", "ouragan"], [
+    m(1, "rafales", [syn("bourrasques"), assoc("mitraillette")], { variantes: ["rafale"] }),
+    m(2, "tuiles", [assoc("ardoises", "voisin"), assoc("toit")], { variantes: ["tuile"], famille: ["tuilier", "tuilerie"] }),
+    m(3, "mer", [syn("océan"), contraire("terre")], { famille: ["marin", "maritime", "amerrir"] }),
+    m(4, "bateaux", [syn("navires"), assoc("mouche")], { variantes: ["bateau"], famille: ["batelier", "batellerie"] }),
+    m(5, "dégâts", [syn("dommages"), assoc("assurance")], { variantes: ["degats", "dégât"] }),
+  ]),
+  moyen("e-573", "Toiles de maître", "Dans les {1}, les {2} veillent sur les {3} ; un {4} commente les œuvres ; à la sortie, la {5} vend des cartes postales.", "le musée", ["musée", "musee", "un musée"], [
+    m(1, "salles", [syn("pièces"), assoc("cinéma")], { variantes: ["salle"] }),
+    m(2, "gardiens", [syn("surveillants"), assoc("but")], { variantes: ["gardien"], famille: ["garder", "garde", "garderie"] }),
+    m(3, "tableaux", [syn("peintures"), assoc("noir")], { variantes: ["tableau"], famille: ["table", "tablette"] }),
+    m(4, "guide", [assoc("Michelin", "marque"), assoc("scout")], { famille: ["guider", "guidon", "guidage"] }),
+    m(5, "boutique", [syn("magasin"), assoc("souvenirs")], { famille: ["boutiquier"] }),
+  ]),
+  moyen("e-574", "Cabosse", "On fait sécher les {1}, on broie le {2}, on coule la {3}, on la casse en {4} ; à Pâques, on en fait des {5}.", "le chocolat", ["chocolat", "du chocolat"], [
+    m(1, "fèves", [assoc("haricots", "voisin"), assoc("galette")], { variantes: ["fève", "feves"] }),
+    m(2, "cacao", [assoc("Banania", "marque"), assoc("beurre")], { famille: ["cacaoyer", "cacaotier"] }),
+    m(3, "tablette", [syn("étagère"), assoc("tactile")], { famille: ["table", "tableau"] }),
+    m(4, "carrés", [assoc("losanges", "voisin"), assoc("Hermès")], { variantes: ["carré", "carres"], famille: ["carrelage", "carreau", "quadrilatère"] }),
+    m(5, "œufs", [assoc("poule", "paire"), assoc("omelette")], { variantes: ["œuf", "oeufs", "oeuf"], famille: ["ovale", "ovule"] }),
+  ]),
+  moyen("e-575", "Cité de cire", "La {1} pond ; les {2} butinent ; dans les {3}, elles stockent le nectar et la {4} ; au printemps, un {5} s'envole.", "la ruche", ["ruche", "une ruche"], [
+    m(1, "reine", [assoc("roi", "paire"), assoc("échecs")], { famille: ["règne", "régner", "royal"] }),
+    m(2, "ouvrières", [syn("travailleuses"), assoc("usine")], { variantes: ["ouvrière", "ouvrieres"], famille: ["ouvrier", "ouvrage", "œuvre"] }),
+    m(3, "alvéoles", [assoc("hexagones", "voisin"), assoc("poumons")], { variantes: ["alvéole", "alveoles"], famille: ["alvéolaire"] }),
+    m(4, "gelée", [syn("givre"), assoc("royale")], { variantes: ["gelee"], famille: ["geler", "gel", "congeler"] }),
+    m(5, "essaim", [syn("nuée"), assoc("sauterelles")], { famille: ["essaimer"] }),
+  ]),
+];
+
+export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
+  difficile("e-376", "Penser aux autres", "Préférer le bien du {1} au sien, jusqu'à l'{2} ; les {3} en vivent l'idéal, au mépris de tout {4} ; c'est le contraire de l'{5}. Quelle est cette disposition ?", "l'altruisme", ["altruisme", "altruiste", "l'altruiste"], [
+    m(1, "prochain", [syn("suivant"), assoc("semblable")], { famille: ["proche", "prochainement", "approcher"] }),
+    m(2, "abnégation", [syn("renoncement"), inc("ventre", "abdomen", "ab")], { variantes: ["abnegation"], famille: ["nier", "négation"] }),
+    m(3, "bénévoles", [syn("volontaires"), assoc("association")], { variantes: ["bénévole", "benevoles"], famille: ["bénévolat", "bienveillance"] }),
+    m(4, "intérêt", [syn("profit"), assoc("taux")], { variantes: ["interet"], famille: ["intéresser", "intéressé", "intéressant"] }),
+    m(5, "égoïsme", [syn("individualisme"), assoc("moi")], { variantes: ["egoisme"], famille: ["égoïste", "ego", "égocentrique"] }),
+  ]),
+  difficile("e-377", "Aveuglement", "Un {1} sans bornes, une {2} absolue : ses adeptes, {3}, mènent leur {4} contre les {5}. Voltaire le combattit toute sa vie. Quelle est cette passion ?", "le fanatisme", ["fanatisme", "le fanatique", "fanatique"], [
+    m(1, "zèle", [syn("ardeur"), assoc("excès")], { variantes: ["zele"], famille: ["zélé", "zélateur", "jalousie"] }),
+    m(2, "intolérance", [syn("sectarisme"), assoc("lactose")], { variantes: ["intolerance"], famille: ["tolérance", "tolérer", "intolérant"] }),
+    m(3, "exaltés", [syn("enflammés"), inc("ancien", "ex", "ex")], { variantes: ["exalté", "exaltes"], famille: ["exalter", "exaltation"] }),
+    m(4, "croisade", [syn("campagne"), assoc("Jérusalem")], { famille: ["croisé", "croix", "croiser"] }),
+    m(5, "infidèles", [syn("mécréants"), assoc("impies")], { variantes: ["infidèle", "infideles"], famille: ["fidèle", "fidélité", "infidélité"] }),
+  ]),
+  difficile("e-378", "Mourir de rire", "Dire « je meurs de faim » : une {1} voulue ; on {2} pour frapper l'{3} ; les {4} en abusent ; c'est tout l'inverse de l'{5}. Quelle est cette figure ?", "l'hyperbole", ["hyperbole"], [
+    m(1, "exagération", [syn("outrance"), assoc("Marseillais")], { variantes: ["exageration"], famille: ["exagérer", "exagéré"] }),
+    m(2, "amplifie", [syn("grossit"), assoc("rumeur")], { famille: ["amplifier", "ampleur", "ample", "ampli", "amplificateur"] }),
+    m(3, "auditoire", [syn("public"), assoc("conférence")], { famille: ["auditeur", "audition", "audience", "audible"] }),
+    m(4, "publicitaires", [syn("annonceurs"), assoc("slogans")], { variantes: ["publicitaire"], famille: ["publicité", "public", "publier"] }),
+    m(5, "atténuation", [syn("adoucissement"), assoc("circonstances")], { variantes: ["attenuation"], famille: ["atténuer", "atténuant", "ténu"] }),
+  ]),
+  difficile("e-379", "Va, je ne te hais point", "Dire « ce n'est pas {1} » pour « c'est excellent » : on dit {2} pour faire entendre {3} ; cette {4} feinte cache souvent une grande {5}. Quelle est cette figure ?", "la litote", ["litote"], [
+    m(1, "mauvais", [contraire("bon"), assoc("garçon")], { famille: ["mal", "mauvaise"] }),
+    m(2, "moins", [assoc("soustraction"), contraire("davantage")], { famille: ["moindre", "minus"] }),
+    m(3, "plus", [contraire("moins"), assoc("addition")], { famille: ["plusieurs", "surplus"] }),
+    m(4, "modestie", [syn("humilité"), contraire("vanité")], { famille: ["modeste", "modestement", "mode"] }),
+    m(5, "pudeur", [syn("retenue"), assoc("attentat")], { famille: ["pudique", "pudibond", "impudeur"] }),
+  ]),
+  difficile("e-380", "Pour qui sont ces serpents", "Chez Racine, les {1} {2} reviennent sans cesse : cette {3} de {4} produit une {5} imitative. Quelle est cette figure ?", "l'allitération", ["allitération", "alliteration"], [
+    m(1, "consonnes", [contraire("voyelles"), assoc("alphabet")], { variantes: ["consonne"], famille: ["consonance", "consonantique", "sonner"] }),
+    m(2, "sifflantes", [assoc("chuintantes", "voisin"), assoc("vipères")], { variantes: ["sifflante"], famille: ["siffler", "sifflet", "sifflement"] }),
+    m(3, "répétition", [syn("redite"), assoc("générale")], { variantes: ["repetition"], famille: ["répéter", "répétitif"] }),
+    m(4, "sons", [syn("bruits"), assoc("lumières")], { variantes: ["son"], famille: ["sonner", "sonore", "sonorité"] }),
+    m(5, "harmonie", [syn("accord"), contraire("cacophonie")], { famille: ["harmonieux", "harmoniser", "harmonique"] }),
+  ]),
+  difficile("e-381", "Locke et Hume", "Toute {1} vient de l'{2} : rien n'est dans l'esprit qui ne soit d'abord passé par les {3} ; contre les {4} innées, Locke compare l'esprit à une {5} blanche. Quelle est cette doctrine ?", "l'empirisme", ["empirisme", "l'empiriste", "empiriste"], [
+    m(1, "connaissance", [syn("savoir"), assoc("perdre")], { famille: ["connaître", "connaisseur", "reconnaître"] }),
+    m(2, "expérience", [syn("vécu"), assoc("laboratoire")], { variantes: ["experience"], famille: ["expérimenter", "expérimental", "expert"] }),
+    m(3, "sens", [assoc("cinq"), assoc("interdit")], { famille: ["sensation", "sensible", "sentir", "sensoriel"] }),
+    m(4, "idées", [syn("pensées"), assoc("noires")], { variantes: ["idée", "idees"], famille: ["idéal", "idéologie"] }),
+    m(5, "feuille", [syn("page"), assoc("arbre")], { famille: ["feuillage", "feuillet", "effeuiller"] }),
+  ]),
+  difficile("e-382", "Tout blanc ou tout noir", "Le monde partagé entre le {1} et le {2}, la {3} et les {4} : une vision bien {5}. Quelle est-elle ?", "le manichéisme", ["manichéisme", "manicheisme", "manichéen", "le manichéen"], [
+    m(1, "bien", [syn("correctement"), assoc("être")], { famille: ["bienfait", "bienveillant", "bénéfique"] }),
+    m(2, "mal", [contraire("bien"), assoc("dos")], { famille: ["malade", "malheur", "maléfique"] }),
+    m(3, "lumière", [syn("clarté"), assoc("ampoule")], { variantes: ["lumiere"], famille: ["lumineux", "luminaire", "lueur"] }),
+    m(4, "ténèbres", [syn("obscurité"), assoc("prince")], { variantes: ["tenebres"], famille: ["ténébreux"] }),
+    m(5, "simpliste", [syn("réducteur"), assoc("naïf")], { famille: ["simple", "simplicité", "simplifier"] }),
+  ]),
+  difficile("e-383", "Le pouvoir de quelques-uns", "Une petite {1} accapare le pouvoir ; ses {2} colossales lui ouvrent toutes les portes ; cette {3} défend ses {4} ; on est loin de la {5}. Quel est ce régime ?", "l'oligarchie", ["oligarchie", "la ploutocratie", "ploutocratie"], [
+    m(1, "élite", [syn("crème"), assoc("troupes")], { variantes: ["elite"], famille: ["élitisme", "élitiste", "élire"] }),
+    m(2, "fortunes", [syn("richesses"), assoc("roue")], { variantes: ["fortune"], famille: ["fortuné", "infortune"] }),
+    m(3, "caste", [assoc("Inde"), assoc("intouchables")], { famille: ["castes"] }),
+    m(4, "privilèges", [syn("prérogatives"), assoc("abolition")], { variantes: ["privilège", "privileges"], famille: ["privilégié", "privilégier"] }),
+    m(5, "démocratie", [assoc("Athènes"), contraire("dictature")], { variantes: ["democratie"], famille: ["démocrate", "démocratique"] }),
+  ]),
+  difficile("e-384", "Rome et Constantinople", "Une {1} déchire l'{2} : les chrétiens {3} refusent l'autorité du {4} ; les deux camps échangent des {5}. Quel est cet événement ?", "le schisme", ["schisme", "le grand schisme"], [
+    m(1, "rupture", [syn("cassure"), assoc("stock")], { famille: ["rompre", "rompu", "irruption"] }),
+    m(2, "Église", [assoc("paroisse"), assoc("Vatican")], { variantes: ["église", "eglise"], famille: ["ecclésiastique"] }),
+    m(3, "orthodoxes", [assoc("Byzance"), assoc("icônes")], { variantes: ["orthodoxe"], famille: ["orthodoxie", "hétérodoxe", "paradoxe"] }),
+    m(4, "pape", [syn("pontife"), assoc("Avignon")], { famille: ["papauté", "papal", "papesse"] }),
+    m(5, "anathèmes", [syn("malédictions"), assoc("concile")], { variantes: ["anathème", "anathemes"], famille: ["anathématiser"] }),
+  ]),
+  difficile("e-385", "Loin de la terre des pères", "La {1} d'un peuple hors de son pays : partout naissent des {2} soudées par la langue, la {3} et la {4} des origines ; chacun garde ses {5}. Quel est ce phénomène ?", "la diaspora", ["diaspora"], [
+    m(1, "dispersion", [syn("éparpillement"), contraire("concentration")], { famille: ["disperser", "dispersé"] }),
+    m(2, "communautés", [syn("collectivités"), assoc("européennes")], { variantes: ["communauté", "communautes"], famille: ["commun", "communautaire", "communion"] }),
+    m(3, "religion", [syn("culte"), assoc("opium")], { famille: ["religieux", "religieuse"] }),
+    m(4, "mémoire", [syn("souvenir"), assoc("éléphant")], { variantes: ["memoire"], famille: ["mémoriser", "mémorable", "mémorial"] }),
+    m(5, "racines", [assoc("arbre"), assoc("carrée")], { variantes: ["racine"], famille: ["enraciner", "déraciner", "radical"] }),
+  ]),
+  difficile("e-386", "Pax Romana", "La {1} d'une {2} sur toutes les autres : son {3} s'étend, ses {4} obéissent, ses {5} se taisent. Comment nomme-t-on cette prépondérance ?", "l'hégémonie", ["hégémonie", "hegemonie"], [
+    m(1, "domination", [syn("emprise"), contraire("soumission")], { famille: ["dominer", "dominant", "domaine"] }),
+    m(2, "puissance", [syn("force"), assoc("exposant")], { famille: ["puissant", "pouvoir", "impuissance"] }),
+    m(3, "empire", [syn("royaume"), assoc("contre-attaque")], { famille: ["empereur", "impérial", "impératrice"] }),
+    m(4, "vassaux", [syn("feudataires"), assoc("suzerain")], { variantes: ["vassal"], famille: ["vassalité", "vasselage"] }),
+    m(5, "rivaux", [syn("concurrents"), assoc("duel")], { variantes: ["rival"], famille: ["rivalité", "rivaliser"] }),
+  ]),
+  difficile("e-387", "Folie des grandeurs", "Il se croit {1}, accumule les {2}, fait ériger des {3} à sa gloire ; son {4} ne connaît pas de {5}. De quel trouble souffre-t-il ?", "la mégalomanie", ["mégalomanie", "megalomanie", "le mégalomane", "mégalomane"], [
+    m(1, "génial", [syn("surdoué"), assoc("idée")], { variantes: ["genial"], famille: ["génie", "génialement", "ingénieux"] }),
+    m(2, "triomphes", [syn("victoires"), assoc("arc")], { variantes: ["triomphe"], famille: ["triompher", "triomphal", "triomphant"] }),
+    m(3, "statues", [syn("sculptures"), assoc("Liberté")], { variantes: ["statue"], famille: ["statuaire", "statuette"] }),
+    m(4, "ego", [syn("moi"), assoc("trip")], { variantes: ["égo"], famille: ["égoïsme", "égocentrique"] }),
+    m(5, "limites", [syn("bornes"), assoc("vitesse")], { variantes: ["limite"], famille: ["limiter", "illimité", "limitation"] }),
+  ]),
+  difficile("e-388", "Trou noir", "Après un {1} à la tête, il a tout {2} : son {3}, son {4} ; seule l'{5} pourrait l'aider à retrouver ses souvenirs. De quoi souffre-t-il ?", "l'amnésie", ["amnésie", "amnesie"], [
+    m(1, "choc", [syn("heurt"), assoc("pétrolier")], { famille: ["choquer", "choquant"] }),
+    m(2, "oublié", [syn("omis"), assoc("pardonné")], { variantes: ["oublie"], famille: ["oubli", "oublier", "oublieux"] }),
+    m(3, "nom", [syn("patronyme"), assoc("commun")], { famille: ["nommer", "nomination", "prénom", "surnom"] }),
+    m(4, "adresse", [syn("habileté"), assoc("courriel")], { famille: ["adresser", "adroit", "dresser"] }),
+    m(5, "hypnose", [syn("transe"), assoc("pendule")], { famille: ["hypnotiser", "hypnotique", "hypnotiseur"] }),
+  ]),
+  difficile("e-389", "Nuit blanche", "Il se retourne sur son {1}, compte les {2}, regarde le {3} : trois heures ! Au matin, des {4} creusent ses yeux ; il finira par boire une {5}. De quoi souffre-t-il ?", "l'insomnie", ["insomnie"], [
+    m(1, "matelas", [syn("paillasse"), assoc("pneumatique")], { famille: ["matelassé", "matelasser"] }),
+    m(2, "moutons", [assoc("brebis", "voisin"), assoc("Panurge")], { variantes: ["mouton"], famille: ["moutonner", "moutonneux"] }),
+    m(3, "réveil", [assoc("sonnerie", "voisin"), assoc("matin")], { variantes: ["reveil"], famille: ["réveiller", "éveil", "veiller"] }),
+    m(4, "cernes", [syn("valises"), assoc("yeux")], { variantes: ["cerne"], famille: ["cerner", "cerné"] }),
+    m(5, "tisane", [syn("infusion"), assoc("verveine")], { famille: ["tisanière"] }),
+  ]),
+  difficile("e-390", "Les voyelles de Rimbaud", "Pour certains, chaque {1} a sa {2} : le A est noir, le E blanc ; les {3} se mêlent, on {4} les notes et l'on goûte les {5}. Quel est ce phénomène ?", "la synesthésie", ["synesthésie", "synesthesie"], [
+    m(1, "lettre", [syn("missive"), assoc("alphabet")], { variantes: ["lettres"], famille: ["lettré", "illettré", "littéral"] }),
+    m(2, "couleur", [syn("teinte"), assoc("arc-en-ciel")], { famille: ["coloré", "colorier", "coloris", "décolorer"] }),
+    m(3, "sensations", [syn("impressions"), assoc("fortes")], { variantes: ["sensation"], famille: ["sens", "sensible", "sensoriel", "sentir"] }),
+    m(4, "voit", [syn("aperçoit"), assoc("aveugle")], { famille: ["voir", "vision", "visible", "vue"] }),
+    m(5, "formes", [syn("silhouettes"), assoc("géométriques")], { variantes: ["forme"], famille: ["former", "formel", "déformer"] }),
+  ]),
+  difficile("e-391", "Trouver ce qu'on ne cherchait pas", "Chercher la route des {1} et tomber sur l'Amérique : le {2} fait bien les choses ; cette {3} imprévue récompense la {4} d'un esprit {5}. Quelle est cette heureuse disposition ?", "la sérendipité", ["sérendipité", "serendipite"], [
+    m(1, "épices", [syn("aromates"), assoc("poivre", "exemple")], { variantes: ["épice", "epices"], famille: ["épicé", "épicer", "épicerie", "épicier"] }),
+    m(2, "hasard", [syn("fortune"), assoc("loterie")], { famille: ["hasardeux", "hasarder"] }),
+    m(3, "trouvaille", [syn("découverte"), assoc("brocante")], { famille: ["trouver", "retrouver", "trouvère"] }),
+    m(4, "curiosité", [syn("indiscrétion"), assoc("défaut")], { variantes: ["curiosite"], famille: ["curieux", "curieusement"] }),
+    m(5, "ouvert", [contraire("fermé"), assoc("dimanche")], { famille: ["ouvrir", "ouverture", "ouvertement"] }),
+  ]),
+  difficile("e-392", "La paix d'Épicure", "Le sage vise une {1} sans {2} : délivré des {3} et de la {4} de la mort, il goûte une parfaite {5}. Quel est cet état ?", "l'ataraxie", ["ataraxie"], [
+    m(1, "âme", [syn("esprit"), assoc("sœur")], { variantes: ["ame"], famille: ["animer", "animal", "unanime"] }),
+    m(2, "trouble", [syn("émoi"), contraire("limpide")], { famille: ["troubler", "troublant", "trouble-fête"] }),
+    m(3, "passions", [syn("ardeurs"), assoc("fruit")], { variantes: ["passion"], famille: ["passionner", "passionné", "pâtir", "passif"] }),
+    m(4, "crainte", [syn("peur"), inc("tableau", "craie", "crai")], { famille: ["craindre", "craintif"] }),
+    m(5, "quiétude", [syn("calme"), assoc("sérénité")], { variantes: ["quietude"], famille: ["inquiétude", "quiet", "inquiet", "tranquille"] }),
+  ]),
+  difficile("e-393", "Sous l'arbre de la Bodhi", "Pour le bouddhiste, éteindre le {1}, c'est mettre fin à la {2} et au cycle des {3} ; cette {4} totale mène à l'{5} suprême. Quel est cet état ?", "le nirvana", ["nirvana"], [
+    m(1, "désir", [syn("envie"), assoc("tramway")], { variantes: ["desir"], famille: ["désirer", "désirable", "désireux"] }),
+    m(2, "souffrance", [syn("douleur"), assoc("lettre")], { famille: ["souffrir", "souffrant", "souffreteux"] }),
+    m(3, "réincarnations", [assoc("vies"), assoc("karma")], { variantes: ["réincarnation", "reincarnations"], famille: ["incarner", "chair", "carnation"] }),
+    m(4, "extinction", [assoc("dinosaures", "exemple"), assoc("voix")], { famille: ["éteindre", "extincteur", "éteint"] }),
+    m(5, "éveil", [contraire("sommeil"), assoc("musical")], { variantes: ["eveil"], famille: ["éveiller", "réveil", "veiller"] }),
+  ]),
+  difficile("e-394", "Échange à travers la paroi", "À travers une {1}, l'{2} passe du côté où la {3} de sel est la plus forte ; ainsi les {4} trouvent leur {5}. Quel est ce phénomène ?", "l'osmose", ["osmose"], [
+    m(1, "membrane", [syn("pellicule"), assoc("tympan")], { famille: ["membraneux"] }),
+    m(2, "eau", [syn("flotte"), inc("bas", "haut", "eau", "au")], { famille: ["aquatique", "aqueux"] }),
+    m(3, "concentration", [syn("attention"), assoc("camp")], { famille: ["concentrer", "centre", "concentré"] }),
+    m(4, "cellules", [assoc("prison", "voisin"), assoc("souches")], { variantes: ["cellule"], famille: ["cellulaire", "cellulite"] }),
+    m(5, "équilibre", [syn("stabilité"), assoc("funambule")], { variantes: ["equilibre"], famille: ["équilibrer", "équilibriste", "déséquilibre"] }),
+  ]),
+  difficile("e-395", "La pomme de Newton", "Une {1} universelle : deux corps s'attirent selon leur {2} ; elle maintient la Lune sur son {3} et explique la {4} des corps ; Einstein y vit une courbure de l'{5}. Quelle est cette force ?", "la gravitation", ["gravitation", "la gravité", "gravité", "gravite"], [
+    m(1, "attraction", [syn("fascination"), assoc("foraine")], { famille: ["attirer", "attirant", "attractif"] }),
+    m(2, "masse", [syn("poids"), assoc("critique")], { famille: ["massif", "amasser", "masser"] }),
+    m(3, "orbite", [assoc("œil", "voisin"), assoc("satellite")], { famille: ["orbital", "orbe"] }),
+    m(4, "chute", [syn("culbute"), assoc("reins")], { famille: ["chuter"] }),
+    m(5, "espace", [syn("étendue"), assoc("cosmonaute")], { famille: ["spatial", "espacer", "espacement"] }),
+  ]),
+  difficile("e-396", "Thèse, antithèse...", "Par le {1}, Socrate faisait surgir la {2} ; chez Hegel, la {3} des contraires mène à leur {4} dans une {5}. Quelle est cette méthode ?", "la dialectique", ["dialectique"], [
+    m(1, "dialogue", [syn("conversation"), assoc("sourds")], { famille: ["dialoguer", "dialoguiste"] }),
+    m(2, "contradiction", [syn("incohérence"), assoc("esprit")], { famille: ["contredire", "contradictoire", "dire"] }),
+    m(3, "lutte", [syn("combat"), assoc("classes")], { famille: ["lutter", "lutteur"] }),
+    m(4, "dépassement", [syn("doublement"), assoc("soi")], { variantes: ["depassement"], famille: ["dépasser", "passer", "passage"] }),
+    m(5, "synthèse", [syn("résumé"), contraire("analyse")], { variantes: ["synthese"], famille: ["synthétique", "synthétiser", "thèse"] }),
+  ]),
+  difficile("e-397", "Boris Cyrulnik", "Après de terribles {1}, il a su {2} : de sa {3} il a tiré une {4} nouvelle, comme le {5} qui plie mais ne rompt pas. Quelle est cette capacité ?", "la résilience", ["résilience", "resilience"], [
+    m(1, "épreuves", [syn("tribulations"), assoc("examen")], { variantes: ["épreuve", "epreuves"], famille: ["éprouver", "éprouvant", "preuve"] }),
+    m(2, "rebondir", [syn("ricocher"), assoc("balle")], { famille: ["bondir", "rebond", "bond"] }),
+    m(3, "blessure", [syn("plaie"), assoc("pansement")], { famille: ["blesser", "blessé"] }),
+    m(4, "force", [syn("vigueur"), assoc("Jedi")], { famille: ["fort", "forcer", "renforcer", "fortifier"] }),
+    m(5, "roseau", [assoc("jonc", "voisin"), assoc("pensant")], { famille: ["roseaux", "roselière"] }),
+  ]),
+  difficile("e-398", "Revenez demain", "Des {1} en trois exemplaires, des {2} fermés, des {3} sur chaque page : la {4} étouffe le citoyen, et l'on raille ses {5}. Quel est ce fléau ?", "la bureaucratie", ["bureaucratie", "la paperasserie", "paperasserie"], [
+    m(1, "formulaires", [syn("imprimés"), assoc("Cerfa", "marque")], { variantes: ["formulaire"], famille: ["formuler", "formule"] }),
+    m(2, "guichets", [syn("comptoirs"), assoc("SNCF", "marque")], { variantes: ["guichet"], famille: ["guichetier"] }),
+    m(3, "tampons", [syn("cachets"), assoc("encreur")], { variantes: ["tampon"], famille: ["tamponner", "tamponnement"] }),
+    m(4, "paperasse", [syn("dossiers"), assoc("corvée")], { famille: ["papier", "papeterie", "paperasserie"] }),
+    m(5, "fonctionnaires", [syn("agents"), assoc("ministère")], { variantes: ["fonctionnaire"], famille: ["fonction", "fonctionner", "fonctionnement"] }),
+  ]),
+  difficile("e-399", "Anastasie et ses ciseaux", "Elle prononce des {1}, opère des {2}, bâillonne la {3} et met les livres à l'{4} ; on la déjoue par l'{5}. Quelle est-elle ?", "la censure", ["censure", "le censeur", "censeur"], [
+    m(1, "interdictions", [syn("prohibitions"), assoc("panneau")], { variantes: ["interdiction"], famille: ["interdire", "interdit", "dire"] }),
+    m(2, "coupures", [syn("entailles"), assoc("courant")], { variantes: ["coupure"], famille: ["couper", "coupe", "coupant"] }),
+    m(3, "presse", [syn("journaux"), assoc("liberté")], { famille: ["presser", "pression", "pressoir"] }),
+    m(4, "index", [assoc("pouce", "voisin"), assoc("Vatican")], { variantes: ["Index"], famille: ["indexer", "indiquer", "indice"] }),
+    m(5, "allusion", [syn("sous-entendu"), assoc("voilée")], { famille: ["allusif", "illusion"] }),
+  ]),
+  difficile("e-400", "Le baron de Münchhausen", "Il enchaîne les {1}, invente des {2} héroïques et dupe les {3} ; son {4} est devenue {5}. De quel trouble souffre-t-il ?", "la mythomanie", ["mythomanie", "le mythomane", "mythomane"], [
+    m(1, "mensonges", [syn("bobards"), contraire("vérité")], { variantes: ["mensonge"], famille: ["mentir", "menteur", "mensonger"] }),
+    m(2, "exploits", [syn("prouesses"), assoc("huissier")], { variantes: ["exploit"], famille: ["exploiter", "exploitation"] }),
+    m(3, "naïfs", [syn("crédules"), assoc("peintres")], { variantes: ["naïf", "naifs"], famille: ["naïveté", "naïvement", "natif"] }),
+    m(4, "imagination", [syn("fantaisie"), assoc("pouvoir")], { famille: ["imaginer", "image", "imaginaire"] }),
+    m(5, "maladive", [syn("pathologique"), assoc("jalousie")], { variantes: ["maladif"], famille: ["malade", "maladie", "maladivement"] }),
+  ]),
+];
