@@ -29,7 +29,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
     m(1, "réservé", [syn("retenu"), inc("do", "ré", "ré")], { variantes: ["reserve"], famille: ["réserve", "réserver", "réservation"] }),
     m(2, "emprunté", [syn("embarrassé"), assoc("prêt", "paire")], { variantes: ["emprunte"], famille: ["emprunt", "emprunter", "emprunteur"] }),
     m(3, "appréhension", [syn("crainte"), inc("avant", "après", "appr", "apr")], { variantes: ["apprehension"], famille: ["appréhender"] }),
-    m(4, "foules", [syn("multitude"), inc("sage", "fou", "fou")], { variantes: ["foule"], famille: ["fouler"] }),
+    m(4, "foules", [syn("multitude"), inc("dingue", "fou", "fou")], { variantes: ["foule"], famille: ["fouler"] }),
     m(5, "discrétion", [syn("effacement"), assoc("assurée"), inc("vinyle", "disque", "disc", "disque")], { variantes: ["discretion"], famille: ["discret", "discrètement", "discerner"] }),
   ]),
   e("e-528", "La cassette d'Harpagon", "Ce vieux {1} enterre son {2} au jardin ; il ne cesse de {3} sur tout ; sa {4} le perd : il ne lâcherait pas un {5}.", "l'avarice", ["avarice", "l'avare"], [
