@@ -1,5 +1,5 @@
 import type { Brique, Enigme, MotEnigme } from "../engine/types";
-import { assoc, contraire, inc, precise, syn } from "./briques";
+import { assoc, contraire, decl, inc, precise, syn } from "./briques";
 
 /**
  * Lot 3 : 50 énigmes de niveau difficile (mots rares ou abstraits), rédigées par Claude, à relire
@@ -71,7 +71,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(1, "rigoureux", [syn("strict"), assoc("hiver")], { variantes: ["rigoureuse"], famille: ["rigueur", "rigide", "rigidité"] }),
     m(2, "faille", [syn("brèche"), assoc("sismique")], { famille: ["faillir", "faillite", "défaillance"] }),
     m(3, "prémisses", [syn("postulats"), assoc("syllogisme"), inc("accusé", "prévenu", "pré")], { variantes: ["prémisse", "premisses"], famille: ["mettre", "émettre", "promesse"] }),
-    m(4, "conclusion", [syn("déduction"), inc("cornichon", "concombre", "con")], { famille: ["conclure", "inclure", "exclure", "clore", "clos"] }),
+    m(4, "conclusion", [syn("déduction"), contraire("introduction")], { famille: ["conclure", "inclure", "exclure", "clore", "clos"] }),
     m(5, "piège", [syn("traquenard"), assoc("souris")], { variantes: ["piege"], famille: ["piéger", "pied"] }),
   ]),
   e("e-309", "Nature morte", "Un {1} posé près d'une {2} éteinte, un {3} renversé, des fleurs {4} : tout rappelle la {5} de la vie.", "une vanité", ["vanité", "la vanité", "vanite"], [
@@ -118,10 +118,10 @@ export const LOT3_ENIGMES: Enigme[] = [
   ]),
   e("e-315", "Madeleine trempée", "Une {1} oubliée remonte : un parfum, une {2}, et le passé se met à {3} ; ce n'est pas un vrai {4}, mais une {5} confuse.", "la réminiscence", ["réminiscence", "reminiscence"], [
     m(1, "impression", [syn("sensation"), assoc("Monet")], { famille: ["imprimer", "presser", "pression"] }),
-    m(2, "saveur", [syn("goût"), inc("ignorant", "savant", "sav")], { famille: ["savourer", "savoureux", "savoir", "sapide"] }),
+    m(2, "saveur", [syn("goût"), inc("ta", "sa", "sa")], { famille: ["savourer", "savoureux", "savoir", "sapide"] }),
     m(3, "resurgir", [syn("réapparaître"), assoc("passé"), inc("lion", "rugir", "gir", undefined, "fin")], { variantes: ["ressurgir"], famille: ["surgir", "source"] }),
     m(4, "souvenir", [syn("mémoire"), assoc("photo"), inc("chat", "souris", "sou")], { famille: ["venir", "revenir", "subvenir"] }),
-    m(5, "évocation", [syn("rappel"), assoc("spiritisme"), inc("progression", "évolution", "évo")], { variantes: ["evocation"], famille: ["évoquer", "voix", "vocal", "invoquer"] }),
+    m(5, "évocation", [syn("rappel"), inc("régression", "évolution", "évo")], { variantes: ["evocation"], famille: ["évoquer", "voix", "vocal", "invoquer"] }),
   ]),
   e("e-316", "Femme aux yeux bandés", "Une femme tenant une {1} et un {2} : voici la {3} figurée ; l'{4} rend visible une idée {5}.", "l'allégorie", ["allégorie", "allegorie", "une allégorie"], [
     m(1, "balance", [syn("bascule"), assoc("plateaux")], { famille: ["balancer", "balancier"] }),
@@ -180,11 +180,11 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(5, "déduction", [syn("abattement"), inc("challenge", "défi", "dé")], { variantes: ["deduction"], famille: ["déduire", "conduire", "réduire", "induire"] }),
   ]),
   e("e-324", "Comparaison sans comme", "Dire « l'{1} de la vie » pour la vieillesse : voilà une image {2} ; elle repose sur une {3} implicite ; les {4} en font un {5} du discours.", "une métaphore", ["métaphore", "metaphore", "la métaphore"], [
-    m(1, "automne", [contraire("printemps"), assoc("feuilles")], { famille: ["automnal"] }),
+    m(1, "automne", [assoc("été"), assoc("feuilles")], { famille: ["automnal"] }),
     m(2, "poétique", [syn("lyrique"), assoc("licence")], { variantes: ["poetique"], famille: ["poète", "poésie", "poème"] }),
-    m(3, "analogie", [syn("similitude"), inc("examen", "analyse", "ana")], { famille: ["analogue", "logique"] }),
+    m(3, "analogie", [syn("similitude"), inc("rectal", "anal", "ana")], { famille: ["analogue", "logique"] }),
     m(4, "orateurs", [syn("tribuns"), assoc("Démosthène")], { variantes: ["orateur"], famille: ["oraison", "oral", "oracle"] }),
-    m(5, "ornement", [syn("parure"), assoc("guirlande"), inc("argent", "or", "or")], { famille: ["orner", "ornemental"] }),
+    m(5, "ornement", [syn("parure"), inc("argent", "or", "or"), decl("court")], { famille: ["orner", "ornemental"] }),
   ]),
   e("e-325", "Le désert intérieur", "L'{1} se prive de tout : {2}, {3} et veilles ; par cette {4}, il cherche la {5} de l'âme.", "l'ascèse", ["ascèse", "ascese", "ascétisme"], [
     m(1, "anachorète", [syn("ermite"), assoc("Thébaïde"), inc("boa", "anaconda", "anacho", "anaco")], { variantes: ["anachorete"] }),
@@ -232,7 +232,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(1, "dogme", [syn("doctrine"), assoc("Église")], { famille: ["dogmatique"] }),
     m(2, "excommunication", [syn("anathème"), assoc("pape"), inc("divorcé", "ex", "ex")], { famille: ["communion", "commun", "communier"] }),
     m(3, "inquisition", [assoc("Torquemada", "exemple"), assoc("tribunal")], { famille: ["inquisiteur", "enquête", "question", "quête"] }),
-    m(4, "dissidents", [syn("opposants"), assoc("goulag"), inc("neuf", "dix", "di")], { variantes: ["dissident"], famille: ["dissidence"] }),
+    m(4, "dissidents", [syn("opposants"), inc("neuf", "dix", "di")], { variantes: ["dissident"], famille: ["dissidence"] }),
     m(5, "bûcher", [syn("autodafé"), assoc("fagots")], { variantes: ["bucher"], famille: ["bûche", "bûcheron"] }),
   ]),
   e("e-332", "Le vote des potiers", "À Athènes, on gravait un nom sur un {1} pour {2} un citoyen trop {3} ; cet {4} durait dix ans : une {5} légale.", "l'ostracisme", ["ostracisme"], [
@@ -272,10 +272,10 @@ export const LOT3_ENIGMES: Enigme[] = [
   ]),
   e("e-337", "Le grand œuvre", "Dans son {1}, l'{2} cherchait la pierre {3} ; il rêvait de changer le {4} en or et de trouver l'{5} de longue vie.", "l'alchimie", ["alchimie"], [
     m(1, "laboratoire", [syn("officine"), assoc("éprouvette")], { famille: ["labeur", "labourer"] }),
-    m(2, "initié", [syn("adepte"), assoc("rite")], { variantes: ["initie"], famille: ["initier", "initiation", "initial"] }),
-    m(3, "philosophale", [assoc("Flamel", "exemple"), assoc("Potter"), inc("ficelle", "fil", "phil", "fil")], { famille: ["philosophe", "philosophie"] }),
+    m(2, "initié", [syn("adepte"), contraire("profane")], { variantes: ["initie"], famille: ["initier", "initiation", "initial"] }),
+    m(3, "philosophale", [assoc("pierre"), assoc("Flamel"), inc("ficelle", "fil", "phil", "fil")], { famille: ["philosophe", "philosophie"] }),
     m(4, "plomb", [assoc("étain", "voisin"), assoc("saturnisme")], { famille: ["plomber", "plombier", "aplomb"] }),
-    m(5, "élixir", [syn("potion"), assoc("jouvence")], { variantes: ["elixir"] }),
+    m(5, "élixir", [syn("potion"), inc("voter", "élire", "éli")], { variantes: ["elixir"] }),
   ]),
   e("e-338", "Fin des temps", "Saint Jean y décrit quatre {1}, une {2} aux sept têtes et le {3} final ; son nom signifie {4} ; on l'emploie pour toute {5}.", "l'apocalypse", ["apocalypse"], [
     m(1, "cavaliers", [syn("écuyers"), assoc("Zorro")], { variantes: ["cavalier"], famille: ["cheval", "cavalerie", "chevalier", "cavale"] }),
@@ -288,10 +288,10 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(1, "monstre", [syn("créature"), assoc("Godzilla")], { famille: ["monstrueux", "montrer"] }),
     m(2, "multiples", [syn("nombreuses"), assoc("choix")], { variantes: ["multiple"], famille: ["multiplier", "multitude"] }),
     m(3, "décapitation", [syn("décollation"), assoc("guillotine"), inc("dizaine", "décade", "déca")], { variantes: ["decapitation"], famille: ["capital", "cap", "chef", "capitaine"] }),
-    m(4, "cautériser", [syn("brûler"), assoc("brasier"), inc("falaise", "côte", "cau", "cô")], { variantes: ["cauteriser"], famille: ["cautère"] }),
+    m(4, "cautériser", [assoc("cicatriser"), syn("brûler"), inc("littoral", "côte", "cau", "cô")], { variantes: ["cauteriser"], famille: ["cautère"] }),
     m(5, "bout", [syn("extrémité"), assoc("chandelle")], { famille: ["aboutir", "debout"] }),
   ]),
-  e("e-340", "Ailes de cire", "Icare, ivre d'{1}, s'approcha trop du {2} ; sa {3} le perdit : la chute punit toujours la {4} et la {5}.", "l'orgueil", ["orgueil", "hubris"], [
+  e("e-340", "Ailes de cire", "Icare, ivre d'{1}, s'approcha trop du {2} ; sa {3} le perdit : la chute punit toujours la {4} et la {5}. Quel est ce trait de caractère ?", "l'orgueil", ["orgueil", "hubris"], [
     m(1, "ambition", [syn("aspiration"), assoc("Rastignac")], { famille: ["ambitieux", "ambitionner"] }),
     m(2, "soleil", [syn("astre"), assoc("Icare")], { famille: ["solaire", "ensoleillé"] }),
     m(3, "présomption", [syn("arrogance"), inc("Élysée", "président", "prés")], { variantes: ["presomption"], famille: ["présumer", "présomptueux"] }),
@@ -362,9 +362,9 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(5, "désespoir", [syn("détresse"), assoc("abîme")], { variantes: ["desespoir"], famille: ["espoir", "espérer", "espérance"] }),
   ]),
   e("e-350", "Loin du pays", "Chassé de sa {1}, Hugo vécut dix-neuf ans à Guernesey ; le {2} de la terre natale le rongeait ; ses {3} grondaient contre l'{4} ; seule la {5} le consolait.", "l'exil", ["exil"], [
-    m(1, "patrie", [syn("nation"), assoc("Marseillaise")], { famille: ["patriote", "patriotisme", "père", "paternel"] }),
-    m(2, "manque", [syn("absence"), assoc("sevrage")], { famille: ["manquer", "manquement"] }),
-    m(3, "poèmes", [syn("vers"), assoc("Châtiments"), inc("poire", "pomme", "po")], { variantes: ["poème", "poemes"], famille: ["poète", "poésie", "poétique"] }),
+    m(1, "patrie", [syn("nation"), inc("maternel", "paternel", "pat")], { famille: ["patriote", "patriotisme", "père", "paternel"] }),
+    m(2, "manque", [syn("absence"), inc("vérité", "mensonge", "man", "men")], { famille: ["manquer", "manquement"] }),
+    m(3, "poèmes", [assoc("vers"), contraire("prose"), inc("poire", "pomme", "po")], { variantes: ["poème", "poemes", "poésies", "poesies"], famille: ["poète", "poésie", "poétique"] }),
     m(4, "usurpateur", [syn("imposteur"), assoc("trône"), inc("érosion", "usure", "usur")], { famille: ["usurper", "usurpation"] }),
     m(5, "mer", [syn("océan"), assoc("Méditerranée")], { famille: ["marin", "maritime", "marée"] }),
   ]),

@@ -131,9 +131,9 @@ export const LOT5_NOMS_PROPRES: ListeNomsPropres[] = [
   ]),
   liste("np-519", "Personnages des Rougon-Macquart", [
     ["Nana", ["courtisane", "Muffat", inc("mec", "nana", "Nana", "nana")]],
-    ["Gervaise", ["lavoir", "Coupeau", "L'Assommoir"]],
-    ["Étienne Lantier", ["mineur", "Germinal", inc("rapide", "lent", "Lan", "len")], { variantes: ["Etienne Lantier"], partielles: ["Lantier"] }],
-    ["Octave Mouret", ["magasin", "Bonheur", inc("dur", "mou", "Mou", "mou")], { partielles: ["Mouret"] }],
+    ["Gervaise", ["Assommoir", "lavoir", "Coupeau"]],
+    ["Étienne Lantier", ["Germinal", "mineur", inc("rapide", "lent", "Lan", "len")], { variantes: ["Etienne Lantier"], partielles: ["Lantier"] }],
+    ["Octave Mouret", ["Bonheur", "magasin", inc("dur", "mou", "Mou", "mou")], { partielles: ["Mouret"] }],
   ]),
   liste("np-520", "Héros de Flaubert et de Stendhal", [
     ["Emma Bovary", ["Yonville", "arsenic", "Charles"], { partielles: ["Bovary", "Madame Bovary"] }],
@@ -154,8 +154,8 @@ export const LOT5_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Achille", ["Patrocle", "talon", inc("bûcheron", "hache", "Ach", "hach")]],
   ]),
   liste("np-523", "Divinités romaines", [
-    ["Janus", ["portes", "guerre", "visages"]],
-    ["Junon", ["paon", "Jupiter", inc("oui", "non", "non", "non", "fin")]],
+    ["Janus", ["janvier", "visages"]],
+    ["Junon", ["Jupiter", "femme", inc("oui", "non", "non", "non", "fin")]],
     ["Cérès", ["moissons", "Proserpine", "blé"], { variantes: ["Ceres"] }],
     ["Minerve", ["chouette", "sagesse", inc("crayon", "mine", "Min", "min")]],
   ]),
@@ -232,7 +232,7 @@ export const LOT5_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Herschel", ["infrarouge", "Uranus", inc("oxygène", "air", "Her", "air")], { variantes: ["William Herschel"] }],
   ]),
   liste("np-536", "Savants français", [
-    ["Ampère", ["Lyon", "intensité", inc("mère", "père", "père", "père", "fin")], { variantes: ["Ampere", "André-Marie Ampère"] }],
+    ["Ampère", ["électricité", "intensité", inc("mère", "père", "père", "père", "fin")], { variantes: ["Ampere", "André-Marie Ampère"] }],
     ["Fourier", ["chaleur", "séries", inc("sage", "fou", "Fou", "fou")], { variantes: ["Joseph Fourier"] }],
     ["Lamarck", ["girafe", "transformisme", inc("dalaï", "lama", "Lama", "lama")]],
     ["Cuvier", ["fossiles", "anatomie", "paléontologie"], { variantes: ["Georges Cuvier"] }],
@@ -241,7 +241,7 @@ export const LOT5_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Ada Lovelace", ["Byron", "Babbage", "programme"], { partielles: ["Lovelace"] }],
     ["Rosalind Franklin", ["Watson", "ADN", inc("euro", "franc", "Fran", "fran")], { partielles: ["Franklin"] }],
     ["Hypatie", ["Alexandrie", "mathématicienne", "lapidée"], { variantes: ["Hypatia"] }],
-    ["Émilie du Châtelet", ["Cirey", "Voltaire", inc("souris", "chat", "Châ", "cha")], { variantes: ["Emilie du Chatelet", "Madame du Châtelet"], partielles: ["du Châtelet", "Châtelet", "Chatelet"] }],
+    ["Émilie du Châtelet", ["Cirey", "Voltaire", inc("félin", "chat", "Châ", "cha")], { variantes: ["Emilie du Chatelet", "Madame du Châtelet"], partielles: ["du Châtelet", "Châtelet", "Chatelet"] }],
   ]),
   liste("np-538", "Compositeurs français", [
     ["Debussy", ["Pelléas", "faune", "impressionnisme"], { variantes: ["Claude Debussy"] }],
@@ -310,10 +310,10 @@ export const LOT5_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Sienne", ["Toscane", "Palio", inc("mienne", "sienne", "Sienne", "sienne")], { variantes: ["Siena"] }],
   ]),
   liste("np-549", "Villes ibériques", [
-    ["Séville", ["Andalousie", "Guadalquivir", inc("campagne", "ville", "ville", "ville", "fin")], { variantes: ["Seville", "Sevilla"] }],
-    ["Grenade", ["Boabdil", "Albaicín", inc("goupille", "grenade", "Grenade", "grenade")], { variantes: ["Granada"] }],
+    ["Séville", ["Andalousie", inc("résine", "sève", "Sév", "sève")], { variantes: ["Seville", "Sevilla"] }],
+    ["Grenade", ["Alhambra", inc("goupille", "grenade", "Grenade", "grenade")], { variantes: ["Granada"] }],
     ["Barcelone", ["Ramblas", "Gaudí", "Sagrada Família"], { variantes: ["Barcelona"] }],
-    ["Porto", ["Ribeira", "Douro", inc("fenêtre", "porte", "Port", "port")], { variantes: ["Oporto"] }],
+    ["Porto", ["Douro", "liqueur"], { variantes: ["Oporto"] }],
   ]),
   liste("np-550", "Villes allemandes", [
     ["Berlin", ["Spree", "Mur", inc("mouton", "berger", "Ber", "ber")]],

@@ -90,7 +90,7 @@ export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Maxwell", ["équations", "démon", inc("minimum", "maximum", "Max")]],
     ["Faraday", ["cage", "induction", inc("codes", "phares", "Far", "phar")]],
     ["Planck", ["constante", "quanta", inc("plafond", "plancher", "Plan")]],
-    ["Heisenberg", ["incertitude", "Copenhague", inc("Titanic", "iceberg", "berg", undefined, "fin")]],
+    ["Heisenberg", ["incertitude", inc("Titanic", "iceberg", "berg", undefined, "fin")]],
   ]),
   liste("np-313", "Révolutionnaires", [
     ["Danton", ["audace", "Cordeliers", inc("mon", "ton", "ton", undefined, "fin")]],
@@ -179,7 +179,7 @@ export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
   liste("np-327", "Grands de la chanson", [
     ["Brassens", ["Sète", "pipe", inc("jambe", "bras", "Bras")]],
     ["Brel", ["Amsterdam", "Marquises", "quitte"]],
-    ["Ferré", ["Monaco", "anarchie", inc("do", "ré", "ré", undefined, "fin")], { variantes: ["Ferre"] }],
+    ["Ferré", ["anarchie", "Aragon", inc("acier", "fer", "Fer", "fer")], { variantes: ["Ferre"] }],
     ["Barbara", ["aigle", "Nantes", inc("moustache", "barbe", "Barb")]],
   ]),
   liste("np-328", "Peintres espagnols", [
@@ -191,7 +191,7 @@ export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
   liste("np-329", "Écrivains italiens", [
     ["Dante", ["Béatrice", "Enfer", inc("dentiste", "dent", "Dan", "den")]],
     ["Pétrarque", ["Laure", "sonnets", inc("flèche", "arc", "arque", "arc", "fin")], { variantes: ["Petrarque"] }],
-    ["Boccace", ["Décaméron", "peste", inc("poisson", "bocal", "Bocca", "boca")]],
+    ["Boccace", ["Décaméron", inc("poisson", "bocal", "Bocca", "boca")]],
     ["Machiavel", ["Prince", "Médicis", inc("garrigue", "maquis", "Machi", "maqui")]],
   ]),
   liste("np-330", "Écrivains de langue allemande", [
@@ -292,7 +292,7 @@ export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
   ]),
   liste("np-346", "Divinités égyptiennes", [
     ["Anubis", ["chacal", "embaumement", inc("encore", "bis", "bis", undefined, "fin")]],
-    ["Thot", ["ibis", "scribe", "Hermopolis"]],
+    ["Thot", ["ibis", "scribe", inc("tard", "tôt", "Thot", "tô")]],
     ["Hathor", ["vache", "amour", inc("raison", "tort", "thor", "tort", "fin")]],
     ["Sekhmet", ["lionne", "guerre", inc("humide", "sec", "Sek", "sec")]],
   ]),

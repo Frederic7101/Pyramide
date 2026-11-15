@@ -97,11 +97,11 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(5, "symétrie", [syn("équilibre"), assoc("axe")], { variantes: ["symetrie"], famille: ["symétrique", "asymétrie", "métrique"] }),
   ]),
   e("e-362", "Descendre en bas", "Dire « monter en haut » trahit une {1} et une certaine {2} ; les {3} la condamnent, mais Molière en tire des effets {4}, et les poètes de l'{5}.", "le pléonasme", ["pléonasme", "pleonasme", "un pléonasme"], [
-    m(1, "redondance", [syn("répétition"), assoc("superflu")], { famille: ["redondant", "abondance", "onde"] }),
+    m(1, "redondance", [syn("répétition"), inc("valse", "danse", "dance", "danse", "fin")], { famille: ["redondant", "abondance", "onde"] }),
     m(2, "maladresse", [syn("gaucherie"), inc("bien", "mal", "mal")], { famille: ["maladroit", "adresse", "adroit"] }),
     m(3, "grammairiens", [syn("linguistes"), assoc("Vaugelas")], { variantes: ["grammairien"], famille: ["grammaire", "grammatical"] }),
     m(4, "comiques", [syn("drôles"), precise(contraire("tragiques"), "drôles amène aussi bizarres, étranges ; tragiques fixe le registre théâtral")], { variantes: ["comique"], famille: ["comédie", "comédien"] }),
-    m(5, "emphase", [syn("grandiloquence"), inc("étape", "phase", "phase", undefined, "fin")], { famille: ["emphatique"] }),
+    m(5, "emphase", [syn("grandiloquence"), inc("bissextile", "an", "em", "an")], { famille: ["emphatique"] }),
   ]),
   e("e-363", "Plouf, vroum, miaou", "« Tic-tac » cherche à {1} le bruit de l'horloge ; ce mot {2} est comme un {3} des choses ; la bande {4} en raffole, jusque dans ses {5}.", "l'onomatopée", ["onomatopée", "onomatopee", "une onomatopée"], [
     m(1, "imiter", [syn("copier"), assoc("singe")], { variantes: ["imite"], famille: ["imitation", "imitateur", "inimitable"] }),
@@ -140,7 +140,7 @@ export const LOT6_ENIGMES: Enigme[] = [
   ]),
   e("e-368", "Valmont et Merteuil", "Souvent {1}, le roué méprise les {2} ; Valmont, séducteur {3}, enchaîne les {4} jusqu'à sa {5}.", "le libertinage", ["libertinage", "le libertin", "libertin"], [
     m(1, "athée", [syn("mécréant"), inc("café", "thé", "thée", "thé", "fin")], { variantes: ["athee", "athées"], famille: ["athéisme", "théisme", "théologie"] }),
-    m(2, "dogmes", [syn("credo"), assoc("Église")], { variantes: ["dogme"], famille: ["dogmatique", "dogmatisme"] }),
+    m(2, "dogmes", [syn("credo"), inc("molosse", "dogue", "dog")], { variantes: ["dogme"], famille: ["dogmatique", "dogmatisme"] }),
     m(3, "impénitent", [syn("incorrigible"), inc("pair", "impair", "imp")], { variantes: ["impenitent"], famille: ["pénitent", "pénitence", "repentir"] }),
     m(4, "conquêtes", [syn("victoires"), assoc("amoureuses")], { variantes: ["conquête", "conquetes"], famille: ["conquérir", "conquérant", "quête"] }),
     m(5, "chute", [syn("déchéance"), assoc("Camus")], { famille: ["chuter"] }),

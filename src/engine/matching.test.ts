@@ -51,6 +51,12 @@ describe("clePhonetique et reponseCorrectePhonetique (noms propres)", () => {
     expect(reponseCorrectePhonetique("Marseile", "Marseille")).toBe(true);
   });
 
+  it("tolère une lettre de différence dans un nom d'au moins 7 lettres, pas dans un nom court", () => {
+    expect(reponseCorrectePhonetique("Shéhérazad", "Shéhérazade")).toBe(true);
+    expect(reponseCorrectePhonetique("Pétrarqe", "Pétrarque")).toBe(true);
+    expect(reponseCorrectePhonetique("Moret", "Monet")).toBe(false);
+  });
+
   it("refuse des noms qui se prononcent différemment", () => {
     expect(reponseCorrectePhonetique("Manet", "Monet")).toBe(false);
   });

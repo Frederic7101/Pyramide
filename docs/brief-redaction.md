@@ -145,3 +145,17 @@ Ne modifie AUCUN autre fichier que le tien : ni `index.ts`, ni les autres lots.
 **E. La brique « contraire » (consigne de Dico).** Dico peut dire le mot « contraire » : c'est une consigne qui demande à Syno de dire le contraire, soit du sens de la 1re brique, soit de la réponse précédente de Syno (quand Syno vient de proposer un mot refusé, c'est le contraire de ce mot). Elle s'écrit `decl("contraire")` (déclinaison) et se place après une brique qui a déjà amené quelque chose, jamais en 1re position. Elle sert à dire « l'inverse de ce que tu penses » sans ajouter un nouveau mot : « faible + contraire → fort » (le contraire de la 1re brique) ; « chaud + froid + contraire → … » est à éviter (redondant). Elle compte comme une brique pour la mise. Syno ordinateur et l'arbitre la connaissent déjà (server/syno.ts, server/arbitre.ts).
 
 **F. Surnoms des noms propres.** Seuls les mots du NOM lui-même sont interdits comme briques. Un surnom accepté comme réponse (« Saint Louis » pour Louis IX) se déclare dans `variantes` ET dans `surnoms` : ses mots restent permis comme briques (« Saint » est permis pour Louis IX, « Louis » ne l'est pas). Un DIMINUTIF du nom ou d'un de ses mots n'est pas un surnom à déclarer : il est interdit (« Cloclo » pour Claude François, « Indy » pour Indiana Jones). Sans `surnoms`, tous les mots des `variantes` sont interdits.
+
+## Règles ajoutées après les évaluations de novembre 2026
+
+**G. Incitation plutôt qu'association en 2e ou 3e brique** dès que plusieurs mots conviennent encore par le sens (« valeur + médaille » laisse « prix » ; « peur + Dieu » laisse « terreur »). Une association placée en 3e brique est souvent lue comme une incitation ratée (« multitude + bain » : Syno cherche un son dans « bain »). L'incitation fait deviner de préférence le DÉBUT du mot (« résine » → sève → Séville vaut mieux que « campagne » → ville).
+
+**H. Bonnes incitations relevées par l'utilisateur** : les possessifs vont par séries (ma/ta/sa, mon/ton/son, mes/tes/ses, nos/vos/leurs : « ta » → sa → saveur) ; les séries cycliques font deviner l'élément SUIVANT (« été » → automne, « lundi » → mardi) ; dur → mou, champs → prés, maternel → paternel, rectal → anal, bissextile → an, félin → chat, Candia → lait, slam → rap, littoral → côte.
+
+**I. Un nom commun ne se fait pas deviner en commençant par une personne** (« Carnot » puis « Flamel » font chercher un métier) : commencer par le domaine ou le mot lié (« physique », « pierre »), placer la personne ensuite.
+
+**J. Pas de brique redondante** : une 2e brique qui répète la 1re (« clair + trouble », « vibrer + feuille ») ou qui reprend le texte de l'énigme (« Richter » quand le texte cite déjà l'échelle de Richter) est perdue ; mieux vaut garder une brique pour une déclinaison (« court » quand « ornementation » ou « ondulations » menacent).
+
+**K. Le texte de l'énigme dit ce qu'on cherche** quand il décrit une personne ou une pratique : finir par une question (« Quel est ce trait de caractère ? », « Quel sentiment le domine ? ») ; si le texte décrit une personne, accepter aussi l'adjectif (« colérique » pour « la colère »).
+
+**L. Noms propres tirés d'une œuvre** : commencer par le titre de l'œuvre (en un mot), puis préciser le personnage, puis l'incitation (« Assommoir + lavoir » pour Gervaise ; « Bonheur + magasin + dur » pour Octave Mouret). Pour une ville, partir du monument ou de la région les plus connus (« Alhambra » pour Grenade, « Douro » pour Porto), pas d'un nom savant (« Boabdil », « Albaicín »).

@@ -83,7 +83,10 @@ export function reponseCorrectePhonetique(reponse: string, attendu: string, vari
     const cle = clePhonetique(formeComparable(c));
     const n = cle.split(" ").length;
     if (cle === "" || mots.length < n) return false;
-    return clePhonetique(mots.slice(-n).join(" ")) === cle || clePhonetique(mots.slice(0, n).join(" ")) === cle;
+    if (clePhonetique(mots.slice(-n).join(" ")) === cle || clePhonetique(mots.slice(0, n).join(" ")) === cle) return true;
+    // Une lettre oubliée, ajoutée ou changée dans un nom d'au moins 7 lettres (« Shéhérazad » pour « Shéhérazade »).
+    const attendu = formeComparable(c);
+    return attendu.length >= 7 && Math.abs(attendu.length - mots.join(" ").length) <= 1 && distance(attendu, mots.join(" ")) <= 1;
   });
 }
 

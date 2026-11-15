@@ -1,5 +1,5 @@
 import type { Brique, Enigme, MotEnigme } from "../engine/types";
-import { assoc, contraire, inc, precise, syn } from "./briques";
+import { assoc, contraire, decl, inc, precise, syn } from "./briques";
 
 /**
  * Lot 5 A : 25 énigmes de niveau moyen (sciences, techniques, histoire, géographie, arts,
@@ -40,8 +40,8 @@ export const LOT5A_ENIGMES: Enigme[] = [
   ]),
   e("e-504", "La Bible à quarante-deux lignes", "Des {1} mobiles coulés dans un {2}, une {3} à vis et de l'{4} grasse : l'atelier de Mayence fit du {5} un bien partagé.", "l'imprimerie", ["imprimerie", "l'impression", "impression"], [
     m(1, "caractères", [syn("lettres"), assoc("Bruyère")], { variantes: ["caractère", "caracteres"], famille: ["caractériser", "caractéristique"] }),
-    m(2, "moule", [syn("matrice"), assoc("frites")], { famille: ["mouler", "moulage"] }),
-    m(3, "presse", [syn("journaux"), assoc("citron")], { famille: ["presser", "pression", "pressoir"] }),
+    m(2, "moule", [syn("matrice"), inc("dur", "mou", "mou")], { famille: ["mouler", "moulage"] }),
+    m(3, "presse", [syn("journaux"), inc("champs", "prés", "pre", "pré")], { famille: ["presser", "pression", "pressoir"] }),
     m(4, "encre", [assoc("plume", "paire"), assoc("seiche")], { famille: ["encrier", "encrer"] }),
     m(5, "savoir", [syn("connaissance"), assoc("vivre")], { famille: ["savant", "su"] }),
   ]),
@@ -117,10 +117,10 @@ export const LOT5A_ENIGMES: Enigme[] = [
   ]),
   e("e-515", "Le cheval de fer", "Son {1} chauffe l'eau ; à la {2}, on y jette le {3} ; elle tire les {4} sur les {5}.", "la locomotive", ["locomotive", "la locomotive à vapeur"], [
     m(1, "foyer", [syn("âtre"), assoc("famille")]),
-    m(2, "pelle", [syn("bêche"), assoc("seau")], { famille: ["pelleter", "pelletée", "pelleteuse"] }),
+    m(2, "pelle", [syn("bêche"), assoc("pioche")], { famille: ["pelleter", "pelletée", "pelleteuse"] }),
     m(3, "charbon", [syn("houille"), assoc("mine")], { famille: ["charbonnier", "carbone", "carboniser"] }),
     m(4, "wagons", [syn("voitures"), assoc("bestiaux")], { variantes: ["wagon"], famille: ["wagonnet"] }),
-    m(5, "rails", [assoc("traverses", "voisin"), assoc("ballast"), inc("ironiser", "railler", "rail")], { variantes: ["rail"], famille: ["dérailler", "déraillement"] }),
+    m(5, "rails", [syn("barre"), assoc("train"), inc("ironiser", "railler", "rail")], { variantes: ["rail"], famille: ["dérailler", "déraillement"] }),
   ]),
   e("e-516", "Piqûre de rappel", "On va {1} un {2} affaibli ; le corps produit des {3} et acquiert une {4} contre l'{5}.", "le vaccin", ["vaccin", "la vaccination", "vaccination"], [
     m(1, "injecter", [syn("inoculer"), assoc("seringue"), inc("supérieur", "inférieur", "in")], { famille: ["injection", "jeter"] }),
@@ -134,13 +134,13 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(2, "lamelle", [syn("feuillet"), assoc("champignon"), inc("alpaga", "lama", "lam")], { variantes: ["lamelles"], famille: ["lame", "laminer"] }),
     m(3, "bactéries", [syn("microbes"), assoc("antibiotique")], { variantes: ["bactérie", "bacteries"], famille: ["bactérien", "bactériologie"] }),
     m(4, "netteté", [syn("précision"), precise(contraire("flou"), "précision amène aussi exactitude ; flou oriente vers la qualité de l'image")], { variantes: ["nettete"], famille: ["net", "nettoyer"] }),
-    m(5, "grossissement", [syn("agrandissement"), assoc("loupe")], { famille: ["gros", "grossir", "grosseur"] }),
+    m(5, "grossissement", [syn("agrandissement"), inc("caverne", "grotte", "gro")], { famille: ["gros", "grossir", "grosseur"] }),
   ]),
   e("e-518", "Colère des profondeurs", "Deux {1} glissent l'une contre l'autre ; des {2} se propagent depuis l'{3} ; l'échelle de Richter mesure la {4} ; puis viennent les {5}.", "le séisme", ["séisme", "seisme", "le tremblement de terre", "tremblement de terre"], [
     m(1, "plaques", [syn("dalles"), assoc("tectonique")], { variantes: ["plaque"], famille: ["plaquer", "placage"] }),
-    m(2, "ondes", [syn("vibrations"), assoc("radio")], { variantes: ["onde"], famille: ["ondulation", "onduler", "inonder"] }),
+    m(2, "ondes", [syn("vibrations"), assoc("radio"), decl("court")], { variantes: ["onde"], famille: ["ondulation", "onduler", "inonder"] }),
     m(3, "épicentre", [syn("foyer"), inc("blé", "épi", "épi")], { variantes: ["epicentre"], famille: ["centre", "central"] }),
-    m(4, "magnitude", [syn("ampleur"), assoc("Richter")]),
+    m(4, "magnitude", [syn("ampleur"), inc("nabab", "magnat", "magn")]),
     m(5, "répliques", [syn("ripostes"), assoc("secousses")], { variantes: ["réplique", "repliques"], famille: ["répliquer"] }),
   ]),
   e("e-519", "Au bout des doigts", "Caché derrière le {1}, l'artiste tire les {2} ; la poupée de {3} s'anime ; les enfants crient quand surgit le {4} armé de son {5}.", "la marionnette", ["marionnette", "les marionnettes", "le guignol", "guignol"], [
@@ -172,7 +172,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(5, "vertige", [syn("tournis"), assoc("hauteurs")], { famille: ["vertigineux"] }),
   ]),
   e("e-523", "Ouvrage d'art romain", "Les {1} romains bâtirent ces {2} superposées ; une légère {3} permet à l'eau de {4} jusqu'aux {5} de la cité.", "l'aqueduc", ["aqueduc", "un aqueduc"], [
-    m(1, "ingénieurs", [syn("bâtisseurs"), assoc("Polytechnique")], { variantes: ["ingénieur", "ingenieurs"], famille: ["ingénieux", "génie", "ingénierie"] }),
+    m(1, "ingénieurs", [syn("techniciens"), assoc("Polytechnique")], { variantes: ["ingénieur", "ingenieurs"], famille: ["ingénieux", "génie", "ingénierie"] }),
     m(2, "arches", [syn("voûtes"), assoc("Noé")], { variantes: ["arche"], famille: ["arc", "arcade"] }),
     m(3, "pente", [syn("déclivité"), assoc("savonneuse")], { famille: ["pentu"] }),
     m(4, "couler", [syn("ruisseler"), assoc("navire")], { famille: ["coulée", "écouler", "coulant"] }),
