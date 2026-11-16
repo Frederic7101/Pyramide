@@ -38,7 +38,7 @@ export const LOT7_NOMS_MOYEN: ListeNomsPropres[] = [
   moyen("np-553", "Grands chefs cuisiniers", [
     ["Paul Bocuse", ["Lyon", "Collonges"], { partielles: ["Bocuse"] }],
     ["Escoffier", ["Melba", "Ritz"], { variantes: ["Auguste Escoffier"] }],
-    ["Joël Robuchon", ["purée", "Michelin", inc("tunique", "robe", "Rob", "rob")], { variantes: ["Joel Robuchon"], partielles: ["Robuchon"] }],
+    ["Joël Robuchon", ["purée", "Michelin"], { variantes: ["Joel Robuchon"], partielles: ["Robuchon"] }],
     ["Alain Ducasse", ["Plaza", "Monaco", inc("duchesse", "duc", "Duc", "duc")], { partielles: ["Ducasse"] }],
   ]),
   moyen("np-554", "Fleuves d'Afrique", [
@@ -78,7 +78,7 @@ export const LOT7_NOMS_MOYEN: ListeNomsPropres[] = [
     ["Santorin", ["caldeira", "Cyclades"], { variantes: ["Santorini"] }],
   ]),
   moyen("np-560", "Capitales d'Amérique du Sud", [
-    ["Lima", ["Pérou", inc("râpe", "lime", "Lim", "lim")]],
+    ["Lima", ["Pérou", "Pacifique"]],
     ["Bogota", ["Colombie", "altitude"], { variantes: ["Bogotá"] }],
     ["Caracas", ["Venezuela", "Bolivar"]],
     ["Quito", ["Équateur", "volcans"]],
@@ -176,29 +176,29 @@ export const LOT7_NOMS_MOYEN: ListeNomsPropres[] = [
 ];
 
 export const LOT7_NOMS_DIFFICILE: ListeNomsPropres[] = [
-  difficile("np-376", "Préraphaélites", [
-    ["Rossetti", ["Beata", "Siddal"], { variantes: ["Dante Gabriel Rossetti"] }],
-    ["Millais", ["Ophélie", "noyée"], { variantes: ["John Everett Millais"] }],
-    ["Burne-Jones", ["Morris", "vitraux"], { variantes: ["Edward Burne-Jones", "Burne Jones"] }],
-    ["Waterhouse", ["Shalott", "nymphes"], { variantes: ["John William Waterhouse"] }],
+  difficile("np-376", "Peintres réalistes et de la vie moderne", [
+    ["Courbet", ["Ornans", "Enterrement"], { variantes: ["Gustave Courbet"] }],
+    ["Millet", ["Angélus", "glaneuses"], { variantes: ["Jean-François Millet"] }],
+    ["Manet", ["Olympia", "Déjeuner"], { variantes: ["Édouard Manet", "Edouard Manet"] }],
+    ["Degas", ["danseuses", "Opéra"], { variantes: ["Edgar Degas"] }],
   ]),
   difficile("np-377", "Philosophes de Rome", [
     ["Sénèque", ["Néron", "Lucilius"], { variantes: ["Seneque"] }],
-    ["Lucrèce", ["atomes", "clinamen"], { variantes: ["Lucrece"] }],
+    ["Lucrèce", ["atomes", "Nature"], { variantes: ["Lucrece"] }],
     ["Cicéron", ["Catilina", "orateur"], { variantes: ["Ciceron"] }],
     ["Épictète", ["esclave", "Manuel"], { variantes: ["Epictete"] }],
   ]),
-  difficile("np-378", "Compositeurs de la Renaissance", [
-    ["Josquin des Prés", ["Déploration", "Ockeghem"], { variantes: ["Josquin des Prez"], partielles: ["Josquin"] }],
-    ["Palestrina", ["Trente", "polyphonie"]],
-    ["Roland de Lassus", ["Mons", "Munich"], { variantes: ["Orlande de Lassus"], partielles: ["Lassus"] }],
-    ["Clément Janequin", ["oiseaux", "Marignan"], { variantes: ["Clement Janequin"], partielles: ["Janequin"] }],
+  difficile("np-378", "Compositeurs de musiques de films", [
+    ["Michel Legrand", ["Parapluies", "Cherbourg"], { partielles: ["Legrand"] }],
+    ["Ennio Morricone", ["western", "Leone"], { partielles: ["Morricone"] }],
+    ["John Williams", ["Spielberg", "Jedi"]],
+    ["Maurice Jarre", ["Lawrence", "Jivago"], { partielles: ["Jarre"] }],
   ]),
   difficile("np-379", "Mathématiciens français", [
     ["Évariste Galois", ["duel", "groupes"], { variantes: ["Evariste Galois"], partielles: ["Galois"] }],
     ["Henri Poincaré", ["conjecture", "chaos"], { variantes: ["Henri Poincare"], partielles: ["Poincaré", "Poincare"] }],
     ["Laplace", ["démon", "transformée"], { variantes: ["Pierre-Simon de Laplace", "Pierre-Simon Laplace"] }],
-    ["Cauchy", ["suites", "intégrale"], { variantes: ["Augustin Cauchy", "Augustin-Louis Cauchy"] }],
+    ["D'Alembert", ["Encyclopédie", "Diderot"], { variantes: ["d'Alembert", "Alembert", "Jean le Rond d'Alembert"] }],
   ]),
   difficile("np-380", "Architectes contemporains", [
     ["Renzo Piano", ["Beaubourg", "Shard"], { partielles: ["Piano"] }],
@@ -210,30 +210,30 @@ export const LOT7_NOMS_DIFFICILE: ListeNomsPropres[] = [
     ["Mishima", ["seppuku", "Pavillon"], { variantes: ["Yukio Mishima"] }],
     ["Murakami", ["Kafka", "jazz"], { variantes: ["Haruki Murakami"] }],
     ["Kawabata", ["Nobel", "Kyoto"], { variantes: ["Yasunari Kawabata"] }],
-    ["Tanizaki", ["ombre", "Éloge"], { variantes: ["Junichiro Tanizaki", "Jun'ichirō Tanizaki"] }],
+    ["Bashō", ["haïkus", "grenouille"], { variantes: ["Basho", "Matsuo Bashō"] }],
   ]),
-  difficile("np-382", "Cinéastes russes et soviétiques", [
-    ["Eisenstein", ["Potemkine", "Odessa"], { variantes: ["Sergueï Eisenstein", "Serguei Eisenstein"] }],
-    ["Tarkovski", ["Solaris", "Stalker"], { variantes: ["Tarkovsky", "Andreï Tarkovski"] }],
-    ["Dziga Vertov", ["caméra", "Kinoglaz"], { partielles: ["Vertov"] }],
-    ["Poudovkine", ["Mère", "Gorki"], { variantes: ["Pudovkin", "Vsevolod Poudovkine"] }],
+  difficile("np-382", "Cinéastes français contemporains", [
+    ["Jean-Pierre Jeunet", ["Amélie", "Delicatessen"], { variantes: ["Jean Pierre Jeunet"], partielles: ["Jeunet"] }],
+    ["Agnès Varda", ["Cléo", "glaneurs"], { variantes: ["Agnes Varda"], partielles: ["Varda"] }],
+    ["Claude Lelouch", ["homme", "femme"], { partielles: ["Lelouch"] }],
+    ["Jacques Audiard", ["Prophète", "Palme"], { partielles: ["Audiard"] }],
   ]),
   difficile("np-383", "Batailles de la guerre de Cent Ans", [
     ["Crécy", ["archers", "Édouard"], { variantes: ["Crecy"] }],
     ["Orléans", ["Jeanne", "siège"], { variantes: ["Orleans"] }],
     ["Azincourt", ["Henry", "boue"]],
-    ["Castillon", ["canons", "Talbot"]],
+    ["Poitiers", ["Jean", "captif"]],
   ]),
   difficile("np-384", "Pères fondateurs américains", [
     ["Jefferson", ["Déclaration", "Monticello"], { variantes: ["Thomas Jefferson"] }],
     ["Benjamin Franklin", ["paratonnerre", "Passy"], { partielles: ["Franklin"] }],
     ["Alexander Hamilton", ["Trésor", "duel"], { partielles: ["Hamilton"] }],
-    ["John Adams", ["Boston", "Quincy"], { partielles: ["Adams"] }],
+    ["John Adams", ["deuxième", "président"], { partielles: ["Adams"] }],
   ]),
   difficile("np-385", "Théologiens et mystiques", [
     ["Thomas d'Aquin", ["Somme", "scolastique"], { variantes: ["saint Thomas d'Aquin", "Thomas d Aquin"] }],
     ["Augustin", ["Hippone", "Confessions"], { variantes: ["saint Augustin"] }],
-    ["Eckhart", ["rhénan", "détachement"], { variantes: ["Maître Eckhart", "Maitre Eckhart"] }],
+    ["Bossuet", ["Meaux", "oraisons"], { variantes: ["Jacques-Bénigne Bossuet"] }],
     ["Thérèse d'Avila", ["Carmel", "extase"], { variantes: ["sainte Thérèse d'Avila", "Therese d'Avila"] }],
   ]),
   difficile("np-386", "Économistes", [
@@ -254,11 +254,11 @@ export const LOT7_NOMS_DIFFICILE: ListeNomsPropres[] = [
     ["Lacan", ["miroir", "Séminaire"], { variantes: ["Jacques Lacan"] }],
     ["Adler", ["infériorité", "complexe"], { variantes: ["Alfred Adler"] }],
   ]),
-  difficile("np-389", "Dynasties chinoises", [
-    ["Ming", ["porcelaine", "Cité"]],
-    ["Han", ["papier", "soie"]],
-    ["Tang", ["poésie", "Xi'an"]],
-    ["Qing", ["Mandchous", "Puyi"], { variantes: ["Ts'ing", "Tsing"] }],
+  difficile("np-389", "Cités disparues de l'Antiquité", [
+    ["Babylone", ["Hammurabi", "jardins"]],
+    ["Carthage", ["Hannibal", "Didon"]],
+    ["Troie", ["cheval", "Priam"]],
+    ["Pompéi", ["Vésuve", "cendres"], { variantes: ["Pompei"] }],
   ]),
   difficile("np-390", "Civilisations précolombiennes", [
     ["Aztèques", ["Tenochtitlan", "Cortés"], { variantes: ["Azteques", "Aztèque"] }],
@@ -278,20 +278,20 @@ export const LOT7_NOMS_DIFFICILE: ListeNomsPropres[] = [
     ["Scrooge", ["Noël", "avare"], { variantes: ["Ebenezer Scrooge"] }],
     ["Pip", ["Estella", "Espérances"]],
   ]),
-  difficile("np-393", "Héros de l'Énéide", [
-    ["Énée", ["Troie", "Virgile"], { variantes: ["Enee"] }],
-    ["Didon", ["Carthage", "bûcher"]],
-    ["Turnus", ["Rutules", "Lavinia"]],
-    ["Ascagne", ["Iule", "Albe"]],
+  difficile("np-393", "Héros de l'Ancien Testament", [
+    ["Moïse", ["Sinaï", "Tables"], { variantes: ["Moise"] }],
+    ["Samson", ["cheveux", "Dalila"]],
+    ["David", ["Goliath", "fronde"]],
+    ["Noé", ["arche", "déluge"], { variantes: ["Noe"] }],
   ]),
-  difficile("np-394", "Peintres du Quattrocento", [
-    ["Masaccio", ["Brancacci", "Trinité"]],
-    ["Uccello", ["Romano", "perspective"], { variantes: ["Paolo Uccello"] }],
-    ["Piero della Francesca", ["Arezzo", "Urbino"], { partielles: ["Piero"] }],
-    ["Mantegna", ["Mantoue", "raccourci"], { variantes: ["Andrea Mantegna"] }],
+  difficile("np-394", "Sculpteurs français", [
+    ["Bartholdi", ["Liberté", "Belfort"], { variantes: ["Auguste Bartholdi"] }],
+    ["Carpeaux", ["Danse", "Opéra"], { variantes: ["Jean-Baptiste Carpeaux"] }],
+    ["Maillol", ["Banyuls", "Méditerranée"], { variantes: ["Aristide Maillol"] }],
+    ["Pompon", ["ours", "blanc"], { variantes: ["François Pompon"] }],
   ]),
   difficile("np-395", "Ballets du répertoire", [
-    ["Giselle", ["willis", "Adam"]],
+    ["Giselle", ["Adam", "folie"]],
     ["Coppélia", ["automate", "Delibes"], { variantes: ["Coppelia"] }],
     ["Casse-Noisette", ["Noël", "Dragée"], { variantes: ["Casse-noisette", "Casse Noisette"] }],
     ["Boléro", ["Ravel", "crescendo"], { variantes: ["Bolero"] }],
@@ -304,7 +304,7 @@ export const LOT7_NOMS_DIFFICILE: ListeNomsPropres[] = [
   ]),
   difficile("np-397", "Tsars et tsarines", [
     ["Pierre le Grand", ["Saint-Pétersbourg", "barbes"], { variantes: ["Pierre Ier"] }],
-    ["Ivan le Terrible", ["Kazan", "opritchnina"], { variantes: ["Ivan IV"] }],
+    ["Ivan le Terrible", ["Kazan", "fils"], { variantes: ["Ivan IV"] }],
     ["Catherine II", ["Diderot", "Potemkine"], { variantes: ["Catherine la Grande", "Catherine 2"] }],
     ["Nicolas II", ["Raspoutine", "Ekaterinbourg"], { variantes: ["Nicolas 2"] }],
   ]),
@@ -312,13 +312,13 @@ export const LOT7_NOMS_DIFFICILE: ListeNomsPropres[] = [
     ["Luther", ["Wittenberg", "thèses"], { variantes: ["Martin Luther"] }],
     ["Calvin", ["Genève", "prédestination"], { variantes: ["Jean Calvin"] }],
     ["Jan Hus", ["Prague", "bûcher"], { variantes: ["Jean Hus"], partielles: ["Hus"] }],
-    ["Zwingli", ["Zurich", "Kappel"], { variantes: ["Ulrich Zwingli"] }],
+    ["Zwingli", ["Zurich", "Suisse"], { variantes: ["Ulrich Zwingli"] }],
   ]),
-  difficile("np-399", "Égéries et muses", [
-    ["Lou Andreas-Salomé", ["Nietzsche", "Rilke"], { variantes: ["Lou Andreas Salomé", "Lou Salomé"], partielles: ["Andreas-Salomé", "Salomé"] }],
-    ["Alma Mahler", ["Gropius", "Kokoschka"], { partielles: ["Alma"] }],
-    ["Camille Claudel", ["Rodin", "Valse"], { partielles: ["Claudel"] }],
-    ["Juliette Drouet", ["Hugo", "Guernesey"], { partielles: ["Drouet"] }],
+  difficile("np-399", "Favorites royales", [
+    ["Madame de Pompadour", ["marquise", "Sèvres"], { variantes: ["la Pompadour", "marquise de Pompadour"], partielles: ["Pompadour"] }],
+    ["Madame du Barry", ["comtesse", "guillotinée"], { variantes: ["la du Barry", "comtesse du Barry", "Madame Du Barry"], partielles: ["du Barry", "Du Barry", "Barry"] }],
+    ["Diane de Poitiers", ["Chenonceau", "Henri"], { partielles: ["Diane"] }],
+    ["Madame de Montespan", ["Athénaïs", "poisons"], { variantes: ["la Montespan", "marquise de Montespan"], partielles: ["Montespan"] }],
   ]),
   difficile("np-400", "Massifs du monde", [
     ["Himalaya", ["Everest", "sherpas"]],
