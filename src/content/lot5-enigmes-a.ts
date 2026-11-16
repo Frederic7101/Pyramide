@@ -36,7 +36,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(2, "tige", [syn("tringle"), assoc("fleur")]),
     m(3, "foudre", [syn("éclair"), assoc("Zeus")], { famille: ["foudroyer", "foudroyant"] }),
     m(4, "câble", [syn("filin"), assoc("télévision")], { variantes: ["cable"], famille: ["câbler", "câblage"] }),
-    m(5, "incendie", [syn("brasier"), assoc("pompiers"), inc("supérieur", "inférieur", "in")], { famille: ["incendier", "incendiaire"] }),
+    m(5, "incendie", [syn("brasier"), assoc("pompiers")], { famille: ["incendier", "incendiaire"] }),
   ]),
   e("e-504", "La Bible à quarante-deux lignes", "Des {1} mobiles coulés dans un {2}, une {3} à vis et de l'{4} grasse : l'atelier de Mayence fit du {5} un bien partagé.", "l'imprimerie", ["imprimerie", "l'impression", "impression"], [
     m(1, "caractères", [syn("lettres"), assoc("Bruyère")], { variantes: ["caractère", "caracteres"], famille: ["caractériser", "caractéristique"] }),
@@ -110,7 +110,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
   ]),
   e("e-514", "Le secret de maître Cornille", "Ses {1} tournent sous la brise ; la {2} broie le {3} ; on en tire la {4} ; Don Quichotte, lui, y voyait des {5}.", "le moulin à vent", ["moulin à vent", "moulin a vent", "le moulin", "moulin"], [
     m(1, "ailes", [syn("voilure"), assoc("avion")], { variantes: ["aile"], famille: ["ailé", "aileron"] }),
-    m(2, "meule", [assoc("pilon", "voisin"), assoc("foin")], { famille: ["meulière", "meuler"] }),
+    m(2, "meule", [assoc("foin", "voisin"), assoc("comté")], { famille: ["meulière", "meuler"] }),
     m(3, "blé", [assoc("céréale", "genre"), assoc("épi")], { variantes: ["ble", "blés"] }),
     m(4, "farine", [assoc("semoule", "voisin"), assoc("crêpes")], { famille: ["fariner", "farineux", "enfariner"] }),
     m(5, "géants", [syn("colosses"), assoc("Gargantua")], { variantes: ["géant", "geants"], famille: ["gigantesque", "gigantisme"] }),
@@ -123,7 +123,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(5, "rails", [syn("barre"), assoc("train"), inc("ironiser", "railler", "rail")], { variantes: ["rail"], famille: ["dérailler", "déraillement"] }),
   ]),
   e("e-516", "Piqûre de rappel", "On va {1} un {2} affaibli ; le corps produit des {3} et acquiert une {4} contre l'{5}.", "le vaccin", ["vaccin", "la vaccination", "vaccination"], [
-    m(1, "injecter", [syn("inoculer"), assoc("seringue"), inc("supérieur", "inférieur", "in")], { famille: ["injection", "jeter"] }),
+    m(1, "injecter", [syn("inoculer"), assoc("seringue")], { famille: ["injection", "jeter"] }),
     m(2, "virus", [assoc("microbe", "voisin"), assoc("informatique")], { famille: ["viral", "virulent"] }),
     m(3, "anticorps", [assoc("antigène", "paire"), assoc("défenses")], { famille: ["corps", "corporel"] }),
     m(4, "immunité", [syn("protection"), assoc("parlementaire")], { variantes: ["immunite"], famille: ["immunisé", "immuniser", "immun"] }),

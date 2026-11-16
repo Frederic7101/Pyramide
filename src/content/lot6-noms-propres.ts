@@ -72,7 +72,7 @@ export const LOT6_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Edmund Hillary", ["Everest", "Tenzing", inc("elle", "il", "Hil", "il", "milieu")], { partielles: ["Hillary"] }],
     ["Reinhold Messner", ["oxygène", "quatorze", inc("curé", "messe", "Mess", "mess", "milieu")], { partielles: ["Messner"] }],
     ["Maurice Herzog", ["Annapurna", "Lachenal", "doigts"], { partielles: ["Herzog"] }],
-    ["Walter Bonatti", ["Dru", "K2", inc("mauvaise", "bonne", "Bon", "bon", "milieu")], { partielles: ["Bonatti"] }],
+    ["George Mallory", ["Everest", "disparu"], { partielles: ["Mallory"] }],
   ]),
   liste("np-360", "Conquérants d'Orient", [
     ["Gengis Khan", ["Mongols", "Temüdjin", "horde"], { variantes: ["Genghis Khan", "Gengis Kahn"], partielles: ["Gengis"] }],
@@ -129,10 +129,10 @@ export const LOT6_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Brahma", ["créateur", "lotus", inc("jambe", "bras", "Bra")]],
   ]),
   liste("np-369", "Personnages de Jules Verne", [
-    ["Nemo", ["Nautilus", "Ned", inc("Pinocchio", "nez", "Ne", "ne")], { variantes: ["Capitaine Nemo"] }],
+    ["Nemo", ["Nautilus", "capitaine"], { variantes: ["Capitaine Nemo"] }],
     ["Michel Strogoff", ["tsar", "courrier", "Sibérie"], { partielles: ["Strogoff"] }],
     ["Passepartout", ["Fogg", "valet", inc("rien", "tout", "tout", "tout", "fin")]],
-    ["Robur", ["Albatros", "dirigeable", inc("jupe", "robe", "Rob")]],
+    ["Ned Land", ["harponneur", "Canadien"], { partielles: ["Land"] }],
   ]),
   liste("np-370", "Personnages de romans russes", [
     ["Raskolnikov", ["hache", "Sonia", "châtiment"], { variantes: ["Raskolnikoff", "Raskolnikof"] }],

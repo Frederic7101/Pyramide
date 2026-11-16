@@ -215,7 +215,7 @@ export const LOT5_NOMS_PROPRES: ListeNomsPropres[] = [
   ]),
   liste("np-533", "Grands explorateurs", [
     ["James Cook", ["Endeavour", "Hawaï", inc("Bond", "James", "James")], { variantes: ["capitaine Cook"], partielles: ["Cook"] }],
-    ["Ibn Battûta", ["Tanger", "Rihla", inc("haut", "bas", "Ba", "ba")], { variantes: ["Ibn Battuta", "Ibn Battouta"], partielles: ["Battûta", "Battuta"] }],
+    ["Champlain", ["Québec", "fondateur"], { variantes: ["Samuel de Champlain"] }],
     ["Livingstone", ["Stanley", "Zambèze", "missionnaire"], { variantes: ["David Livingstone"] }],
     ["Amundsen", ["Fram", "Antarctique", inc("haine", "amour", "Amu", "amou")], { variantes: ["Roald Amundsen"] }],
   ]),

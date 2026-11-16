@@ -130,7 +130,7 @@ export const LOT4_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Indochine", ["Sirkis", "L'Aventurier", inc("Gandhi", "Inde", "Ind")]],
   ]),
   liste("np-419", "Footballeurs", [
-    ["Zinédine Zidane", ["Zizou", "Materazzi", "Madrid"], { variantes: ["Zinedine Zidane"], partielles: ["Zidane"] }],
+    ["Zinédine Zidane", ["Materazzi", "Madrid"], { variantes: ["Zinedine Zidane"], partielles: ["Zidane"] }],
     ["Kylian Mbappé", ["Bondy", "PSG", "vitesse"], { variantes: ["Kylian Mbappe"], partielles: ["Mbappé", "Mbappe"] }],
     ["Michel Platini", ["Juventus", "UEFA", inc("entrée", "plat", "Plat")], { partielles: ["Platini"] }],
     ["Pelé", ["Brésil", "Santos", "roi"], { variantes: ["Pele"] }],
@@ -155,7 +155,7 @@ export const LOT4_NOMS_PROPRES: ListeNomsPropres[] = [
   ]),
   liste("np-423", "Acteurs français", [
     ["Gérard Depardieu", ["Obélix", "Cyrano"], { variantes: ["Gerard Depardieu"], partielles: ["Depardieu"] }],
-    ["Jean-Paul Belmondo", ["Bébel", "Magnifique", inc("Bête", "belle", "Bel")], { variantes: ["Jean Paul Belmondo"], partielles: ["Belmondo"] }],
+    ["Jean-Paul Belmondo", ["Magnifique", "Godard", inc("Bête", "belle", "Bel")], { variantes: ["Jean Paul Belmondo"], partielles: ["Belmondo"] }],
     ["Louis de Funès", ["gendarme", "Fantômas", "Rabbi"], { variantes: ["Louis de Funes"], partielles: ["de Funès", "De Funès", "de Funes", "Funès"] }],
     ["Alain Delon", ["Samouraï", "Romy", inc("court", "long", "lon", "lon", "fin")], { partielles: ["Delon"] }],
   ]),

@@ -90,7 +90,7 @@ export const LOT3_ENIGMES: Enigme[] = [
   ]),
   e("e-311", "Mots de velours", "Dire « il nous a quittés » pour « il est {1} » : voilà un {2} {3} ; on cherche à {4} la réalité pour ménager la {5} d'autrui.", "un euphémisme", ["euphémisme", "l'euphémisme", "euphemisme"], [
     m(1, "mort", [syn("décédé"), assoc("nature")], { variantes: ["morte", "morts"], famille: ["mourir", "mortel", "mortalité", "mortuaire"] }),
-    m(2, "détour", [syn("crochet"), assoc("valoir")], { variantes: ["detour"], famille: ["tour", "tourner", "contourner"] }),
+    m(2, "détour", [syn("crochet"), inc("aller", "retour", "tour", "tour", "fin")], { variantes: ["detour"], famille: ["tour", "tourner", "contourner"] }),
     m(3, "pudique", [syn("réservé"), inc("chandail", "pull", "pu")], { famille: ["pudeur", "impudique", "pudibond", "impudent"] }),
     m(4, "atténuer", [syn("adoucir"), inc("mécréant", "athée", "atté", "athé")], { variantes: ["attenuer"], famille: ["ténu", "ténuité"] }),
     m(5, "sensibilité", [syn("émotivité"), assoc("épiderme")], { variantes: ["sensibilite"], famille: ["sens", "sensible", "sentir", "sensation", "insensibilité"] }),

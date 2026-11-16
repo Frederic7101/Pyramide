@@ -26,11 +26,11 @@ export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Démocrite", ["atomes", "Abdère", inc("sincère", "hypocrite", "crite", undefined, "fin")], { variantes: ["Democrite"] }],
     ["Thalès", ["Milet", "eau", inc("chien", "laisse", "lès", "laisse", "fin")], { variantes: ["Thales"] }],
   ]),
-  liste("np-302", "Primitifs flamands et maîtres d'Anvers", [
-    ["Van Eyck", ["Arnolfini", "Bruges", inc("moulin", "vent", "Van", "ven")], { variantes: ["Jan van Eyck"] }],
-    ["Rubens", ["Anvers", "baroque", inc("cube", "Rubik", "Rub")]],
-    ["Memling", ["châsse", "Ursule", inc("différent", "même", "Mem", "mêm")]],
-    ["Jordaens", ["festin", "fève"]],
+  liste("np-302", "Pionniers du cinéma", [
+    ["les frères Lumière", ["cinématographe", "Lyon"], { variantes: ["frères Lumière", "Louis Lumière", "Auguste Lumière"], partielles: ["Lumière", "Lumiere"] }],
+    ["Méliès", ["Lune", "trucages"], { variantes: ["Georges Méliès", "Melies"] }],
+    ["Pathé", ["coq", "actualités"], { variantes: ["Pathe", "Charles Pathé"] }],
+    ["Gaumont", ["marguerite", "Buttes-Chaumont"], { variantes: ["Léon Gaumont"] }],
   ]),
   liste("np-303", "Impressionnistes méconnus", [
     ["Sisley", ["inondation", "Moret", inc("cinq", "six", "Sis", "six")]],
@@ -66,7 +66,7 @@ export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Mallarmé", ["faune", "azur", inc("bien", "mal", "Mal")], { variantes: ["Mallarme"] }],
     ["Verlaine", ["Saturniens", "absinthe", inc("mouton", "laine", "laine", undefined, "fin")]],
     ["Rimbaud", ["Charleville", "voyelles", inc("moche", "beau", "baud", "beau", "fin")]],
-    ["Laforgue", ["complaintes", "Montevideo", inc("ici", "là", "La", "là")]],
+    ["Baudelaire", ["Fleurs", "albatros"], { variantes: ["Charles Baudelaire"] }],
   ]),
   liste("np-309", "Navigateurs et explorateurs", [
     ["Magellan", ["détroit", "circumnavigation", inc("mineur", "majeur", "Mag", "maj")]],
@@ -84,7 +84,7 @@ export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Euler", ["Bâle", "graphes", "Königsberg"]],
     ["Gauss", ["cloche", "Göttingen", inc("droite", "gauche", "Gau")]],
     ["Fermat", ["théorème", "marge", inc("ouvre", "ferme", "Ferm")]],
-    ["Riemann", ["hypothèse", "zêta", inc("pleurer", "rire", "Ri")]],
+    ["Fibonacci", ["suite", "lapins"]],
   ]),
   liste("np-312", "Physiciens", [
     ["Maxwell", ["équations", "démon", inc("minimum", "maximum", "Max")]],
@@ -216,12 +216,12 @@ export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Laennec", ["stéthoscope", "Quimper", inc("ici", "là", "La", "là")]],
     ["Charcot", ["Salpêtrière", "hystérie", inc("souris", "chat", "Cha")]],
     ["Ambroise Paré", ["ligature", "chirurgien", inc("do", "ré", "ré", undefined, "fin")], { variantes: ["Ambroise Pare"], partielles: ["Paré"] }],
-    ["Bichat", ["tissus", "anatomie", inc("cerf", "biche", "Bich")]],
+    ["Claude Bernard", ["expérimentale", "physiologie"], { partielles: ["Bernard"] }],
   ]),
   liste("np-334", "Chimistes", [
     ["Lavoisier", ["oxygène", "fermier", inc("volcan", "lave", "Lav")]],
     ["Mendeleïev", ["tableau", "éléments", inc("pied", "main", "Men", "main")], { variantes: ["Mendeleiev", "Mendeleev"] }],
-    ["Berthollet", ["chlore", "Javel", inc("vache", "lait", "let", "lait", "fin")]],
+    ["Alfred Nobel", ["dynamite", "prix"], { partielles: ["Nobel"] }],
     ["Gay-Lussac", ["ballon", "gaz", inc("triste", "gai", "Gay", "gai")], { variantes: ["Gay Lussac"] }],
   ]),
   liste("np-335", "Inventeurs français", [
@@ -268,14 +268,14 @@ export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
   ]),
   liste("np-342", "Capitales lointaines", [
     ["Oulan-Bator", ["Mongolie", "yourtes", inc("raison", "tort", "tor", "tort", "fin")], { variantes: ["Oulan Bator", "Oulaanbaatar"] }],
-    ["Asmara", ["Érythrée", "Massaoua", "Corne"]],
+    ["Kaboul", ["Afghanistan", "talibans"], { variantes: ["Kabul"] }],
     ["Tbilissi", ["Géorgie", "Caucase", "Koura"], { variantes: ["Tbilisi"] }],
     ["Katmandou", ["Népal", "Himalaya", inc("aigre", "doux", "dou", "doux", "fin")]],
   ]),
   liste("np-343", "Îles", [
     ["Madère", ["Funchal", "vin", inc("papa", "maman", "Ma")], { variantes: ["Madere"] }],
     ["Zanzibar", ["épices", "Tanzanie", inc("comptoir", "bar", "bar", undefined, "fin")]],
-    ["Sakhaline", ["Tchekhov", "bagne", "Russie"]],
+    ["Malte", ["chevaliers", "Valette"]],
     ["Pâques", ["moaïs", "Rapa", "Chili"], { variantes: ["île de Pâques", "Paques"] }],
   ]),
   liste("np-344", "Sommets", [
@@ -294,7 +294,7 @@ export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Anubis", ["chacal", "embaumement", inc("encore", "bis", "bis", undefined, "fin")]],
     ["Thot", ["ibis", "scribe", inc("tard", "tôt", "Thot", "tô")]],
     ["Hathor", ["vache", "amour", inc("raison", "tort", "thor", "tort", "fin")]],
-    ["Sekhmet", ["lionne", "guerre", inc("humide", "sec", "Sek", "sec")]],
+    ["Osiris", ["Isis", "momie"]],
   ]),
   liste("np-347", "Figures bibliques", [
     ["Salomon", ["jugement", "sagesse", inc("propre", "sale", "Sal")]],
