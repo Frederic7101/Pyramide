@@ -344,7 +344,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(1, "sauvée", [syn("rachetée"), assoc("gong")], { variantes: ["sauvé", "sauvee"], famille: ["sauver", "salut", "sauveur", "sauvetage"] }),
     m(2, "expier", [syn("payer"), assoc("pénitence"), inc("spécialiste", "expert", "exp")], { famille: ["pieux", "piété", "pitié"] }),
     m(3, "montagne", [syn("massif"), assoc("Everest")], { famille: ["mont", "monter", "montagnard", "amont"] }),
-    m(4, "vivants", [contraire("morts"), inc("Vivaldi", "Vivaldi", "viv")], { variantes: ["vivant"], famille: ["vivre", "vie", "vital", "survivre", "vivace"] }),
+    m(4, "vivants", [contraire("morts"), assoc("êtres")], { variantes: ["vivant"], famille: ["vivre", "vie", "vital", "survivre", "vivace"] }),
     m(5, "attente", [syn("expectative"), assoc("salle")], { famille: ["attendre", "tendre"] }),
   ]),
   e("e-348", "Le bègue d'Athènes", "Démosthène mettait des {1} dans sa bouche ; à force d'{2}, il devint l'{3} le plus {4} ; sa {5} subjuguait l'assemblée.", "l'éloquence", ["éloquence", "eloquence"], [

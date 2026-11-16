@@ -23,7 +23,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(2, "fauteuil", [syn("siège"), inc("vrai", "faux", "fau")]),
     m(3, "roulette", [assoc("baccara", "voisin"), assoc("bille"), inc("blond", "roux", "rou")], { famille: ["rouler", "roue", "roulement"] }),
     m(4, "sourire", [contraire("grimace"), assoc("Joconde"), inc("chat", "souris", "souri")], { famille: ["rire", "souriant"] }),
-    m(5, "brosse", [assoc("peigne", "voisin"), assoc("poils"), inc("chair", "os", "osse", "os", "fin")], { famille: ["brosser", "brossage"] }),
+    m(5, "brosse", [assoc("peigne", "voisin"), assoc("poils"), inc("fémur", "os", "osse", "os", "fin")], { famille: ["brosser", "brossage"] }),
   ]),
   e("e-427", "Homme en noir", "Sur le {1}, il punit chaque {2} d'un {3} jaune ; il n'hésite pas à {4}, et les {5} le contestent.", "l'arbitre", ["arbitre", "un arbitre"], [
     m(1, "terrain", [syn("pelouse"), assoc("stade"), inc("ciel", "terre", "ter")], { famille: ["terre", "terrestre", "territoire"] }),
@@ -55,7 +55,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
   ]),
   e("e-431", "Rentrée des classes", "Sur le dos de l'{1}, il contient la {2}, les {3}, la {4} et le {5} pour la récréation.", "le cartable", ["cartable", "un cartable"], [
     m(1, "écolier", [syn("élève"), inc("délier", "lier", "lier", undefined, "fin")], { variantes: ["ecolier"], famille: ["école", "scolaire"] }),
-    m(2, "trousse", [syn("étui"), assoc("crayons"), inc("blonde", "rousse", "rousse", undefined, "fin")], { famille: ["trousseau", "retrousser"] }),
+    m(2, "trousse", [syn("étui"), assoc("crayons"), inc("roux", "rousse", "rousse", undefined, "fin")], { famille: ["trousseau", "retrousser"] }),
     m(3, "cahiers", [syn("carnets"), inc("canoë", "kayak", "cahi", "kay")], { variantes: ["cahier"] }),
     m(4, "règle", [assoc("équerre", "voisin"), assoc("graduée"), inc("Marley", "reggae", "règ", "reg")], { variantes: ["regle"], famille: ["régler", "règlement", "régulier"] }),
     m(5, "goûter", [syn("collation"), inc("café", "thé", "ter", "thé", "fin")], { variantes: ["gouter"], famille: ["goût", "goûteux", "dégoût"] }),
@@ -120,7 +120,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(1, "bras", [assoc("jambe", "paire"), inc("Brel", "Brassens", "bras")], { famille: ["brassard", "embrasser", "bracelet"] }),
     m(2, "doigts", [assoc("orteils", "paire"), assoc("bague")], { variantes: ["doigt"], famille: ["doigté", "digital"] }),
     m(3, "pouce", [assoc("index", "voisin"), inc("tirer", "pousser", "pouc", "pouss")]),
-    m(4, "paume", [contraire("dos"), inc("os", "peau", "pau", "peau")]),
+    m(4, "paume", [contraire("dos"), assoc("lignes")]),
     m(5, "gant", [assoc("moufle", "voisin"), inc("Mahatma", "Gandhi", "gan")], { variantes: ["gants"], famille: ["ganter", "gantier"] }),
   ]),
   e("e-441", "Soldat du feu", "Au son de la {1}, il enfile son {2}, saute dans le {3} et déroule le {4} ; il sauve aussi les {5} perchés dans les arbres.", "le pompier", ["pompier", "un pompier", "les pompiers", "sapeur-pompier"], [

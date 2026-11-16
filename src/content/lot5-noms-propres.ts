@@ -192,7 +192,7 @@ export const LOT5_NOMS_PROPRES: ListeNomsPropres[] = [
   liste("np-529", "Figures du Premier Empire", [
     ["Joséphine", ["Martinique", "Malmaison", inc("épaisse", "fine", "phine", "fine", "fin")], { variantes: ["Josephine"] }],
     ["Talleyrand", ["Bénévent", "boiteux", inc("Achille", "talon", "Tal", "tal")]],
-    ["Fouché", ["police", "Otrante", inc("sage", "fou", "Fou", "fou")], { variantes: ["Fouche", "Joseph Fouché"] }],
+    ["Fouché", ["police", "Otrante", inc("dingue", "fou", "Fou", "fou")], { variantes: ["Fouche", "Joseph Fouché"] }],
     ["Cambacérès", ["archichancelier", "gourmet", "consul"], { variantes: ["Cambaceres"] }],
   ]),
   liste("np-530", "Figures de l'Antiquité", [
@@ -233,7 +233,7 @@ export const LOT5_NOMS_PROPRES: ListeNomsPropres[] = [
   ]),
   liste("np-536", "Savants français", [
     ["Ampère", ["électricité", "intensité", inc("mère", "père", "père", "père", "fin")], { variantes: ["Ampere", "André-Marie Ampère"] }],
-    ["Fourier", ["chaleur", "séries", inc("sage", "fou", "Fou", "fou")], { variantes: ["Joseph Fourier"] }],
+    ["Fourier", ["chaleur", "séries", inc("dingue", "fou", "Fou", "fou")], { variantes: ["Joseph Fourier"] }],
     ["Lamarck", ["girafe", "transformisme", inc("dalaï", "lama", "Lama", "lama")]],
     ["Cuvier", ["fossiles", "anatomie", "paléontologie"], { variantes: ["Georges Cuvier"] }],
   ]),

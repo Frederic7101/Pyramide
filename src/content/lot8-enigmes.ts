@@ -33,14 +33,14 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(2, "blocs", [syn("moellons"), assoc("béton")], { variantes: ["bloc"], famille: ["bloquer", "blocage"] }),
     m(3, "spirale", [syn("hélice"), assoc("escargot")], { famille: ["spiral", "spiralé"] }),
     m(4, "tunnel", [syn("souterrain"), assoc("Manche")], { famille: ["tunnelier"] }),
-    m(5, "peaux", [syn("fourrures"), assoc("phoque"), inc("os", "peau", "peau")], { variantes: ["peau"], famille: ["peaussier"] }),
+    m(5, "peaux", [syn("fourrures"), assoc("phoque")], { variantes: ["peau"], famille: ["peaussier"] }),
   ]),
   moyen("e-577", "Un océan sous verre", "Dans le {1}, les {2} rouges tournent entre les {3} ; des {4} d'air remontent sans cesse, et l'on nettoie le {5} chaque semaine.", "l'aquarium", ["aquarium", "un aquarium"], [
     m(1, "bocal", [syn("pot"), assoc("cornichons")], { variantes: ["bocaux"] }),
     m(2, "poissons", [assoc("truites", "exemple"), assoc("avril")], { variantes: ["poisson"], famille: ["poissonnier", "poissonnerie"] }),
     m(3, "algues", [assoc("varech", "exemple"), assoc("sushi")], { variantes: ["algue"] }),
     m(4, "bulles", [assoc("champagne", "voisin"), assoc("savon")], { variantes: ["bulle"], famille: ["bullet"] }),
-    m(5, "filtre", [syn("tamis"), assoc("café"), inc("aiguille", "fil", "fil")], { famille: ["filtrer", "filtration", "infiltrer"] }),
+    m(5, "filtre", [syn("tamis"), assoc("café")], { famille: ["filtrer", "filtration", "infiltrer"] }),
   ]),
   moyen("e-578", "Patience au bord de l'eau", "Assis dans sa {1}, il accroche un {2} à l'{3} ; il lance sa {4} et guette le {5} qui s'enfonce.", "la pêche", ["pêche", "peche", "la peche"], [
     m(1, "barque", [syn("canot"), assoc("Charon")], { famille: ["embarquer", "barge"] }),
@@ -71,7 +71,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(5, "wagon", [assoc("locomotive", "voisin"), assoc("restaurant")], { famille: ["wagonnet"] }),
   ]),
   moyen("e-582", "Vers le sommet à mains nues", "Encordé par son {1}, le grimpeur cherche des {2} sur la {3} ; il plonge ses doigts dans la {4} et tente de se {5} jusqu'au relais.", "l'escalade", ["escalade", "la varappe", "varappe", "l'alpinisme"], [
-    m(1, "baudrier", [syn("harnais"), assoc("mousqueton"), inc("laid", "beau", "bau", "beau")]),
+    m(1, "baudrier", [syn("harnais"), assoc("mousqueton"), inc("moche", "beau", "bau", "beau")]),
     m(2, "prises", [syn("appuis"), assoc("judo")], { variantes: ["prise"] }),
     m(3, "paroi", [syn("cloison"), assoc("verticale"), inc("reine", "roi", "roi", "roi", "fin")], { variantes: ["parois"] }),
     m(4, "magnésie", [assoc("talc", "voisin"), assoc("lait")], { variantes: ["magnesie"] }),
@@ -147,12 +147,12 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(4, "pauvreté", [syn("dénuement"), assoc("chasteté")], { variantes: ["pauvrete"], famille: ["pauvre", "appauvrir"] }),
     m(5, "règle", [syn("loi"), assoc("équerre")], { variantes: ["regle"], famille: ["régler", "règlement", "régulier"] }),
   ]),
-  moyen("e-593", "Gueules noires", "Il descend au fond du {1} ; sa {2} éclaire la {3} ; il abat le {4} au pic et redoute le coup de {5}.", "le mineur", ["mineur", "la mine", "mine"], [
+  moyen("e-593", "Gueules noires", "Il descend au fond du {1} ; sa {2} éclaire la {3} ; il abat le {4} au pic et redoute le {5}.", "le mineur", ["mineur", "la mine", "mine"], [
     m(1, "puits", [assoc("seau", "voisin"), assoc("pétrole")]),
     m(2, "lampe", [syn("lanterne"), assoc("Aladin")], { famille: ["lampadaire", "lampion"] }),
     m(3, "galerie", [syn("souterrain"), assoc("art")], { famille: ["galeriste"] }),
     m(4, "charbon", [syn("houille"), assoc("bois")], { famille: ["charbonnier", "charbonnage"] }),
-    m(5, "grisou", [assoc("méthane", "genre"), inc("noir", "gris", "gri")]),
+    m(5, "grisou", [assoc("méthane", "genre"), assoc("coup")]),
   ]),
   moyen("e-594", "L'atelier sous les combles", "Devant son {1}, il mélange ses {2} ; il trempe son {3} et peint un {4} ; enfin il appose sa {5}.", "le peintre", ["peintre", "la peinture", "peinture"], [
     m(1, "chevalet", [syn("tréteau"), assoc("toile")]),
@@ -180,7 +180,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(2, "falaise", [syn("escarpement"), assoc("Étretat")]),
     m(3, "rideau", [syn("voile"), assoc("théâtre")], { variantes: ["rideaux"] }),
     m(4, "gouffre", [syn("abîme"), assoc("Padirac")], { famille: ["engouffrer"] }),
-    m(5, "brume", [syn("vapeur"), assoc("matinale"), inc("blonde", "brune", "bru")], { famille: ["brumeux", "brumisateur"] }),
+    m(5, "brume", [syn("brouillard"), assoc("matinale")], { famille: ["brumeux", "brumisateur"] }),
   ]),
   moyen("e-598", "Le travail du bois", "Dans son {1}, il découpe les planches à la {2} ; il les assemble avec des {3} et de la {4} ; il passe enfin une couche de {5}.", "le menuisier", ["menuisier", "l'ébéniste", "ébéniste", "la menuiserie"], [
     m(1, "atelier", [syn("échoppe"), assoc("lutins")]),
@@ -271,7 +271,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
   ]),
   difficile("e-460", "Acheter bas, vendre haut", "L'{1} parie sur la {2} des {3} ; il rêve d'une prompte {4}, au risque du {5}. Quelle est cette pratique ?", "la spéculation", ["spéculation", "speculation", "le spéculateur", "spéculateur"], [
     m(1, "investisseur", [syn("actionnaire"), assoc("placements")], { famille: ["investir", "investissement"] }),
-    m(2, "hausse", [syn("montée"), assoc("tarifs"), inc("peau", "os", "hau", "os")], { famille: ["hausser", "haussier", "rehausser"] }),
+    m(2, "hausse", [syn("montée"), assoc("tarifs"), inc("fémur", "os", "hau", "os")], { famille: ["hausser", "haussier", "rehausser"] }),
     m(3, "cours", [syn("leçons"), assoc("Bourse")]),
     m(4, "fortune", [syn("richesse"), assoc("roue")], { famille: ["fortuné", "infortune"] }),
     m(5, "krach", [syn("effondrement"), assoc("boursier")]),

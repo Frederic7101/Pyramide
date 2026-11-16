@@ -24,7 +24,7 @@ const difficile = fabrique("difficile");
 
 export const LOT8_NOMS_MOYEN: ListeNomsPropres[] = [
   moyen("np-576", "Héros de séries télévisées", [
-    ["Columbo", ["imperméable", "lieutenant", inc("pigeon", "colombe", "Colom", "colom")]],
+    ["Columbo", ["imperméable", "lieutenant", "cigare"]],
     ["MacGyver", ["bricoleur", "trombone"], { variantes: ["Mac Gyver", "McGyver"] }],
     ["Derrick", ["inspecteur", "Munich"]],
     ["Navarro", ["commissaire", "Hanin"]],
@@ -33,7 +33,7 @@ export const LOT8_NOMS_MOYEN: ListeNomsPropres[] = [
     ["Agatha Christie", ["Poirot", "Orient-Express"], { partielles: ["Christie"] }],
     ["Conan Doyle", ["Sherlock", "Watson"], { variantes: ["Arthur Conan Doyle"], partielles: ["Doyle"] }],
     ["Maurice Leblanc", ["Lupin", "Étretat", inc("noir", "blanc", "blanc", "blanc", "fin")], { partielles: ["Leblanc"] }],
-    ["Gaston Leroux", ["Rouletabille", "Opéra", inc("brun", "roux", "roux", "roux", "fin")], { partielles: ["Leroux"] }],
+    ["Gaston Leroux", ["Rouletabille", "fantôme"], { partielles: ["Leroux"] }],
   ]),
   moyen("np-578", "Pays d'Asie du Sud-Est", [
     ["Vietnam", ["Hanoï", "Saïgon"], { variantes: ["Viêt Nam", "Viet Nam", "Viêtnam"] }],

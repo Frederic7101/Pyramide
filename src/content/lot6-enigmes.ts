@@ -108,7 +108,7 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(2, "sonore", [syn("acoustique"), assoc("onde")], { famille: ["son", "sonner", "sonorité", "résonner"] }),
     m(3, "écho", [syn("résonance"), assoc("Narcisse")], { variantes: ["echo"], famille: ["échographie"] }),
     m(4, "dessinée", [syn("illustrée"), assoc("Tintin")], { variantes: ["dessiné", "dessinee"], famille: ["dessin", "dessiner", "dessinateur"] }),
-    m(5, "phylactères", [syn("bulles"), inc("aiguille", "fil", "phyl", "fil")], { variantes: ["phylactère", "phylacteres"] }),
+    m(5, "phylactères", [syn("bulles"), assoc("BD")], { variantes: ["phylactère", "phylacteres"] }),
   ]),
   e("e-364", "Ce que disent les juges", "Les {1} de la Cour de cassation font {2} ; face au {3} de la loi, le juge s'appuie sur un {4} ; décision après décision se fixe une {5} constante.", "la jurisprudence", ["jurisprudence"], [
     m(1, "arrêts", [syn("décisions"), assoc("bus")], { variantes: ["arrêt", "arrets"], famille: ["arrêter", "arrestation"] }),

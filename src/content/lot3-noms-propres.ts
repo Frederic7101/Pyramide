@@ -60,12 +60,12 @@ export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Diderot", ["Encyclopédie", "Langres", "fataliste"]],
     ["Montesquieu", ["Persanes", "Brède", inc("descend", "monte", "Mont")]],
     ["Marivaux", ["badinage", "Arlequin", inc("femme", "mari", "Mari")]],
-    ["Beaumarchais", ["Figaro", "Barbier", inc("laid", "beau", "Beau")]],
+    ["Beaumarchais", ["Figaro", "Barbier", inc("moche", "beau", "Beau")]],
   ]),
   liste("np-308", "Poètes symbolistes", [
     ["Mallarmé", ["faune", "azur", inc("bien", "mal", "Mal")], { variantes: ["Mallarme"] }],
     ["Verlaine", ["Saturniens", "absinthe", inc("mouton", "laine", "laine", undefined, "fin")]],
-    ["Rimbaud", ["Charleville", "voyelles", inc("laid", "beau", "baud", "beau", "fin")]],
+    ["Rimbaud", ["Charleville", "voyelles", inc("moche", "beau", "baud", "beau", "fin")]],
     ["Laforgue", ["complaintes", "Montevideo", inc("ici", "là", "La", "là")]],
   ]),
   liste("np-309", "Navigateurs et explorateurs", [
@@ -99,7 +99,7 @@ export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Saint-Just", ["archange", "Terreur", inc("malade", "sain", "Saint", "sain")]],
   ]),
   liste("np-314", "Rois de France médiévaux", [
-    ["Philippe Auguste", ["Bouvines", "Louvre", inc("aiguille", "fil", "Phil", "fil")], { partielles: ["Philippe"] }],
+    ["Philippe Auguste", ["Bouvines", "Louvre"], { partielles: ["Philippe"] }],
     ["Louis IX", ["chêne", "Tunis", inc("vieux", "neuf", "IX", "neuf", "fin")], { variantes: ["Saint Louis", "saint Louis"], surnoms: ["Saint Louis", "saint Louis"] }],
     ["Charles V", ["sage", "Du Guesclin", inc("quatre", "cinq", "V", "cinq", "fin")], { variantes: ["Charles cinq"] }],
     ["Louis XI", ["araignée", "Téméraire", inc("douze", "onze", "XI", "onze", "fin")], { variantes: ["Louis onze"] }],
@@ -126,7 +126,7 @@ export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Héphaïstos", ["forge", "boiteux", "Aphrodite"], { variantes: ["Hephaistos"] }],
     ["Hermès", ["messager", "caducée", inc("curé", "messe", "mès", "messe", "fin")], { variantes: ["Hermes"] }],
     ["Déméter", ["moissons", "Perséphone", inc("ciel", "terre", "ter", "terre", "fin")], { variantes: ["Demeter"] }],
-    ["Dionysos", ["vigne", "bacchantes", inc("chair", "os", "os", undefined, "fin")]],
+    ["Dionysos", ["vigne", "bacchantes", inc("fémur", "os", "os", undefined, "fin")]],
   ]),
   liste("np-319", "Héroïnes tragiques", [
     ["Phèdre", ["Hippolyte", "Thésée", "Racine"], { variantes: ["Phedre"] }],

@@ -277,7 +277,7 @@ export const LOT4_NOMS_PROPRES: ListeNomsPropres[] = [
     ["D'Artagnan", ["mousquetaires", "Gascon", inc("abeille", "dard", "D'Ar", "dar")], { variantes: ["d'Artagnan", "Dartagnan"], partielles: ["Artagnan"] }],
     ["Sherlock Holmes", ["Watson", "loupe", "Baker Street"], { partielles: ["Holmes", "Sherlock"] }],
     ["Robinson Crusoé", ["naufragé", "Vendredi", inc("jupe", "robe", "Rob")], { variantes: ["Robinson Crusoe", "Robinson"], partielles: ["Crusoé", "Crusoe"] }],
-    ["Phileas Fogg", ["quatre-vingts", "Passepartout", inc("aiguille", "fil", "Phil", "fil")], { variantes: ["Philéas Fogg"], partielles: ["Fogg"] }],
+    ["Phileas Fogg", ["quatre-vingts", "Passepartout"], { variantes: ["Philéas Fogg"], partielles: ["Fogg"] }],
   ]),
   liste("np-444", "Héros de films", [
     ["James Bond", ["espion", "Martini", "007"], { partielles: ["Bond"] }],
