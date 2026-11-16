@@ -66,7 +66,7 @@ export const LOT8_NOMS_MOYEN: ListeNomsPropres[] = [
     ["Eisenhower", ["débarquement", "président"], { variantes: ["Dwight Eisenhower"] }],
   ]),
   moyen("np-583", "Champions de natation", [
-    ["Laure Manaudou", ["Athènes", "Orléans"], { partielles: ["Manaudou"] }],
+    ["Laure Manaudou", ["Athènes", "Florent"], { partielles: ["Manaudou"] }],
     ["Mark Spitz", ["moustache", "Munich"], { partielles: ["Spitz"] }],
     ["Johnny Weissmuller", ["Tarzan", "Hollywood"], { partielles: ["Weissmuller"] }],
     ["Ian Thorpe", ["Australien", "torpille"], { partielles: ["Thorpe"] }],
@@ -97,7 +97,7 @@ export const LOT8_NOMS_MOYEN: ListeNomsPropres[] = [
   ]),
   moyen("np-588", "Étoiles et constellations", [
     ["Orion", ["chasseur", "baudrier"]],
-    ["Cassiopée", ["reine", "Persée"], { variantes: ["Cassiopee"] }],
+    ["Cassiopée", ["reine", "Andromède"], { variantes: ["Cassiopee"] }],
     ["Grande Ourse", ["casserole", "chariot"], { variantes: ["la Grande Ourse"] }],
     ["Sirius", ["Chien", "brillante"]],
   ]),
@@ -171,7 +171,7 @@ export const LOT8_NOMS_MOYEN: ListeNomsPropres[] = [
     ["Goldorak", ["Actarus", "robot"]],
     ["Albator", ["corsaire", "Arcadia"]],
     ["Candy", ["orpheline", "Terry"]],
-    ["Goku", ["Dragon", "Kaméhaméha"], { variantes: ["Son Goku", "Sangoku", "San Goku"] }],
+    ["Goku", ["Dragon-Ball", "nuage"], { variantes: ["Son Goku", "Sangoku", "San Goku"] }],
   ]),
 ];
 
@@ -179,7 +179,7 @@ export const LOT8_NOMS_DIFFICILE: ListeNomsPropres[] = [
   difficile("np-451", "Peintres français du Grand Siècle", [
     ["Poussin", ["Arcadie", "bergers", inc("coq", "poule", "Pou", "pou")], { variantes: ["Nicolas Poussin"] }],
     ["Georges de La Tour", ["chandelle", "Lunéville"], { partielles: ["La Tour", "de La Tour"] }],
-    ["Claude Lorrain", ["Gellée", "ports"], { variantes: ["le Lorrain", "Claude Gellée"], partielles: ["Lorrain"] }],
+    ["Claude Lorrain", ["ports", "couchants"], { variantes: ["le Lorrain", "Claude Gellée"], partielles: ["Lorrain"] }],
     ["Philippe de Champaigne", ["jansénistes", "Richelieu"], { partielles: ["Champaigne", "de Champaigne"] }],
   ]),
   difficile("np-452", "Théâtre de Victor Hugo", [
@@ -188,23 +188,23 @@ export const LOT8_NOMS_DIFFICILE: ListeNomsPropres[] = [
     ["Lucrèce Borgia", ["poison", "Ferrare"], { variantes: ["Lucrece Borgia"], partielles: ["Borgia"] }],
     ["Triboulet", ["bouffon", "Rigoletto"]],
   ]),
-  difficile("np-453", "Romantiques allemands", [
-    ["Novalis", ["Hymnes", "fleur"]],
-    ["Hölderlin", ["Hypérion", "Tübingen"], { variantes: ["Holderlin"] }],
-    ["Heinrich Heine", ["Lorelei", "Paris"], { partielles: ["Heine"] }],
-    ["Hoffmann", ["contes", "Coppélia"], { variantes: ["E.T.A. Hoffmann", "ETA Hoffmann"] }],
+  difficile("np-453", "Peintres de Montmartre", [
+    ["Toulouse-Lautrec", ["Moulin-Rouge", "affiches"], { variantes: ["Henri de Toulouse-Lautrec", "Toulouse Lautrec"], partielles: ["Lautrec"] }],
+    ["Renoir", ["Galette", "canotiers"], { variantes: ["Auguste Renoir", "Pierre-Auguste Renoir"] }],
+    ["Modigliani", ["Livourne", "cous"], { variantes: ["Amedeo Modigliani"] }],
+    ["Utrillo", ["Valadon", "ruelles"], { variantes: ["Maurice Utrillo"] }],
   ]),
-  difficile("np-454", "Écrivains scandinaves", [
-    ["Ibsen", ["Maison", "poupée"], { variantes: ["Henrik Ibsen"] }],
-    ["Strindberg", ["Suédois", "Julie"], { variantes: ["August Strindberg"] }],
-    ["Selma Lagerlöf", ["Nils", "oies"], { variantes: ["Selma Lagerlof"], partielles: ["Lagerlöf", "Lagerlof"] }],
-    ["Knut Hamsun", ["Faim", "Norvégien"], { partielles: ["Hamsun"] }],
+  difficile("np-454", "Premiers ministres de la Ve République", [
+    ["Michel Debré", ["Constitution", "Réunion"], { variantes: ["Michel Debre"], partielles: ["Debré", "Debre"] }],
+    ["Jacques Chaban-Delmas", ["Bordeaux", "rugby"], { variantes: ["Jacques Chaban Delmas"], partielles: ["Chaban-Delmas", "Chaban Delmas", "Chaban"] }],
+    ["Michel Rocard", ["RMI", "Nouvelle-Calédonie"], { partielles: ["Rocard"] }],
+    ["Édith Cresson", ["femme", "Mitterrand"], { variantes: ["Edith Cresson"], partielles: ["Cresson"] }],
   ]),
-  difficile("np-455", "Poètes persans", [
-    ["Omar Khayyam", ["quatrains", "vin"], { variantes: ["Omar Khayyām"], partielles: ["Khayyam", "Khayyām"] }],
-    ["Rûmî", ["derviches", "Konya"], { variantes: ["Rumi", "Roumi"] }],
-    ["Hafez", ["Chiraz", "divan"], { variantes: ["Hafiz"] }],
-    ["Ferdowsi", ["épopée", "rois"], { variantes: ["Firdousi", "Ferdousi"] }],
+  difficile("np-455", "Femmes de lettres françaises", [
+    ["George Sand", ["Nohant", "Chopin"], { partielles: ["Sand"] }],
+    ["Madame de Sévigné", ["lettres", "Grignan"], { variantes: ["Madame de Sevigne", "Mme de Sévigné", "marquise de Sévigné"], partielles: ["Sévigné", "Sevigne"] }],
+    ["Madame de La Fayette", ["Princesse", "Clèves"], { variantes: ["Madame de Lafayette", "Mme de La Fayette"], partielles: ["La Fayette", "Lafayette"] }],
+    ["Françoise Sagan", ["Bonjour", "tristesse"], { variantes: ["Francoise Sagan"], partielles: ["Sagan"] }],
   ]),
   difficile("np-456", "Philosophes du Moyen Âge", [
     ["Abélard", ["Héloïse", "Paraclet"], { variantes: ["Abelard", "Pierre Abélard"] }],
@@ -218,11 +218,11 @@ export const LOT8_NOMS_DIFFICILE: ListeNomsPropres[] = [
     ["Turner", ["Tamise", "vapeur"], { variantes: ["William Turner"] }],
     ["Caspar David Friedrich", ["voyageur", "nuages"], { partielles: ["Friedrich"] }],
   ]),
-  difficile("np-458", "Sculpteurs de la Grèce antique", [
-    ["Phidias", ["Parthénon", "Athéna"]],
-    ["Praxitèle", ["Aphrodite", "Cnide"], { variantes: ["Praxitele"] }],
-    ["Myron", ["Discobole", "bronze"]],
-    ["Polyclète", ["Doryphore", "canon"], { variantes: ["Polyclete"] }],
+  difficile("np-458", "Sculpteurs modernes", [
+    ["Brancusi", ["Roumain", "oiseau"], { variantes: ["Constantin Brancusi", "Brâncuși"] }],
+    ["Niki de Saint Phalle", ["Nanas", "Tinguely"], { variantes: ["Niki de Saint-Phalle"], partielles: ["Saint Phalle", "Saint-Phalle", "de Saint Phalle"] }],
+    ["Calder", ["mobiles", "stabiles"], { variantes: ["Alexander Calder"] }],
+    ["Arman", ["accumulations", "poubelles"]],
   ]),
   difficile("np-459", "Architectes de l'Ancien Régime", [
     ["Mansart", ["Invalides", "combles"], { variantes: ["Hardouin-Mansart", "Jules Hardouin-Mansart", "François Mansart"] }],
@@ -252,13 +252,13 @@ export const LOT8_NOMS_DIFFICILE: ListeNomsPropres[] = [
     ["Stanley", ["Livingstone", "journaliste"], { variantes: ["Henry Morton Stanley"] }],
     ["Savorgnan de Brazza", ["Congo", "Ogooué"], { variantes: ["Pierre Savorgnan de Brazza"], partielles: ["Brazza", "de Brazza"] }],
     ["René Caillié", ["Tombouctou", "déguisé"], { variantes: ["Rene Caillie"], partielles: ["Caillié", "Caillie"] }],
-    ["Mungo Park", ["Niger", "Écossais"], { partielles: ["Park"] }],
+    ["Théodore Monod", ["Sahara", "méharées"], { variantes: ["Theodore Monod"], partielles: ["Monod"] }],
   ]),
-  difficile("np-464", "Géographes et cartographes", [
-    ["Mercator", ["projection", "Flandre"], { variantes: ["Gérard Mercator"] }],
-    ["Ptolémée", ["Almageste", "Alexandrie"], { variantes: ["Ptolemee", "Claude Ptolémée"] }],
-    ["Strabon", ["Grec", "Géographie"]],
-    ["Vidal de La Blache", ["cartes", "murales"], { variantes: ["Vidal-Lablache", "Paul Vidal de La Blache"], partielles: ["Vidal"] }],
+  difficile("np-464", "Personnages de Rostand", [
+    ["Cyrano", ["nez", "Gascon"], { variantes: ["Cyrano de Bergerac"] }],
+    ["Roxane", ["précieuse", "balcon"]],
+    ["Christian", ["cadet", "beau"], { variantes: ["Christian de Neuvillette"] }],
+    ["Ragueneau", ["pâtissier", "poète"]],
   ]),
   difficile("np-465", "Batailles napoléoniennes", [
     ["Iéna", ["Prusse", "pont"], { variantes: ["Iena"] }],
@@ -270,7 +270,7 @@ export const LOT8_NOMS_DIFFICILE: ListeNomsPropres[] = [
     ["Thermopyles", ["Léonidas", "Spartiates"], { variantes: ["les Thermopyles"] }],
     ["Zama", ["Scipion", "Hannibal"]],
     ["Actium", ["Octave", "Antoine"]],
-    ["Gaugamèles", ["Alexandre", "Darius"], { variantes: ["Gaugameles", "Arbèles"] }],
+    ["Marathon", ["Perses", "messager"]],
   ]),
   difficile("np-467", "Traités et édits", [
     ["Westphalie", ["Münster", "Trente"]],
@@ -296,29 +296,29 @@ export const LOT8_NOMS_DIFFICILE: ListeNomsPropres[] = [
     ["Rosine", ["pupille", "Bartholo"]],
     ["Chérubin", ["page", "angelot"], { variantes: ["Cherubin"] }],
   ]),
-  difficile("np-471", "Héroïnes de Jane Austen", [
-    ["Elizabeth Bennet", ["Orgueil", "Darcy"], { partielles: ["Bennet"] }],
-    ["Emma Woodhouse", ["entremetteuse", "Highbury"], { partielles: ["Woodhouse"] }],
-    ["Anne Elliot", ["Persuasion", "Wentworth"], { partielles: ["Elliot"] }],
-    ["Marianne Dashwood", ["Raison", "Sentiments"], { partielles: ["Dashwood"] }],
+  difficile("np-471", "Personnages de l'Odyssée", [
+    ["Télémaque", ["fils", "Mentor"], { variantes: ["Telemaque"] }],
+    ["Circé", ["magicienne", "pourceaux"], { variantes: ["Circe"] }],
+    ["Nausicaa", ["princesse", "Phéaciens"], { variantes: ["Nausicaá"] }],
+    ["Polyphème", ["cyclope", "Personne"], { variantes: ["Polypheme"] }],
   ]),
-  difficile("np-472", "Dieux celtes", [
-    ["Lug", ["lumière", "Lyon"], { variantes: ["Lugh"] }],
-    ["Cernunnos", ["cerf", "bois"]],
-    ["Teutatès", ["Gaulois", "ciel"], { variantes: ["Toutatis", "Teutates"] }],
-    ["Épona", ["chevaux", "déesse"], { variantes: ["Epona"] }],
+  difficile("np-472", "Monarques européens", [
+    ["Charles Quint", ["Habsbourg", "soleil"], { variantes: ["Charles-Quint"] }],
+    ["Philippe II", ["Escorial", "Armada"], { variantes: ["Philippe 2"] }],
+    ["Frédéric II", ["Prusse", "Sans-Souci"], { variantes: ["Frederic II", "Frédéric 2", "Frédéric le Grand"], surnoms: ["Frédéric le Grand"] }],
+    ["Guillaume II", ["Kaiser", "Bismarck"], { variantes: ["Guillaume 2"] }],
   ]),
   difficile("np-473", "Conquistadors", [
     ["Cortés", ["Mexique", "Montezuma"], { variantes: ["Hernán Cortés", "Cortez", "Cortes"] }],
     ["Pizarro", ["Pérou", "Atahualpa"], { variantes: ["Pizarre", "Francisco Pizarro"] }],
     ["Balboa", ["Pacifique", "isthme"], { variantes: ["Núñez de Balboa", "Vasco Núñez de Balboa"] }],
-    ["Hernando de Soto", ["Mississippi", "Floride"], { partielles: ["de Soto", "Soto"] }],
+    ["Ponce de León", ["Floride", "jouvence"], { variantes: ["Ponce de Leon", "Juan Ponce de León"] }],
   ]),
-  difficile("np-474", "Philosophes chinois", [
-    ["Confucius", ["Entretiens", "bienveillance"]],
-    ["Lao-tseu", ["Tao", "buffle"], { variantes: ["Lao Tseu", "Laozi", "Lao-Tseu"] }],
-    ["Mencius", ["disciple", "bonté"], { variantes: ["Mengzi"] }],
-    ["Zhuangzi", ["papillon", "rêve"], { variantes: ["Tchouang-tseu", "Tchouang Tseu", "Zhuang Zi"] }],
+  difficile("np-474", "Généraux de la Révolution et de l'Empire", [
+    ["Hoche", ["Vendée", "Quiberon"], { variantes: ["Lazare Hoche"] }],
+    ["Kléber", ["Égypte", "Strasbourg"], { variantes: ["Kleber", "Jean-Baptiste Kléber"] }],
+    ["Marceau", ["Chartres", "jeune"], { variantes: ["François Séverin Marceau"] }],
+    ["Desaix", ["Marengo", "Auvergnat"], { variantes: ["Louis Desaix"] }],
   ]),
   difficile("np-475", "Opéras de Wagner", [
     ["Tristan", ["philtre", "Cornouailles"], { variantes: ["Tristan et Isolde"] }],
