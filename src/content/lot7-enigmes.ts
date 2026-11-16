@@ -39,8 +39,8 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
   ]),
   moyen("e-552", "Vaisseau de pierre", "Sous la {1} gothique, la {2} s'étire jusqu'au {3} ; les {4} filtrent la lumière ; la façade est flanquée de deux {5}.", "la cathédrale", ["cathédrale", "cathedrale", "une cathédrale"], [
     m(1, "voûte", [syn("coupole"), assoc("céleste")], { variantes: ["voute"], famille: ["voûté", "voûter"] }),
-    m(2, "nef", [assoc("transept", "voisin"), inc("bouche", "nez", "ne")]),
-    m(3, "chœur", [assoc("stalles"), inc("poumon", "cœur", "chœur", "cœur")], { variantes: ["choeur"], famille: ["choral", "chorale", "choriste"] }),
+    m(2, "nef", [assoc("transept", "voisin"), inc("Cyrano", "nez", "ne")]),
+    m(3, "chœur", [assoc("stalles"), assoc("chant")], { variantes: ["choeur"], famille: ["choral", "chorale", "choriste"] }),
     m(4, "vitraux", [syn("verrières"), assoc("Chartres")], { variantes: ["vitrail"], famille: ["vitre", "vitrier", "vitrine"] }),
     m(5, "tours", [syn("clochers"), assoc("Babel")], { variantes: ["tour"], famille: ["tourelle"] }),
   ]),
@@ -168,7 +168,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
     m(2, "ouvrages", [syn("livres"), assoc("chantier")], { variantes: ["ouvrage"], famille: ["ouvrier", "œuvre", "ouvrer"] }),
     m(3, "lecteurs", [syn("liseurs"), assoc("DVD")], { variantes: ["lecteur"], famille: ["lire", "lecture"] }),
     m(4, "carte", [assoc("menu"), assoc("vitale")], { famille: ["carton", "cartable"] }),
-    m(5, "amende", [syn("contravention"), inc("noix", "amande", "amende", "amande")]),
+    m(5, "amende", [syn("contravention")]),
   ]),
   moyen("e-571", "Le savetier", "Il remplace les {1} et les {2} usés, coud le {3}, étale la {4} ; il reproduit même vos {5}. Quel est son métier ?", "le cordonnier", ["cordonnier", "un cordonnier"], [
     m(1, "semelles", [assoc("chaussures", "voisin"), assoc("crêpe")], { variantes: ["semelle"], famille: ["ressemeler"] }),
@@ -218,7 +218,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
   difficile("e-377", "Aveuglement", "Un {1} sans bornes, une {2} absolue : ses adeptes, {3}, mènent leur {4} contre les {5}. Voltaire le combattit toute sa vie. Quelle est cette passion ?", "le fanatisme", ["fanatisme", "le fanatique", "fanatique"], [
     m(1, "zèle", [syn("ardeur"), assoc("excès")], { variantes: ["zele"], famille: ["zélé", "zélateur", "jalousie"] }),
     m(2, "intolérance", [syn("sectarisme"), assoc("lactose")], { variantes: ["intolerance"], famille: ["tolérance", "tolérer", "intolérant"] }),
-    m(3, "exaltés", [syn("enflammés"), inc("ancien", "ex", "ex")], { variantes: ["exalté", "exaltes"], famille: ["exalter", "exaltation"] }),
+    m(3, "exaltés", [syn("enflammés"), inc("divorcé", "ex", "ex")], { variantes: ["exalté", "exaltes"], famille: ["exalter", "exaltation"] }),
     m(4, "croisade", [syn("campagne"), assoc("Jérusalem")], { famille: ["croisé", "croix", "croiser"] }),
     m(5, "infidèles", [syn("mécréants"), assoc("impies")], { variantes: ["infidèle", "infideles"], famille: ["fidèle", "fidélité", "infidélité"] }),
   ]),

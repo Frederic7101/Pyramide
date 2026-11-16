@@ -22,7 +22,7 @@ function liste(id: string, theme: string, noms: Entree[]): ListeNomsPropres {
 
 export const LOT4_NOMS_PROPRES: ListeNomsPropres[] = [
   liste("np-401", "Pays d'Europe", [
-    ["Italie", ["pizza", "Toscane", inc("oreiller", "lit", "lie", "lit", "fin")]],
+    ["Italie", ["pizza", "Toscane"]],
     ["Suisse", ["chocolat", "montres", inc("ramoneur", "suie", "Sui")]],
     ["Grèce", ["Acropole", "feta", "Athènes"], { variantes: ["Grece"] }],
     ["Belgique", ["frites", "Bruxelles", inc("Bête", "belle", "Bel")]],
@@ -59,15 +59,15 @@ export const LOT4_NOMS_PROPRES: ListeNomsPropres[] = [
   ]),
   liste("np-407", "Planètes", [
     ["Mars", ["rouge", "Curiosity", inc("étang", "mare", "Mar")]],
-    ["Jupiter", ["géante", "Zeus", inc("pantalon", "jupe", "Jup")]],
-    ["Saturne", ["anneaux", "Titan", inc("diable", "Satan", "Sat")]],
+    ["Jupiter", ["géante", "Zeus"]],
+    ["Saturne", ["anneaux", "Titan"]],
     ["Vénus", ["Aphrodite", "Milo", "brûlante"], { variantes: ["Venus"] }],
   ]),
   liste("np-408", "La bande à Mickey", [
     ["Mickey", ["souris", "Minnie", inc("ré", "mi", "Mi")]],
     ["Donald", ["canard", "Daisy", inc("prends", "donne", "Don")]],
     ["Picsou", ["oncle", "coffre", inc("cœur", "pique", "Pic")]],
-    ["Dingo", ["chien", "Goofy", inc("Noël", "dinde", "Din")]],
+    ["Dingo", ["chien", "Goofy"]],
   ]),
   liste("np-409", "Héroïnes de contes", [
     ["Blanche-Neige", ["nains", "pomme", inc("noire", "blanche", "Blanche")], { variantes: ["Blanche Neige"] }],
@@ -78,7 +78,7 @@ export const LOT4_NOMS_PROPRES: ListeNomsPropres[] = [
   liste("np-410", "Héros de contes", [
     ["Le Petit Chaperon rouge", ["loup", "galette", inc("grand", "petit", "Petit")], { variantes: ["Petit Chaperon rouge"], partielles: ["Chaperon rouge"] }],
     ["Le Petit Poucet", ["cailloux", "ogre", inc("index", "pouce", "Pouc", "pouc")], { variantes: ["Petit Poucet"], partielles: ["Poucet"] }],
-    ["Pinocchio", ["nez", "Geppetto", inc("mieux", "pis", "Pi")]],
+    ["Pinocchio", ["nez", "Geppetto"]],
     ["Peter Pan", ["Crochet", "Wendy", "Clochette"], { partielles: ["Pan"] }],
   ]),
   liste("np-411", "Héros de BD franco-belge", [
@@ -142,7 +142,7 @@ export const LOT4_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Serena Williams", ["Venus", "Américaine", inc("non", "oui", "Wi", "oui")], { partielles: ["Williams"] }],
   ]),
   liste("np-421", "Légendes du sport", [
-    ["Usain Bolt", ["Jamaïque", "sprint", inc("tasse", "bol", "Bol")], { partielles: ["Bolt"] }],
+    ["Usain Bolt", ["Jamaïque", "sprint"], { partielles: ["Bolt"] }],
     ["Teddy Riner", ["judo", "Guadeloupe", inc("pleure", "rit", "Ri")], { partielles: ["Riner"] }],
     ["Mohamed Ali", ["boxe", "papillon", inc("Baba", "Ali", "Ali")], { variantes: ["Muhammad Ali", "Mohammed Ali"], partielles: ["Ali"] }],
     ["Michael Phelps", ["natation", "médailles", "Baltimore"], { partielles: ["Phelps"] }],
@@ -154,7 +154,7 @@ export const LOT4_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Jacques Anquetil", ["Normand", "contre-la-montre", "Rouen"], { partielles: ["Anquetil"] }],
   ]),
   liste("np-423", "Acteurs français", [
-    ["Gérard Depardieu", ["Obélix", "Cyrano", inc("diable", "Dieu", "dieu", undefined, "fin")], { variantes: ["Gerard Depardieu"], partielles: ["Depardieu"] }],
+    ["Gérard Depardieu", ["Obélix", "Cyrano"], { variantes: ["Gerard Depardieu"], partielles: ["Depardieu"] }],
     ["Jean-Paul Belmondo", ["Bébel", "Magnifique", inc("Bête", "belle", "Bel")], { variantes: ["Jean Paul Belmondo"], partielles: ["Belmondo"] }],
     ["Louis de Funès", ["gendarme", "Fantômas", "Rabbi"], { variantes: ["Louis de Funes"], partielles: ["de Funès", "De Funès", "de Funes", "Funès"] }],
     ["Alain Delon", ["Samouraï", "Romy", inc("court", "long", "lon", "lon", "fin")], { partielles: ["Delon"] }],
@@ -178,22 +178,22 @@ export const LOT4_NOMS_PROPRES: ListeNomsPropres[] = [
     ["James Cameron", ["Avatar", "Terminator", "Abyss"], { partielles: ["Cameron"] }],
   ]),
   liste("np-427", "Héros de dessins animés", [
-    ["Bob l'éponge", ["ananas", "Patrick", inc("casquette", "bob", "Bob")], { variantes: ["Bob l'eponge", "Bob l éponge"] }],
-    ["Scooby-Doo", ["dogue", "Sammy", inc("dur", "doux", "Doo", "dou", "fin")], { variantes: ["Scooby Doo", "Scoubidou"] }],
+    ["Bob l'éponge", ["ananas", "Patrick"], { variantes: ["Bob l'eponge", "Bob l éponge"] }],
+    ["Scooby-Doo", ["dogue", "Sammy"], { variantes: ["Scooby Doo", "Scoubidou"] }],
     ["Pikachu", ["Pokémon", "électrique", "Sacha"]],
     ["Bugs Bunny", ["lapin", "carotte", "docteur"], { partielles: ["Bugs"] }],
   ]),
   liste("np-428", "Héros de jeux vidéo", [
     ["Mario", ["plombier", "Luigi", inc("femme", "mari", "Mari")]],
     ["Sonic", ["hérisson", "Sega", inc("réveil", "sonne", "Son")]],
-    ["Pac-Man", ["fantômes", "labyrinthe", inc("Noël", "Pâques", "Pac", "pâq")], { variantes: ["Pacman", "Pac Man"] }],
+    ["Pac-Man", ["fantômes", "labyrinthe"], { variantes: ["Pacman", "Pac Man"] }],
     ["Lara Croft", ["tombeaux", "aventurière", "tresse"], { partielles: ["Croft"] }],
   ]),
   liste("np-429", "Marques automobiles", [
     ["Peugeot", ["lion", "Sochaux", inc("beaucoup", "peu", "Peu")]],
     ["Renault", ["losange", "Clio", "Billancourt"]],
     ["Ferrari", ["cheval", "Maranello", inc("forgeron", "fer", "Fer")]],
-    ["Citroën", ["chevrons", "deux-chevaux", inc("orange", "citron", "Citr")], { variantes: ["Citroen"] }],
+    ["Citroën", ["chevrons", "deux-chevaux"], { variantes: ["Citroen"] }],
   ]),
   liste("np-430", "Marques de mode", [
     ["Chanel", ["Coco", "parfum", "tailleur"]],
@@ -269,12 +269,12 @@ export const LOT4_NOMS_PROPRES: ListeNomsPropres[] = [
   ]),
   liste("np-442", "Personnages de Molière", [
     ["Harpagon", ["avare", "cassette", "Cléante"]],
-    ["Tartuffe", ["dévot", "imposteur", inc("gâteau", "tarte", "Tart")]],
+    ["Tartuffe", ["dévot", "imposteur"]],
     ["Scapin", ["fourberies", "valet", inc("boulanger", "pain", "pin", "pain", "fin")]],
     ["Monsieur Jourdain", ["bourgeois", "prose", inc("nuit", "jour", "Jour")], { variantes: ["M. Jourdain"], partielles: ["Jourdain"] }],
   ]),
   liste("np-443", "Héros de romans d'aventures", [
-    ["D'Artagnan", ["mousquetaires", "Gascon", inc("abeille", "dard", "D'Ar", "dar")], { variantes: ["d'Artagnan", "Dartagnan"], partielles: ["Artagnan"] }],
+    ["D'Artagnan", ["mousquetaires", "Gascon"], { variantes: ["d'Artagnan", "Dartagnan"], partielles: ["Artagnan"] }],
     ["Sherlock Holmes", ["Watson", "loupe", "Baker Street"], { partielles: ["Holmes", "Sherlock"] }],
     ["Robinson Crusoé", ["naufragé", "Vendredi", inc("jupe", "robe", "Rob")], { variantes: ["Robinson Crusoe", "Robinson"], partielles: ["Crusoé", "Crusoe"] }],
     ["Phileas Fogg", ["quatre-vingts", "Passepartout"], { variantes: ["Philéas Fogg"], partielles: ["Fogg"] }],
@@ -298,10 +298,10 @@ export const LOT4_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Darwin", ["évolution", "singe", "Galápagos"], { variantes: ["Charles Darwin"] }],
   ]),
   liste("np-447", "Aventuriers et pionniers", [
-    ["Christophe Colomb", ["Amérique", "caravelles", inc("ciseaux", "colle", "Col")], { partielles: ["Colomb"] }],
-    ["Neil Armstrong", ["Lune", "Apollo", inc("fusil", "arme", "Arm")], { partielles: ["Armstrong"] }],
+    ["Christophe Colomb", ["Amérique", "caravelles"], { partielles: ["Colomb"] }],
+    ["Neil Armstrong", ["Lune", "Apollo"], { partielles: ["Armstrong"] }],
     ["Marco Polo", ["Venise", "Chine", "soie"], { partielles: ["Polo"] }],
-    ["Charles Lindbergh", ["Atlantique", "avion", inc("coton", "lin", "Lin")], { partielles: ["Lindbergh"] }],
+    ["Charles Lindbergh", ["Atlantique", "avion"], { partielles: ["Lindbergh"] }],
   ]),
   liste("np-448", "Présidents de la République", [
     ["Charles de Gaulle", ["Colombey", "appel", inc("tank", "char", "Char")], { variantes: ["De Gaulle", "de Gaulle", "Général de Gaulle"], partielles: ["Gaulle"] }],
@@ -310,14 +310,14 @@ export const LOT4_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Emmanuel Macron", ["Brigitte", "Rothschild", "Amiens"], { partielles: ["Macron"] }],
   ]),
   liste("np-449", "Présidents américains", [
-    ["Abraham Lincoln", ["esclavage", "Gettysburg", inc("coton", "lin", "Lin")], { partielles: ["Lincoln"] }],
+    ["Abraham Lincoln", ["esclavage", "Gettysburg"], { partielles: ["Lincoln"] }],
     ["John F. Kennedy", ["Dallas", "Jackie", inc("Barbie", "Ken", "Ken")], { variantes: ["John Kennedy", "John Fitzgerald Kennedy", "JFK"], partielles: ["Kennedy"] }],
     ["George Washington", ["premier", "dollar", inc("kilo", "tonne", "ton", "ton", "fin")], { partielles: ["Washington"] }],
     ["Barack Obama", ["Michelle", "Hawaï", "Chicago"], { partielles: ["Obama"] }],
   ]),
   liste("np-450", "Légendes du roi Arthur", [
     ["Arthur", ["Excalibur", "Pendragon", "Camelot"], { variantes: ["Roi Arthur"] }],
-    ["Merlin", ["enchanteur", "Brocéliande", inc("plage", "mer", "Mer")]],
+    ["Merlin", ["enchanteur", "Brocéliande"]],
     ["Lancelot", ["Guenièvre", "chevalier", inc("javelot", "lance", "Lance")]],
     ["Perceval", ["Graal", "Kaamelott", inc("mère", "père", "Per", "pèr")]],
   ]),

@@ -31,15 +31,15 @@ export const LOT7_NOMS_MOYEN: ListeNomsPropres[] = [
   ]),
   moyen("np-552", "Navigateurs de course au large", [
     ["Éric Tabarly", ["Bénodet", "Transat", inc("cigare", "tabac", "Taba", "taba")], { variantes: ["Eric Tabarly"], partielles: ["Tabarly"] }],
-    ["Florence Arthaud", ["rhum", "fiancée", inc("peinture", "art", "Ar", "ar")], { partielles: ["Arthaud"] }],
+    ["Florence Arthaud", ["rhum", "fiancée"], { partielles: ["Arthaud"] }],
     ["Ellen MacArthur", ["Anglaise", "Vendée", "solitaire"], { variantes: ["Ellen Mac Arthur"], partielles: ["MacArthur", "Mac Arthur"] }],
     ["Olivier de Kersauson", ["trimaran", "Jules-Verne", "Têtes"], { partielles: ["Kersauson", "de Kersauson"] }],
   ]),
   moyen("np-553", "Grands chefs cuisiniers", [
-    ["Paul Bocuse", ["Lyon", "Collonges", inc("tasse", "bol", "Bo", "bo")], { partielles: ["Bocuse"] }],
+    ["Paul Bocuse", ["Lyon", "Collonges"], { partielles: ["Bocuse"] }],
     ["Escoffier", ["Melba", "Ritz"], { variantes: ["Auguste Escoffier"] }],
     ["Joël Robuchon", ["purée", "Michelin", inc("tunique", "robe", "Rob", "rob")], { variantes: ["Joel Robuchon"], partielles: ["Robuchon"] }],
-    ["Alain Ducasse", ["Plaza", "Monaco", inc("marquis", "duc", "Duc", "duc")], { partielles: ["Ducasse"] }],
+    ["Alain Ducasse", ["Plaza", "Monaco", inc("duchesse", "duc", "Duc", "duc")], { partielles: ["Ducasse"] }],
   ]),
   moyen("np-554", "Fleuves d'Afrique", [
     ["Nil", ["Égypte", "Assouan"]],
@@ -96,7 +96,7 @@ export const LOT7_NOMS_MOYEN: ListeNomsPropres[] = [
     ["Maeterlinck", ["Pelléas", "Oiseau"], { variantes: ["Maurice Maeterlinck"] }],
   ]),
   moyen("np-563", "Philosophes français", [
-    ["Descartes", ["cogito", "méthode", inc("jeu", "cartes", "cartes", "cartes", "fin")], { variantes: ["René Descartes"] }],
+    ["Descartes", ["cogito", "méthode"], { variantes: ["René Descartes"] }],
     ["Bergson", ["durée", "rire"], { variantes: ["Henri Bergson"] }],
     ["Simone de Beauvoir", ["Castor", "Sartre"], { partielles: ["Beauvoir", "de Beauvoir"] }],
     ["Foucault", ["folie", "prisons"], { variantes: ["Michel Foucault"] }],

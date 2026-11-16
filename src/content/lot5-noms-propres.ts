@@ -54,7 +54,7 @@ export const LOT5_NOMS_PROPRES: ListeNomsPropres[] = [
   liste("np-506", "Surréalistes", [
     ["Dalí", ["Figueras", "moustache", "Gala"], { variantes: ["Dali", "Salvador Dalí", "Salvador Dali"] }],
     ["Magritte", ["Belge", "pipe", inc("papa", "maman", "Ma")]],
-    ["André Breton", ["Nadja", "manifeste", inc("Normand", "Breton", "Breton")], { variantes: ["Andre Breton"], partielles: ["Breton"] }],
+    ["André Breton", ["Nadja", "manifeste"], { variantes: ["Andre Breton"], partielles: ["Breton"] }],
     ["Max Ernst", ["Dada", "frottage", inc("min", "max", "Max")], { partielles: ["Ernst"] }],
   ]),
   liste("np-507", "Artistes américains", [
@@ -97,7 +97,7 @@ export const LOT5_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Camus", ["Oran", "Sisyphe", "L'Étranger"], { variantes: ["Albert Camus"] }],
     ["Sartre", ["existentialisme", "Beauvoir", "Nausée"], { variantes: ["Jean-Paul Sartre"] }],
     ["Marguerite Duras", ["Indochine", "L'Amant", inc("mou", "dur", "Dur")], { partielles: ["Duras"] }],
-    ["Colette", ["chats", "Claudine", inc("ciseaux", "colle", "Col", "col")]],
+    ["Colette", ["chats", "Claudine"]],
   ]),
   liste("np-514", "Poètes du XXe siècle", [
     ["Apollinaire", ["Calligrammes", "Alcools", inc("Artémis", "Apollon", "Apol", "Apol")], { variantes: ["Guillaume Apollinaire"] }],
@@ -157,7 +157,7 @@ export const LOT5_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Janus", ["janvier", "visages"]],
     ["Junon", ["Jupiter", "femme", inc("oui", "non", "non", "non", "fin")]],
     ["Cérès", ["moissons", "Proserpine", "blé"], { variantes: ["Ceres"] }],
-    ["Minerve", ["chouette", "sagesse", inc("crayon", "mine", "Min", "min")]],
+    ["Minerve", ["chouette", "sagesse"]],
   ]),
   liste("np-524", "Héroïnes de la mythologie grecque", [
     ["Pénélope", ["Ithaque", "prétendants", "tapisserie"], { variantes: ["Penelope"] }],
@@ -173,7 +173,7 @@ export const LOT5_NOMS_PROPRES: ListeNomsPropres[] = [
   ]),
   liste("np-526", "Femmes dans l'histoire de France", [
     ["Christine de Pizan", ["poétesse", "veuve", "Venise"], { variantes: ["Christine de Pisan"], partielles: ["Pizan", "de Pizan", "Pisan"] }],
-    ["Olympe de Gouges", ["Déclaration", "guillotine", inc("Zeus", "Olympe", "Olympe")], { partielles: ["Gouges", "de Gouges"] }],
+    ["Olympe de Gouges", ["Déclaration", "guillotine"], { partielles: ["Gouges", "de Gouges"] }],
     ["Louise Michel", ["Commune", "Nouvelle-Calédonie", inc("minuit", "midi", "Mi", "mi")], { partielles: ["Michel"] }],
     ["Simone Veil", ["Auschwitz", "IVG", inc("lendemain", "veille", "Veil", "veil")], { partielles: ["Veil"] }],
   ]),
@@ -209,7 +209,7 @@ export const LOT5_NOMS_PROPRES: ListeNomsPropres[] = [
   ]),
   liste("np-532", "Auteurs grecs", [
     ["Homère", ["aveugle", "Iliade", inc("femme", "homme", "Hom", "hom")], { variantes: ["Homere"] }],
-    ["Sophocle", ["Antigone", "Œdipe", inc("canapé", "sofa", "Soph", "sof")]],
+    ["Sophocle", ["Antigone", "Œdipe"]],
     ["Eschyle", ["Perses", "Euménides", "Orestie"]],
     ["Hérodote", ["Halicarnasse", "Enquêtes", "historien"], { variantes: ["Herodote"] }],
   ]),
@@ -282,7 +282,7 @@ export const LOT5_NOMS_PROPRES: ListeNomsPropres[] = [
   liste("np-544", "Maîtres du cinéma d'auteur", [
     ["Kurosawa", ["samouraïs", "Rashōmon", inc("fourchette", "couteau", "Ku", "cou")], { variantes: ["Akira Kurosawa"] }],
     ["Fellini", ["Rimini", "Mastroianni", "Amarcord"], { variantes: ["Federico Fellini"] }],
-    ["Kubrick", ["Shining", "Lolita", inc("carré", "cube", "Kub", "cub")], { variantes: ["Stanley Kubrick"] }],
+    ["Kubrick", ["Shining", "Lolita"], { variantes: ["Stanley Kubrick"] }],
     ["Bergman", ["Suède", "Fårö", "Persona"], { variantes: ["Ingmar Bergman"] }],
   ]),
   liste("np-545", "Photographes", [
@@ -316,7 +316,7 @@ export const LOT5_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Porto", ["Douro", "liqueur"], { variantes: ["Oporto"] }],
   ]),
   liste("np-550", "Villes allemandes", [
-    ["Berlin", ["Spree", "Mur", inc("mouton", "berger", "Ber", "ber")]],
+    ["Berlin", ["Spree", "Mur"]],
     ["Munich", ["bière", "Oktoberfest", inc("sourd", "muet", "Mu", "mu")], { variantes: ["München"] }],
     ["Cologne", ["Rhin", "parfum", "cathédrale"], { variantes: ["Köln", "Koln"] }],
     ["Dresde", ["Elbe", "Zwinger", "Saxe"], { variantes: ["Dresden"] }],

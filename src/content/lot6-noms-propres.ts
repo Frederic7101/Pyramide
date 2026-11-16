@@ -77,7 +77,7 @@ export const LOT6_NOMS_PROPRES: ListeNomsPropres[] = [
   liste("np-360", "Conquérants d'Orient", [
     ["Gengis Khan", ["Mongols", "Temüdjin", "horde"], { variantes: ["Genghis Khan", "Gengis Kahn"], partielles: ["Gengis"] }],
     ["Tamerlan", ["Samarcande", "boiteux", inc("rapide", "lent", "lan", "len", "fin")], { variantes: ["Timour Lang"] }],
-    ["Cyrus", ["Perse", "Babylone", inc("bougie", "cire", "Cyr", "cir")], { variantes: ["Cyrus le Grand", "Cyrus II"] }],
+    ["Cyrus", ["Perse", "Babylone"], { variantes: ["Cyrus le Grand", "Cyrus II"] }],
     ["Soliman", ["Roxelane", "Ottoman", inc("plafond", "sol", "Sol")], { variantes: ["Soliman le Magnifique", "Suleyman"] }],
   ]),
   liste("np-361", "Stratèges et hommes d'État grecs", [

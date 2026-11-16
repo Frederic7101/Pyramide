@@ -159,3 +159,7 @@ Ne modifie AUCUN autre fichier que le tien : ni `index.ts`, ni les autres lots.
 **K. Le texte de l'énigme dit ce qu'on cherche** quand il décrit une personne ou une pratique : finir par une question (« Quel est ce trait de caractère ? », « Quel sentiment le domine ? ») ; si le texte décrit une personne, accepter aussi l'adjectif (« colérique » pour « la colère »).
 
 **L. Noms propres tirés d'une œuvre** : commencer par le titre de l'œuvre (en un mot), puis préciser le personnage, puis l'incitation (« Assommoir + lavoir » pour Gervaise ; « Bonheur + magasin + dur » pour Octave Mouret). Pour une ville, partir du monument ou de la région les plus connus (« Alhambra » pour Grenade, « Douro » pour Porto), pas d'un nom savant (« Boabdil », « Albaicín »).
+
+**M. Incitations sans ambiguïté (novembre 2026).** La brique d'incitation ne doit être ni polysémique ni homophone d'un autre mot courant (« peau » s'entend « pot », « laid » s'entend « lait », « aiguille » est aussi celle d'une horloge ou d'un pin), et elle doit appeler UN seul mot évoqué : « peau » appelle « derme », pas « os » ; « os » se fait évoquer par un nom d'os (« fémur ») ; « blonde » hésite entre brune et rousse ; « sage » n'appelle pas « fou ». En cas de doute, pas d'incitation plutôt qu'une incitation ambiguë.
+
+**N. Prudence.** Ajouter une incitation dès qu'un mot n'est pas vraiment évident en 2 briques ; écarter les listes de noms trop pointues et toute piste dont l'exactitude ou l'évidence est douteuse.

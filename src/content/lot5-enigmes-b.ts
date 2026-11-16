@@ -33,7 +33,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
     m(5, "discrétion", [syn("effacement"), assoc("assurée"), inc("vinyle", "disque", "disc", "disque")], { variantes: ["discretion"], famille: ["discret", "discrètement", "discerner"] }),
   ]),
   e("e-528", "La cassette d'Harpagon", "Ce vieux {1} enterre son {2} au jardin ; il ne cesse de {3} sur tout ; sa {4} le perd : il ne lâcherait pas un {5}.", "l'avarice", ["avarice", "l'avare"], [
-    m(1, "radin", [syn("pingre"), inc("carotte", "radis", "rad")], { variantes: ["radine"], famille: ["radinerie"] }),
+    m(1, "radin", [syn("pingre"), assoc("Picsou")], { variantes: ["radine"], famille: ["radinerie"] }),
     m(2, "magot", [syn("trésor"), inc("papa", "maman", "ma")]),
     m(3, "lésiner", [syn("chipoter"), assoc("dépense"), inc("Candia", "lait", "lé", "lait")], { variantes: ["lesiner"], famille: ["lésine"] }),
     m(4, "rapacité", [syn("cupidité"), inc("slam", "rap", "rap")], { variantes: ["rapacite"], famille: ["rapace"] }),
@@ -49,8 +49,8 @@ export const LOT5B_ENIGMES: Enigme[] = [
   e("e-530", "Un plat qui se mange froid", "Trahi, il ne pardonne pas l'{1} ; son {2} grandit au château d'If ; Monte-Cristo prépare ses {3} avec une froideur {4} : le {5} des traîtres sera exemplaire.", "la vengeance", ["vengeance", "la revanche"], [
     m(1, "affront", [syn("outrage"), assoc("laver")], { famille: ["front", "affronter"] }),
     m(2, "ressentiment", [syn("rancœur"), inc("similitude", "ressemblance", "ressen", "ressem")], { famille: ["ressentir", "sentir", "sentiment"] }),
-    m(3, "représailles", [syn("rétorsions"), assoc("guerre"), inc("déjeuner", "repas", "rep")], { variantes: ["represailles"] }),
-    m(4, "implacable", [syn("inexorable"), assoc("ennemi"), inc("armoire", "placard", "pla", "placard", "milieu")]),
+    m(3, "représailles", [syn("rétorsions"), assoc("guerre")], { variantes: ["represailles"] }),
+    m(4, "implacable", [syn("inexorable"), assoc("ennemi")]),
     m(5, "châtiment", [syn("punition"), assoc("crime"), inc("félin", "chat", "chat")], { variantes: ["chatiment"], famille: ["châtier"] }),
   ]),
   e("e-531", "La boîte de Pandore", "Cette {1} passe ses journées à {2} ses voisins, l'œil collé à la {3} ; aucun {4} ne lui résiste : c'est un bien {5} défaut.", "la curiosité", ["curiosité", "curiosite", "le curieux"], [
@@ -71,7 +71,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
     m(1, "prévenu", [syn("accusé"), inc("prairie", "pré", "pré")], { variantes: ["prevenu"], famille: ["prévenir", "prévention", "venir"] }),
     m(2, "greffier", [assoc("clerc", "voisin"), assoc("audience"), inc("Athènes", "Grèce", "gre", "grè")], { famille: ["greffe"] }),
     m(3, "réquisitoire", [contraire("plaidoirie"), assoc("procureur")], { variantes: ["requisitoire"], famille: ["requérir", "réquisition"] }),
-    m(4, "jurés", [assoc("assesseurs", "voisin"), assoc("délibération"), inc("pantalon", "jupe", "ju")], { variantes: ["juré", "jures"], famille: ["jurer", "jury"] }),
+    m(4, "jurés", [assoc("assesseurs", "voisin"), assoc("délibération")], { variantes: ["juré", "jures"], famille: ["jurer", "jury"] }),
     m(5, "verdict", [syn("sentence"), inc("rouge", "vert", "ver")]),
   ]),
   e("e-534", "Un dimanche à l'école", "Les {1} ont fait campagne ; le citoyen passe par l'{2}, glisse son {3} dans l'urne ; le soir vient le {4}, puis on commente l'{5}.", "l'élection", ["élection", "election", "le scrutin", "le vote"], [
@@ -110,7 +110,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
     m(5, "ciselé", [syn("sculpté"), inc("cinq", "six", "ci", "si")], { variantes: ["cisele", "ciselée"], famille: ["ciseler", "ciseau", "ciseaux"] }),
   ]),
   e("e-539", "Attaché au mât", "Perchée sur les {1}, elle lance son {2} pour {3} les {4} qui passent ; Andersen lui prête une {5} de poisson.", "la sirène", ["sirène", "sirene", "les sirènes"], [
-    m(1, "écueils", [syn("récifs"), assoc("obstacles"), inc("monnaie", "écu", "écu")], { variantes: ["écueil", "ecueils"] }),
+    m(1, "écueils", [syn("récifs"), assoc("obstacles")], { variantes: ["écueil", "ecueils"] }),
     m(2, "chant", [syn("mélodie"), assoc("cygne")], { famille: ["chanter", "chanson", "chanteur"] }),
     m(3, "charmer", [syn("envoûter"), assoc("serpent")], { famille: ["charme", "charmant", "charmeur"] }),
     m(4, "matelots", [syn("marins"), assoc("rayures"), inc("papa", "maman", "ma")], { variantes: ["matelot"] }),

@@ -34,7 +34,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
     m(5, "thé", [assoc("tisane", "voisin"), inc("hiver", "été", "thé", "té", "fin")], { variantes: ["the"], famille: ["théière"] }),
   ]),
   e("e-403", "Pôle Nord de la cuisine", "Dans la cuisine, cette grande {1} blanche garde au {2} le {3}, les {4} et le {5}.", "le réfrigérateur", ["réfrigérateur", "refrigerateur", "frigo", "le frigo", "frigidaire", "le frigidaire"], [
-    m(1, "armoire", [syn("placard"), assoc("normande"), inc("fusil", "arme", "arm")]),
+    m(1, "armoire", [syn("placard"), assoc("normande")]),
     m(2, "frais", [syn("frisquet"), inc("sœur", "frère", "frai", "frè")], { variantes: ["fraîche", "fraiche"], famille: ["fraîcheur", "rafraîchir"] }),
     m(3, "beurre", [assoc("margarine", "voisin"), inc("courage", "peur", "eurre", "eur", "fin")], { famille: ["beurrer", "beurrier"] }),
     m(4, "yaourts", [assoc("Danone", "marque"), inc("long", "court", "ourts", "ourt", "fin")], { variantes: ["yaourt", "yogourt", "yoghourt"] }),
@@ -45,7 +45,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
     m(2, "soleil", [assoc("astre", "genre"), inc("plafond", "sol", "sol")], { famille: ["ensoleillé", "solaire", "tournesol"] }),
     m(3, "nuages", [assoc("cumulus", "exemple"), inc("jour", "nuit", "nu")], { variantes: ["nuage"], famille: ["nuageux", "nuée"] }),
     m(4, "couleurs", [syn("teintes"), inc("vipère", "couleuvre", "coul")], { variantes: ["couleur"], famille: ["coloré", "colorier", "colorer"] }),
-    m(5, "pont", [syn("passerelle"), inc("Chine", "Japon", "pont", "pon", "fin")], { famille: ["ponton", "pontife"] }),
+    m(5, "pont", [syn("passerelle")], { famille: ["ponton", "pontife"] }),
   ]),
   e("e-405", "Toujours chez lui", "Il porte sa {1} sur le dos, laisse derrière lui un filet de {2}, rentre ses {3} au moindre danger et dévore la {4} du potager ; en Bourgogne, on le déguste à l'{5}.", "l'escargot", ["escargot", "un escargot", "le colimaçon", "colimaçon", "colimacon"], [
     m(1, "coquille", [assoc("Saint-Jacques", "exemple"), inc("poule", "coq", "coq")], { famille: ["coquillage"] }),
@@ -71,16 +71,16 @@ export const LOT4A_ENIGMES: Enigme[] = [
   e("e-408", "Petite ouvrière", "Dans sa {1}, elle sert sa {2} ; {3}, elle porte des {4} plus lourdes qu'elle et ne prête rien à la {5}.", "la fourmi", ["fourmi", "une fourmi"], [
     m(1, "colonie", [syn("communauté"), assoc("vacances"), inc("glue", "colle", "col")], { famille: ["colon", "coloniser", "colonial"] }),
     m(2, "reine", [syn("souveraine"), inc("caribou", "renne", "reine", "renne")], { famille: ["régner", "règne", "régent"] }),
-    m(3, "infatigable", [syn("inlassable"), inc("médecin", "infirmière", "inf")], { famille: ["fatigue", "fatiguer", "fatigant"] }),
+    m(3, "infatigable", [syn("inlassable")], { famille: ["fatigue", "fatiguer", "fatigant"] }),
     m(4, "charges", [syn("fardeaux"), inc("tank", "char", "char")], { variantes: ["charge"], famille: ["charger", "chargement", "décharger"] }),
     m(5, "cigale", [assoc("grillon", "voisin"), assoc("Provence"), inc("cinq", "six", "ci", "si")]),
   ]),
   e("e-409", "Petite pelote vivante", "Il hiberne sous un {1} de feuilles et croque des {2} la nuit ; menacé, il se roule en {3} et dresse ses {4} ; hélas, la {5} lui est souvent fatale.", "le hérisson", ["hérisson", "herisson", "un hérisson"], [
     m(1, "tas", [syn("monceau"), inc("soucoupe", "tasse", "tas")], { famille: ["entasser", "tasser"] }),
-    m(2, "insectes", [assoc("scarabée", "exemple"), inc("commissaire", "inspecteur", "ins")], { variantes: ["insecte"], famille: ["insecticide"] }),
+    m(2, "insectes", [assoc("scarabée", "exemple"), assoc("antennes")], { variantes: ["insecte"], famille: ["insecticide"] }),
     m(3, "boule", [syn("sphère"), inc("coq", "poule", "oule", undefined, "fin")], { famille: ["boulet", "boulette", "bouler"] }),
     m(4, "épines", [syn("piquants"), inc("Popeye", "épinards", "épin")], { variantes: ["épine", "epines"], famille: ["épineux", "aubépine"] }),
-    m(5, "route", [syn("chemin"), assoc("nationale"), inc("blanc", "rouge", "rou")], { famille: ["routier", "autoroute", "déroute"] }),
+    m(5, "route", [syn("chemin"), assoc("nationale")], { famille: ["routier", "autoroute", "déroute"] }),
   ]),
   e("e-410", "Sous les toits", "Tout en haut de la {1}, sous la {2}, on range les {3} et les vieux {4} ; on y monte par une {5} grinçante.", "le grenier", ["grenier", "les combles", "combles"], [
     m(1, "maison", [syn("logis"), inc("tort", "raison", "aison", undefined, "fin")], { famille: ["maisonnette", "maisonnée"] }),
@@ -100,7 +100,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
     m(1, "carapace", [syn("cuirasse"), inc("rond", "carré", "car")]),
     m(2, "écailles", [assoc("plumes", "voisin"), assoc("serpent"), inc("pierre", "caillou", "cailles", "caill", "fin")], { variantes: ["écaille", "ecailles"], famille: ["écailler", "écaillé"] }),
     m(3, "cent", [assoc("quatre-vingt-dix-neuf", "voisin"), inc("avec", "sans", "cent", "sans")], { famille: ["centaine", "centenaire", "centième", "centime", "pourcentage"] }),
-    m(4, "feuilles", [assoc("branches", "voisin"), assoc("automne"), inc("canapé", "fauteuil", "euilles", "euil", "fin")], { variantes: ["feuille"], famille: ["feuillage", "feuillu", "effeuiller"] }),
+    m(4, "feuilles", [assoc("branches", "voisin"), assoc("automne")], { variantes: ["feuille"], famille: ["feuillage", "feuillu", "effeuiller"] }),
     m(5, "lièvre", [assoc("lapin", "voisin"), inc("Seguin", "chèvre", "èvre", undefined, "fin")], { variantes: ["lievre"], famille: ["levraut"] }),
   ]),
   e("e-413", "Chandeleur", "On mélange la {1}, les œufs et le {2}, on verse la {3} dans la {4} bien chaude, puis on la fait {5} en l'air.", "la crêpe", ["crêpe", "crepe", "une crêpe", "les crêpes"], [
@@ -111,7 +111,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
     m(5, "sauter", [syn("bondir"), inc("pelle", "seau", "sau", "seau")], { famille: ["saut", "sautiller", "sauterelle", "sauteur"] }),
   ]),
   e("e-414", "Sentinelle de paille", "Planté au milieu du {1}, ce {2} de paille porte un vieux {3} ; ses bras en croix effraient les {4}, sauf les plus {5}.", "l'épouvantail", ["épouvantail", "epouvantail", "un épouvantail"], [
-    m(1, "champ", [syn("pré"), inc("danse", "chant", "champ", "chant")], { famille: ["champêtre", "camper", "campagne"] }),
+    m(1, "champ", [syn("pré"), assoc("blé")], { famille: ["champêtre", "camper", "campagne"] }),
     m(2, "pantin", [syn("marionnette"), inc("bambou", "panda", "pan")]),
     m(3, "chapeau", [syn("couvre-chef"), inc("chien", "chat", "cha")], { famille: ["chapelier", "chapelle"] }),
     m(4, "corbeaux", [assoc("corneille", "voisin"), assoc("fromage"), inc("moche", "beau", "beaux", "beau", "fin")], { variantes: ["corbeau"] }),
@@ -121,7 +121,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
     m(1, "voile", [syn("rideau"), assoc("mariée"), inc("voici", "voilà", "voil")], { famille: ["voiler", "dévoiler", "voilette"] }),
     m(2, "campagne", [syn("cambrousse"), inc("vallée", "montagne", "agne", undefined, "fin")], { famille: ["campagnard", "champ", "champêtre"] }),
     m(3, "nez", [assoc("bouche", "voisin"), assoc("Pinocchio")], { famille: ["nasal", "nasiller"] }),
-    m(4, "feux", [syn("flammes"), assoc("tricolore"), inc("crayon", "feutre", "feu")], { variantes: ["feu"], famille: ["foyer", "feu follet"] }),
+    m(4, "feux", [syn("flammes"), assoc("tricolore")], { variantes: ["feu"], famille: ["foyer", "feu follet"] }),
     m(5, "lentement", [syn("doucement"), inc("lunettes", "lentilles", "lent")], { famille: ["lent", "lenteur", "ralentir", "ralenti"] }),
   ]),
   e("e-416", "Sauteur des antipodes", "En Australie, il avance par {1} ; la femelle porte son {2} dans sa {3} ; appuyé sur sa {4}, il se bat comme un {5}.", "le kangourou", ["kangourou", "un kangourou"], [
@@ -134,7 +134,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
   e("e-417", "Pluie sur commande", "Le {1} le remplit au {2}, le porte par son {3} et, grâce à sa {4} percée de trous, arrose ses {5}.", "l'arrosoir", ["arrosoir", "un arrosoir"], [
     m(1, "jardinier", [syn("horticulteur"), inc("premier", "dernier", "nier", undefined, "fin")], { famille: ["jardin", "jardinage", "jardiner"] }),
     m(2, "robinet", [assoc("mitigeur", "exemple"), assoc("lavabo"), inc("jupe", "robe", "rob")], { famille: ["robinetterie"] }),
-    m(3, "anse", [syn("poignée"), inc("chant", "danse", "anse", undefined, "fin")]),
+    m(3, "anse", [syn("poignée"), assoc("panier")]),
     m(4, "pomme", [assoc("poire", "voisin"), inc("femme", "homme", "omme", undefined, "fin")], { famille: ["pommier", "pommade", "pommeau"] }),
     m(5, "fleurs", [assoc("rose", "exemple"), assoc("bouquet"), inc("rivière", "fleuve", "fleu")], { variantes: ["fleur"], famille: ["fleurir", "fleuriste", "floral", "floraison"] }),
   ]),
@@ -149,7 +149,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
     m(1, "arbre", [assoc("sapin", "exemple"), inc("sifflet", "arbitre", "arb")], { famille: ["arbuste", "arboré", "arboriculture"] }),
     m(2, "solides", [syn("robustes"), inc("plafond", "sol", "sol")], { variantes: ["solide"], famille: ["solidité", "solidaire", "consolider"] }),
     m(3, "glands", [assoc("châtaignes", "voisin"), assoc("sanglier")], { variantes: ["gland"], famille: ["glandée"] }),
-    m(4, "écureuils", [assoc("rongeur", "genre"), assoc("noisette"), inc("cheval", "écurie", "écur")], { variantes: ["écureuil", "ecureuils", "ecureuil"] }),
+    m(4, "écureuils", [assoc("rongeur", "genre"), assoc("noisette")], { variantes: ["écureuil", "ecureuils", "ecureuil"] }),
     m(5, "bois", [assoc("métal", "voisin"), assoc("menuisier"), inc("manger", "boire", "boi")], { famille: ["boisé", "boiserie", "sous-bois"] }),
   ]),
   e("e-420", "Prince charmant ?", "Ancien {1}, elle vit près de la {2}, attrape les {3} avec sa {4} et se met à {5} le soir venu.", "la grenouille", ["grenouille", "une grenouille"], [
@@ -174,7 +174,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
     m(5, "tournée", [syn("virée"), assoc("générale"), inc("rien", "tout", "tou")], { variantes: ["tournee"], famille: ["tour", "tourner", "tournoi"] }),
   ]),
   e("e-423", "Il répète tout", "Cet {1} au plumage {2} vit dans une {3} ; il imite la {4} de son maître et raffole des {5} de tournesol.", "le perroquet", ["perroquet", "un perroquet", "le ara", "ara"], [
-    m(1, "oiseau", [assoc("moineau", "exemple"), inc("canard", "oie", "oi")], { famille: ["oiselier", "oisillon"] }),
+    m(1, "oiseau", [assoc("moineau", "exemple"), inc("jars", "oie", "oi")], { famille: ["oiselier", "oisillon"] }),
     m(2, "coloré", [syn("bariolé"), inc("glue", "colle", "col")], { variantes: ["colorée", "colore"], famille: ["couleur", "colorer", "colorier", "coloriage"] }),
     m(3, "cage", [assoc("volière", "voisin"), inc("grenier", "cave", "ca")], { famille: ["encager"] }),
     m(4, "voix", [assoc("chant", "voisin"), assoc("extinction"), inc("voici", "voilà", "voi")], { famille: ["vocal", "vocalise", "vociférer"] }),

@@ -32,7 +32,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(5, "oxygène", [assoc("gaz", "genre"), assoc("plongeur"), inc("embarras", "gêne", "gène", "gêne", "fin")], { variantes: ["oxygene"], famille: ["oxygéner"] }),
   ]),
   e("e-503", "Le cerf-volant de Benjamin", "Dressée sur le {1} de l'édifice, une {2} métallique attire la {3} ; un {4} la conduit jusqu'au sol, évitant l'{5}.", "le paratonnerre", ["paratonnerre"], [
-    m(1, "faîte", [syn("sommet"), assoc("toit"), inc("anniversaire", "fête", "faî", "fê")], { variantes: ["faite"] }),
+    m(1, "faîte", [syn("sommet"), assoc("toit")], { variantes: ["faite"] }),
     m(2, "tige", [syn("tringle"), assoc("fleur")]),
     m(3, "foudre", [syn("éclair"), assoc("Zeus")], { famille: ["foudroyer", "foudroyant"] }),
     m(4, "câble", [syn("filin"), assoc("télévision")], { variantes: ["cable"], famille: ["câbler", "câblage"] }),
@@ -112,7 +112,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(1, "ailes", [syn("voilure"), assoc("avion")], { variantes: ["aile"], famille: ["ailé", "aileron"] }),
     m(2, "meule", [assoc("pilon", "voisin"), assoc("foin")], { famille: ["meulière", "meuler"] }),
     m(3, "blé", [assoc("céréale", "genre"), assoc("épi")], { variantes: ["ble", "blés"] }),
-    m(4, "farine", [assoc("semoule", "voisin"), assoc("crêpes"), inc("Khéops", "pharaon", "far", "phar")], { famille: ["fariner", "farineux", "enfariner"] }),
+    m(4, "farine", [assoc("semoule", "voisin"), assoc("crêpes")], { famille: ["fariner", "farineux", "enfariner"] }),
     m(5, "géants", [syn("colosses"), assoc("Gargantua")], { variantes: ["géant", "geants"], famille: ["gigantesque", "gigantisme"] }),
   ]),
   e("e-515", "Le cheval de fer", "Son {1} chauffe l'eau ; à la {2}, on y jette le {3} ; elle tire les {4} sur les {5}.", "la locomotive", ["locomotive", "la locomotive à vapeur"], [
@@ -189,7 +189,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(1, "renaissance", [syn("renouveau"), assoc("Florence")], { famille: ["naître", "naissance", "renaître"] }),
     m(2, "profondeur", [syn("abysses"), inc("amateur", "pro", "pro")], { famille: ["profond", "approfondir"] }),
     m(3, "parallèles", [assoc("latitude", "paire"), assoc("droites")], { variantes: ["parallèle", "paralleles"], famille: ["parallélisme"] }),
-    m(4, "horizon", [syn("lointain"), assoc("ligne"), inc("fin", "origine", "hori", "ori")], { famille: ["horizontal", "horizontalité"] }),
+    m(4, "horizon", [syn("lointain"), assoc("ligne")], { famille: ["horizontal", "horizontalité"] }),
     m(5, "carrelage", [syn("dallage"), assoc("faïence")], { famille: ["carreau", "carreler", "carré", "carreleur"] }),
   ]),
 ];
