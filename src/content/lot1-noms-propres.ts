@@ -46,7 +46,7 @@ export const LOT1_NOMS_PROPRES: ListeNomsPropres[] = [
     noms: [
       { rang: 1, reponse: "Mozart", briques: [assoc("Salzbourg"), assoc("Figaro"), assoc("Requiem")] },
       { rang: 2, reponse: "Beethoven", briques: [assoc("Bonn"), assoc("sourd"), assoc("Fidelio")] },
-      { rang: 3, reponse: "Chopin", briques: [assoc("Pologne"), assoc("nocturnes")] },
+      { rang: 3, reponse: "Chopin", briques: [assoc("Pologne"), assoc("nocturnes"), assoc("Sand")] },
       { rang: 4, reponse: "Ravel", briques: [assoc("Boléro"), assoc("Ciboure"), inc("il", "elle", "el", "elle", "fin")] },
     ],
   },
@@ -57,7 +57,7 @@ export const LOT1_NOMS_PROPRES: ListeNomsPropres[] = [
     theme: "Fleuves de France",
     noms: [
       { rang: 1, reponse: "Loire", briques: [assoc("châteaux"), assoc("Chambord"), inc("manger", "boire", "oire", "oire", "fin")] },
-      { rang: 2, reponse: "Rhône", variantes: ["Rhone"], briques: [assoc("Lyon"), assoc("Camargue")] },
+      { rang: 2, reponse: "Rhône", variantes: ["Rhone"], briques: [assoc("Lyon"), assoc("Camargue"), assoc("Léman")] },
       { rang: 3, reponse: "Seine", briques: [assoc("Paris"), assoc("Rouen"), inc("théâtre", "scène", "Seine", "scène")] },
       { rang: 4, reponse: "Garonne", briques: [assoc("Bordeaux"), assoc("Toulouse"), inc("train", "gare", "Gar", "gar")] },
     ],

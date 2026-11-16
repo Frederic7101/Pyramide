@@ -21,20 +21,20 @@ function liste(id: string, theme: string, noms: Entree[]): ListeNomsPropres {
 
 export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
   liste("np-301", "Philosophes présocratiques", [
-    ["Héraclite", ["Éphèse", "fleuve"], { variantes: ["Heraclite"] }],
+    ["Héraclite", ["Éphèse", "fleuve", "obscur"], { variantes: ["Heraclite"] }],
     ["Parménide", ["Élée", "être", inc("musique", "paroles", "Par")], { variantes: ["Parmenide"] }],
     ["Démocrite", ["atomes", "Abdère", inc("sincère", "hypocrite", "crite", undefined, "fin")], { variantes: ["Democrite"] }],
     ["Thalès", ["Milet", "eau", inc("chien", "laisse", "lès", "laisse", "fin")], { variantes: ["Thales"] }],
   ]),
   liste("np-302", "Pionniers du cinéma", [
-    ["les frères Lumière", ["cinématographe", "Lyon"], { variantes: ["frères Lumière", "Louis Lumière", "Auguste Lumière"], partielles: ["Lumière", "Lumiere"] }],
-    ["Méliès", ["Lune", "trucages"], { variantes: ["Georges Méliès", "Melies"] }],
-    ["Pathé", ["coq", "actualités"], { variantes: ["Pathe", "Charles Pathé"] }],
-    ["Gaumont", ["marguerite", "Buttes-Chaumont"], { variantes: ["Léon Gaumont"] }],
+    ["les frères Lumière", ["cinématographe", "Lyon", "Ciotat"], { variantes: ["frères Lumière", "Louis Lumière", "Auguste Lumière"], partielles: ["Lumière", "Lumiere"] }],
+    ["Méliès", ["Lune", "trucages", "Voyage"], { variantes: ["Georges Méliès", "Melies"] }],
+    ["Pathé", ["coq", "actualités", "phonographe"], { variantes: ["Pathe", "Charles Pathé"] }],
+    ["Gaumont", ["marguerite", "Buttes-Chaumont", "Fantômas"], { variantes: ["Léon Gaumont"] }],
   ]),
   liste("np-303", "Impressionnistes méconnus", [
     ["Sisley", ["inondation", "Moret", inc("cinq", "six", "Sis", "six")]],
-    ["Pissarro", ["Pontoise", "Éragny"]],
+    ["Pissarro", ["Pontoise", "Éragny", "Antilles"]],
     ["Caillebotte", ["raboteurs", "parquet", inc("foin", "botte", "botte", undefined, "fin")]],
     ["Berthe Morisot", ["berceau", "Bougival", inc("vivant", "mort", "Mor", undefined, "milieu")], { partielles: ["Morisot"] }],
   ]),
@@ -48,7 +48,7 @@ export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Moussorgski", ["Boris", "tableaux", inc("dur", "mou", "Mou")], { variantes: ["Moussorgsky"] }],
     ["Rimski-Korsakov", ["Shéhérazade", "bourdon", inc("âme", "corps", "Kor", "cor", "milieu")], { variantes: ["Rimsky-Korsakov"], partielles: ["Korsakov"] }],
     ["Tchaïkovski", ["cygnes", "Casse-Noisette", "pathétique"], { variantes: ["Tchaikovski", "Tchaikovsky"] }],
-    ["Borodine", ["Igor", "steppes"]],
+    ["Borodine", ["Igor", "steppes", "chimiste"]],
   ]),
   liste("np-306", "Poètes latins", [
     ["Virgile", ["Énéide", "Mantoue", inc("point", "virgule", "Vir")]],
@@ -66,7 +66,7 @@ export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Mallarmé", ["faune", "azur", inc("bien", "mal", "Mal")], { variantes: ["Mallarme"] }],
     ["Verlaine", ["Saturniens", "absinthe", inc("mouton", "laine", "laine", undefined, "fin")]],
     ["Rimbaud", ["Charleville", "voyelles", inc("moche", "beau", "baud", "beau", "fin")]],
-    ["Baudelaire", ["Fleurs", "albatros"], { variantes: ["Charles Baudelaire"] }],
+    ["Baudelaire", ["Fleurs", "albatros", "spleen"], { variantes: ["Charles Baudelaire"] }],
   ]),
   liste("np-309", "Navigateurs et explorateurs", [
     ["Magellan", ["détroit", "circumnavigation", inc("mineur", "majeur", "Mag", "maj")]],
@@ -84,13 +84,13 @@ export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Euler", ["Bâle", "graphes", "Königsberg"]],
     ["Gauss", ["cloche", "Göttingen", inc("droite", "gauche", "Gau")]],
     ["Fermat", ["théorème", "marge", inc("ouvre", "ferme", "Ferm")]],
-    ["Fibonacci", ["suite", "lapins"]],
+    ["Fibonacci", ["suite", "lapins", "Pise"]],
   ]),
   liste("np-312", "Physiciens", [
     ["Maxwell", ["équations", "démon", inc("minimum", "maximum", "Max")]],
     ["Faraday", ["cage", "induction", inc("codes", "phares", "Far", "phar")]],
     ["Planck", ["constante", "quanta", inc("plafond", "plancher", "Plan")]],
-    ["Heisenberg", ["incertitude", inc("Titanic", "iceberg", "berg", undefined, "fin")]],
+    ["Heisenberg", ["incertitude", "quantique", inc("Titanic", "iceberg", "berg", undefined, "fin")]],
   ]),
   liste("np-313", "Révolutionnaires", [
     ["Danton", ["audace", "Cordeliers", inc("mon", "ton", "ton", undefined, "fin")]],
@@ -99,7 +99,7 @@ export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Saint-Just", ["archange", "Terreur", inc("malade", "sain", "Saint", "sain")]],
   ]),
   liste("np-314", "Rois de France médiévaux", [
-    ["Philippe Auguste", ["Bouvines", "Louvre"], { partielles: ["Philippe"] }],
+    ["Philippe Auguste", ["Bouvines", "Louvre", "croisade"], { partielles: ["Philippe"] }],
     ["Louis IX", ["chêne", "Tunis", inc("vieux", "neuf", "IX", "neuf", "fin")], { variantes: ["Saint Louis", "saint Louis"], surnoms: ["Saint Louis", "saint Louis"] }],
     ["Charles V", ["sage", "Du Guesclin", inc("quatre", "cinq", "V", "cinq", "fin")], { variantes: ["Charles cinq"] }],
     ["Louis XI", ["araignée", "Téméraire", inc("dix", "onze", "XI", "onze", "fin")], { variantes: ["Louis onze"] }],
@@ -161,7 +161,7 @@ export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
   liste("np-324", "Sculpteurs", [
     ["Rodin", ["Penseur", "Camille", "Meudon"]],
     ["Giacometti", ["filiforme", "Diego", inc("Frère", "Jacques", "Giac", "Jacq")]],
-    ["Bourdelle", ["archer", "Montparnasse"]],
+    ["Bourdelle", ["archer", "Montparnasse", "Rodin"]],
     ["Houdon", ["Voltaire", "bustes", inc("dinde", "dindon", "don", undefined, "fin")]],
   ]),
   liste("np-325", "Architectes", [
@@ -183,7 +183,7 @@ export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Barbara", ["aigle", "Nantes", inc("moustache", "barbe", "Barb")]],
   ]),
   liste("np-328", "Peintres espagnols", [
-    ["Goya", ["Majas", "désastres"]],
+    ["Goya", ["Majas", "désastres", "Saturne"]],
     ["Vélasquez", ["Ménines", "infante", inc("moto", "vélo", "Vél")], { variantes: ["Velasquez", "Velázquez"] }],
     ["Zurbarán", ["moines", "Séville", "Estrémadure"], { variantes: ["Zurbaran"] }],
     ["Le Greco", ["Tolède", "Crète", "Orgaz"], { variantes: ["Greco"] }],
@@ -191,19 +191,19 @@ export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
   liste("np-329", "Écrivains italiens", [
     ["Dante", ["Béatrice", "Enfer", inc("dentiste", "dent", "Dan", "den")]],
     ["Pétrarque", ["Laure", "sonnets", inc("flèche", "arc", "arque", "arc", "fin")], { variantes: ["Petrarque"] }],
-    ["Boccace", ["Décaméron", "Florentin"]],
+    ["Boccace", ["Décaméron", "Florentin", "peste"]],
     ["Machiavel", ["Prince", "Médicis", inc("garrigue", "maquis", "Machi", "maqui")]],
   ]),
   liste("np-330", "Écrivains de langue allemande", [
     ["Goethe", ["Werther", "Faust", "Weimar"]],
-    ["Schiller", ["brigands", "Tell"]],
+    ["Schiller", ["brigands", "Tell", "joie"]],
     ["Kafka", ["Prague", "procès", inc("thé", "café", "Kaf", "caf")]],
     ["Rilke", ["Élégies", "Duino", "Lou"]],
   ]),
   liste("np-331", "Philosophes allemands", [
     ["Hegel", ["dialectique", "Iéna", "esprit"]],
     ["Nietzsche", ["Zarathoustra", "surhomme", "moustache"]],
-    ["Schopenhauer", ["volonté", "pessimisme"]],
+    ["Schopenhauer", ["volonté", "pessimisme", "représentation"]],
     ["Heidegger", ["Dasein", "Forêt-Noire", inc("ouille", "aïe", "Hei", "aïe")]],
   ]),
   liste("np-332", "Philosophes britanniques", [
@@ -216,12 +216,12 @@ export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Laennec", ["stéthoscope", "Quimper", inc("ici", "là", "La", "là")]],
     ["Charcot", ["Salpêtrière", "hystérie", inc("souris", "chat", "Cha")]],
     ["Ambroise Paré", ["ligature", "chirurgien", inc("do", "ré", "ré", undefined, "fin")], { variantes: ["Ambroise Pare"], partielles: ["Paré"] }],
-    ["Claude Bernard", ["expérimentale", "physiologie"], { partielles: ["Bernard"] }],
+    ["Claude Bernard", ["expérimentale", "physiologie", "médecine"], { partielles: ["Bernard"] }],
   ]),
   liste("np-334", "Chimistes", [
     ["Lavoisier", ["oxygène", "fermier", inc("volcan", "lave", "Lav")]],
     ["Mendeleïev", ["tableau", "éléments", inc("pied", "main", "Men", "main")], { variantes: ["Mendeleiev", "Mendeleev"] }],
-    ["Alfred Nobel", ["dynamite", "prix"], { partielles: ["Nobel"] }],
+    ["Alfred Nobel", ["dynamite", "prix", "Suédois"], { partielles: ["Nobel"] }],
     ["Gay-Lussac", ["ballon", "gaz", inc("triste", "gai", "Gay", "gai")], { variantes: ["Gay Lussac"] }],
   ]),
   liste("np-335", "Inventeurs français", [
@@ -244,7 +244,7 @@ export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
   ]),
   liste("np-338", "Maréchaux d'Empire", [
     ["Ney", ["braves", "Moskova", "fusillé"]],
-    ["Murat", ["cavalerie", "Naples"]],
+    ["Murat", ["cavalerie", "Naples", "Caroline"]],
     ["Davout", ["Auerstaedt", "Eckmühl", inc("tu", "vous", "vout", "vous", "fin")]],
     ["Lannes", ["Montebello", "Essling", inc("ici", "là", "La", "là")]],
   ]),
@@ -268,14 +268,14 @@ export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
   ]),
   liste("np-342", "Capitales lointaines", [
     ["Oulan-Bator", ["Mongolie", "yourtes", inc("raison", "tort", "tor", "tort", "fin")], { variantes: ["Oulan Bator", "Oulaanbaatar"] }],
-    ["Kaboul", ["Afghanistan", "talibans"], { variantes: ["Kabul"] }],
+    ["Kaboul", ["Afghanistan", "talibans", "cerfs-volants"], { variantes: ["Kabul"] }],
     ["Tbilissi", ["Géorgie", "Caucase", "Koura"], { variantes: ["Tbilisi"] }],
     ["Katmandou", ["Népal", "Himalaya", inc("aigre", "doux", "dou", "doux", "fin")]],
   ]),
   liste("np-343", "Îles", [
     ["Madère", ["Funchal", "vin", inc("papa", "maman", "Ma")], { variantes: ["Madere"] }],
     ["Zanzibar", ["épices", "Tanzanie", inc("comptoir", "bar", "bar", undefined, "fin")]],
-    ["Malte", ["chevaliers", "Valette"]],
+    ["Malte", ["chevaliers", "Valette", "croix"]],
     ["Pâques", ["moaïs", "Rapa", "Chili"], { variantes: ["île de Pâques", "Paques"] }],
   ]),
   liste("np-344", "Sommets", [
@@ -294,7 +294,7 @@ export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Anubis", ["chacal", "embaumement", inc("encore", "bis", "bis", undefined, "fin")]],
     ["Thot", ["ibis", "scribe", inc("tard", "tôt", "Thot", "tô")]],
     ["Hathor", ["vache", "amour", inc("raison", "tort", "thor", "tort", "fin")]],
-    ["Osiris", ["Isis", "momie"]],
+    ["Osiris", ["Isis", "momie", "Seth"]],
   ]),
   liste("np-347", "Figures bibliques", [
     ["Salomon", ["jugement", "sagesse", inc("propre", "sale", "Sal")]],
@@ -305,7 +305,7 @@ export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
   liste("np-348", "Saints", [
     ["François d'Assise", ["oiseaux", "pauvreté", inc("euro", "franc", "Fran")], { variantes: ["Francois d'Assise", "saint François"], surnoms: ["saint François"], partielles: ["François"] }],
     ["Christophe", ["voyageurs", "passeur", "Enfant"], { variantes: ["saint Christophe"], surnoms: ["saint Christophe"] }],
-    ["Geneviève", ["Paris", "Attila"], { variantes: ["Genevieve", "sainte Geneviève"], surnoms: ["sainte Geneviève"] }],
+    ["Geneviève", ["Paris", "Attila", "patronne"], { variantes: ["Genevieve", "sainte Geneviève"], surnoms: ["sainte Geneviève"] }],
     ["Martin", ["manteau", "Tours", inc("clou", "marteau", "Mart")], { variantes: ["saint Martin"], surnoms: ["saint Martin"] }],
   ]),
   liste("np-349", "Héros de bande dessinée réaliste", [
@@ -315,7 +315,7 @@ export const LOT3_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Blueberry", ["Giraud", "lieutenant", "Ouest"]],
   ]),
   liste("np-350", "Écrivains d'Amérique latine", [
-    ["Borges", ["Aleph", "labyrinthes"]],
+    ["Borges", ["Aleph", "labyrinthes", "Argentin"]],
     ["García Márquez", ["Macondo", "solitude", inc("lundi", "mardi", "Már", "mar", "milieu")], { variantes: ["Garcia Marquez", "Gabriel García Márquez"], partielles: ["Márquez", "Marquez"] }],
     ["Neruda", ["Chili", "Isla", inc("Pinocchio", "nez", "Ne")]],
     ["Cortázar", ["marelle", "Argentine", inc("âme", "corps", "Cor")], { variantes: ["Cortazar"] }],

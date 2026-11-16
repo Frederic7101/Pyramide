@@ -54,7 +54,7 @@ export const LOT5_NOMS_PROPRES: ListeNomsPropres[] = [
   liste("np-506", "Surréalistes", [
     ["Dalí", ["Figueras", "moustache", "Gala"], { variantes: ["Dali", "Salvador Dalí", "Salvador Dali"] }],
     ["Magritte", ["Belge", "pipe", inc("papa", "maman", "Ma")]],
-    ["André Breton", ["Nadja", "manifeste"], { variantes: ["Andre Breton"], partielles: ["Breton"] }],
+    ["André Breton", ["Nadja", "manifeste", "pape"], { variantes: ["Andre Breton"], partielles: ["Breton"] }],
     ["Max Ernst", ["Dada", "frottage", inc("min", "max", "Max")], { partielles: ["Ernst"] }],
   ]),
   liste("np-507", "Artistes américains", [
@@ -97,7 +97,7 @@ export const LOT5_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Camus", ["Oran", "Sisyphe", "L'Étranger"], { variantes: ["Albert Camus"] }],
     ["Sartre", ["existentialisme", "Beauvoir", "Nausée"], { variantes: ["Jean-Paul Sartre"] }],
     ["Marguerite Duras", ["Indochine", "L'Amant", inc("mou", "dur", "Dur")], { partielles: ["Duras"] }],
-    ["Colette", ["chats", "Claudine"]],
+    ["Colette", ["chats", "Claudine", "Willy"]],
   ]),
   liste("np-514", "Poètes du XXe siècle", [
     ["Apollinaire", ["Calligrammes", "Alcools", inc("Artémis", "Apollon", "Apol", "Apol")], { variantes: ["Guillaume Apollinaire"] }],
@@ -154,10 +154,10 @@ export const LOT5_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Achille", ["Patrocle", "talon", inc("bûcheron", "hache", "Ach", "hach")]],
   ]),
   liste("np-523", "Divinités romaines", [
-    ["Janus", ["janvier", "visages"]],
+    ["Janus", ["janvier", "visages", "portes"]],
     ["Junon", ["Jupiter", "femme", inc("oui", "non", "non", "non", "fin")]],
     ["Cérès", ["moissons", "Proserpine", "blé"], { variantes: ["Ceres"] }],
-    ["Minerve", ["chouette", "sagesse"]],
+    ["Minerve", ["chouette", "sagesse", "Athéna"]],
   ]),
   liste("np-524", "Héroïnes de la mythologie grecque", [
     ["Pénélope", ["Ithaque", "prétendants", "tapisserie"], { variantes: ["Penelope"] }],
@@ -173,7 +173,7 @@ export const LOT5_NOMS_PROPRES: ListeNomsPropres[] = [
   ]),
   liste("np-526", "Femmes dans l'histoire de France", [
     ["Christine de Pizan", ["poétesse", "veuve", "Venise"], { variantes: ["Christine de Pisan"], partielles: ["Pizan", "de Pizan", "Pisan"] }],
-    ["Olympe de Gouges", ["Déclaration", "guillotine"], { partielles: ["Gouges", "de Gouges"] }],
+    ["Olympe de Gouges", ["Déclaration", "guillotine", "femme"], { partielles: ["Gouges", "de Gouges"] }],
     ["Louise Michel", ["Commune", "Nouvelle-Calédonie", inc("minuit", "midi", "Mi", "mi")], { partielles: ["Michel"] }],
     ["Simone Veil", ["Auschwitz", "IVG", inc("lendemain", "veille", "Veil", "veil")], { partielles: ["Veil"] }],
   ]),
@@ -209,13 +209,13 @@ export const LOT5_NOMS_PROPRES: ListeNomsPropres[] = [
   ]),
   liste("np-532", "Auteurs grecs", [
     ["Homère", ["aveugle", "Iliade", inc("femme", "homme", "Hom", "hom")], { variantes: ["Homere"] }],
-    ["Sophocle", ["Antigone", "Œdipe"]],
+    ["Sophocle", ["Antigone", "Œdipe", "Électre"]],
     ["Eschyle", ["Perses", "Euménides", "Orestie"]],
     ["Hérodote", ["Halicarnasse", "Enquêtes", "historien"], { variantes: ["Herodote"] }],
   ]),
   liste("np-533", "Grands explorateurs", [
     ["James Cook", ["Endeavour", "Hawaï", inc("Bond", "James", "James")], { variantes: ["capitaine Cook"], partielles: ["Cook"] }],
-    ["Champlain", ["Québec", "fondateur"], { variantes: ["Samuel de Champlain"] }],
+    ["Champlain", ["Québec", "fondateur", "Brouage"], { variantes: ["Samuel de Champlain"] }],
     ["Livingstone", ["Stanley", "Zambèze", "missionnaire"], { variantes: ["David Livingstone"] }],
     ["Amundsen", ["Fram", "Antarctique", inc("haine", "amour", "Amu", "amou")], { variantes: ["Roald Amundsen"] }],
   ]),
@@ -282,7 +282,7 @@ export const LOT5_NOMS_PROPRES: ListeNomsPropres[] = [
   liste("np-544", "Maîtres du cinéma d'auteur", [
     ["Kurosawa", ["samouraïs", "Rashōmon", inc("fourchette", "couteau", "Ku", "cou")], { variantes: ["Akira Kurosawa"] }],
     ["Fellini", ["Rimini", "Mastroianni", "Amarcord"], { variantes: ["Federico Fellini"] }],
-    ["Kubrick", ["Shining", "Lolita"], { variantes: ["Stanley Kubrick"] }],
+    ["Kubrick", ["Shining", "Lolita", "Odyssée"], { variantes: ["Stanley Kubrick"] }],
     ["Bergman", ["Suède", "Fårö", "Persona"], { variantes: ["Ingmar Bergman"] }],
   ]),
   liste("np-545", "Photographes", [
@@ -310,13 +310,13 @@ export const LOT5_NOMS_PROPRES: ListeNomsPropres[] = [
     ["Sienne", ["Toscane", "Palio", inc("mienne", "sienne", "Sienne", "sienne")], { variantes: ["Siena"] }],
   ]),
   liste("np-549", "Villes ibériques", [
-    ["Séville", ["Andalousie", inc("résine", "sève", "Sév", "sève")], { variantes: ["Seville", "Sevilla"] }],
-    ["Grenade", ["Alhambra", inc("goupille", "grenade", "Grenade", "grenade")], { variantes: ["Granada"] }],
+    ["Séville", ["Andalousie", "Giralda", inc("résine", "sève", "Sév", "sève")], { variantes: ["Seville", "Sevilla"] }],
+    ["Grenade", ["Alhambra", "Sierra-Nevada", inc("goupille", "grenade", "Grenade", "grenade")], { variantes: ["Granada"] }],
     ["Barcelone", ["Ramblas", "Gaudí", "Sagrada Família"], { variantes: ["Barcelona"] }],
-    ["Porto", ["Douro", "liqueur"], { variantes: ["Oporto"] }],
+    ["Porto", ["Douro", "liqueur", "caves"], { variantes: ["Oporto"] }],
   ]),
   liste("np-550", "Villes allemandes", [
-    ["Berlin", ["Spree", "Mur"]],
+    ["Berlin", ["Spree", "Mur", "Brandebourg"]],
     ["Munich", ["bière", "Oktoberfest", inc("sourd", "muet", "Mu", "mu")], { variantes: ["München"] }],
     ["Cologne", ["Rhin", "parfum", "cathédrale"], { variantes: ["Köln", "Koln"] }],
     ["Dresde", ["Elbe", "Zwinger", "Saxe"], { variantes: ["Dresden"] }],
