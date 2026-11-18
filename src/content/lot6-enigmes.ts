@@ -129,7 +129,7 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(2, "pourpre", [syn("écarlate"), inc("contre", "pour", "pour")], { famille: ["pourpré"] }),
     m(3, "bûcher", [syn("brasier"), assoc("Jeanne")], { variantes: ["bucher"], famille: ["bûche", "bûcheron"] }),
     m(4, "emblème", [syn("symbole"), inc("pâle", "blême", "blème", "blême", "fin")], { variantes: ["embleme"], famille: ["emblématique"] }),
-    m(5, "immortalité", [syn("éternité"), inc("hiver", "été", "té", "été", "fin")], { variantes: ["immortalite"], famille: ["mort", "mortel", "immortel", "mourir", "mortalité"] }),
+    m(5, "immortalité", [syn("éternité"), inc("out", "in", "im", "in")], { variantes: ["immortalite"], famille: ["mort", "mortel", "immortel", "mourir", "mortalité"] }),
   ]),
   e("e-367", "Le berger de Sicile", "Ce {1} n'a qu'un {2} au milieu du front ; il enferme Ulysse dans sa {3} ; enivré, il est aveuglé par un {4} brûlant ; « Personne ! », hurle-t-il à ses {5}.", "le cyclope", ["cyclope", "un cyclope"], [
     m(1, "géant", [syn("colosse"), assoc("Gargantua")], { variantes: ["geant"], famille: ["gigantesque", "géante"] }),
@@ -149,7 +149,7 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(1, "effet", [syn("conséquence"), assoc("papillon")], { famille: ["effectif", "effectuer", "efficace"] }),
     m(2, "cause", [syn("origine"), assoc("perdue")], { famille: ["causer", "causalité", "causal"] }),
     m(3, "intelligence", [syn("esprit"), inc("extérieur", "intérieur", "int", "int")], { famille: ["intelligent", "intelligible", "intellectuel"] }),
-    m(4, "prédire", [syn("prophétiser"), inc("faire", "dire", "dire", undefined, "fin")], { variantes: ["predire"], famille: ["dire", "prédiction", "diction"] }),
+    m(4, "prédire", [syn("prophétiser"), inc("champs", "prés", "pré")], { variantes: ["predire"], famille: ["dire", "prédiction", "diction"] }),
     m(5, "liberté", [syn("autonomie"), inc("matelas", "lit", "li")], { variantes: ["liberte"], famille: ["libre", "libérer", "libéral", "libération"] }),
   ]),
   e("e-370", "Tic-tac au conservatoire", "Cet {1} bat la {2} grâce à son {3} ; le musicien y règle son {4}, de l'adagio au {5}.", "le métronome", ["métronome", "metronome"], [
@@ -157,7 +157,7 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(2, "mesure", [syn("cadence"), inc("sous", "sur", "sure", "sur", "fin")], { famille: ["mesurer", "démesure", "mètre"] }),
     m(3, "balancier", [syn("pendule"), assoc("funambule")], { famille: ["balance", "balancer", "balançoire"] }),
     m(4, "tempo", [syn("vitesse"), assoc("andante")], { famille: ["temps", "temporel", "tempérer"] }),
-    m(5, "presto", [assoc("allegro", "voisin"), inc("tard", "tôt", "to", "tô", "fin")], { famille: ["prestement", "prestissimo"] }),
+    m(5, "presto", [assoc("allegro", "voisin"), inc("champs", "prés", "pres", "pré")], { famille: ["prestement", "prestissimo"] }),
   ]),
   e("e-371", "L'astre chevelu", "Son {1} de glace décrit une longue {2} ; près du Soleil se déploie sa {3} ; jadis, chaque {4} passait pour un {5}.", "la comète", ["comète", "comete"], [
     m(1, "noyau", [syn("cœur"), assoc("atome")], { famille: ["noyauter", "noix"] }),
@@ -170,7 +170,7 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(1, "thème", [syn("sujet"), assoc("variations")], { variantes: ["theme"], famille: ["thématique"] }),
     m(2, "voix", [assoc("soprano", "exemple"), assoc("chorale")], { famille: ["vocal", "vocaliser", "voyelle"] }),
     m(3, "imitation", [syn("reproduction"), assoc("pastiche")], { famille: ["imiter", "imitateur", "inimitable"] }),
-    m(4, "contrepoint", [assoc("polyphonie", "voisin"), inc("virgule", "point", "point", undefined, "fin")], { famille: ["point", "pointer", "contre", "ponctuer"] }),
+    m(4, "contrepoint", [assoc("polyphonie", "voisin"), inc("pour", "contre", "contre")], { famille: ["point", "pointer", "contre", "ponctuer"] }),
     m(5, "maître", [syn("virtuose"), inc("tes", "mes", "maî", "mè")], { variantes: ["maitre"], famille: ["maîtrise", "maîtresse", "maîtriser"] }),
   ]),
   e("e-373", "La reine de Carie", "Artémise, {1} inconsolable, fit bâtir pour son époux un tombeau {2} ; orné de {3} et de frises, il abritait ses {4} ; il compte parmi les sept {5} du monde.", "le mausolée", ["mausolée", "mausolee"], [

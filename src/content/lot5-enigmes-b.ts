@@ -103,7 +103,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
     m(5, "instruire", [syn("éduquer"), inc("out", "in", "in")], { famille: ["instruction", "instruit", "instructeur"] }),
   ]),
   e("e-538", "Ronsard pour Hélène", "Deux {1}, deux {2}, des {3} embrassées et une {4} saisissante : ce poème {5} fut le favori de la Pléiade.", "le sonnet", ["sonnet", "un sonnet"], [
-    m(1, "quatrains", [assoc("strophes", "genre"), inc("wagons", "trains", "trains", "trin", "fin")], { variantes: ["quatrain"], famille: ["quatre"] }),
+    m(1, "quatrains", [assoc("strophes", "genre"), inc("trois", "quatre", "quatr", "quatre")], { variantes: ["quatrain"], famille: ["quatre"] }),
     m(2, "tercets", [assoc("strophes", "genre"), inc("ciel", "terre", "ter")], { variantes: ["tercet"], famille: ["tiers"] }),
     m(3, "rimes", [syn("assonances"), assoc("croisées")], { variantes: ["rime"], famille: ["rimer"] }),
     m(4, "chute", [syn("dégringolade"), assoc("Niagara")], { famille: ["choir"] }),

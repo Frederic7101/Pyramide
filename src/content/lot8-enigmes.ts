@@ -73,7 +73,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
   moyen("e-582", "Vers le sommet à mains nues", "Encordé par son {1}, le grimpeur cherche des {2} sur la {3} ; il plonge ses doigts dans la {4} et tente de se {5} jusqu'au relais.", "l'escalade", ["escalade", "la varappe", "varappe", "l'alpinisme"], [
     m(1, "baudrier", [syn("harnais"), inc("moche", "beau", "bau", "beau")]),
     m(2, "prises", [syn("appuis"), inc("coût", "prix", "pri", "prix")], { variantes: ["prise"] }),
-    m(3, "paroi", [syn("cloison"), inc("reine", "roi", "roi", "roi", "fin")], { variantes: ["parois"] }),
+    m(3, "paroi", [syn("cloison"), inc("maman", "papa", "pa")], { variantes: ["parois"] }),
     m(4, "magnésie", [assoc("talc", "voisin"), inc("papa", "maman", "ma")], { variantes: ["magnesie"] }),
     m(5, "hisser", [syn("soulever"), assoc("drapeau")], { famille: ["hissage"] }),
   ]),
