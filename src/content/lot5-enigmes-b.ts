@@ -77,7 +77,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
   e("e-534", "Un dimanche à l'école", "Les {1} ont fait campagne ; le citoyen passe par l'{2}, glisse son {3} dans l'urne ; le soir vient le {4}, puis on commente l'{5}.", "l'élection", ["élection", "election", "le scrutin", "le vote"], [
     m(1, "candidats", [syn("prétendants"), assoc("programme")], { variantes: ["candidat"], famille: ["candidature"] }),
     m(2, "isoloir", [syn("cabine"), inc("elle", "il", "i", "il")], { famille: ["isoler", "isolé", "isolement"] }),
-    m(3, "bulletin", [assoc("urne", "paire"), inc("boire", "bu", "bu")], { famille: ["bulle"] }),
+    m(3, "bulletin", [assoc("urne", "paire"), inc("avala", "bu", "bu")], { famille: ["bulle"] }),
     m(4, "dépouillement", [syn("décompte"), inc("cube", "dé", "dé")], { variantes: ["depouillement"], famille: ["dépouiller", "dépouille"] }),
     m(5, "abstention", [contraire("participation"), assoc("boycott")], { famille: ["abstenir", "abstentionniste"] }),
   ]),
@@ -132,7 +132,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
   ]),
   e("e-542", "La dame de Cluny", "Sur la {1}, elle incarne la {2} ; seule une {3} peut l'apprivoiser ; ce cheval {4} à une seule défense est un animal {5}.", "la licorne", ["licorne"], [
     m(1, "tapisserie", [syn("tenture"), inc("ma", "ta", "ta")], { famille: ["tapis", "tapissier", "tapisser"] }),
-    m(2, "pureté", [syn("innocence"), inc("hiver", "été", "té", "été", "fin")], { variantes: ["purete"], famille: ["pur", "purifier", "purification"] }),
+    m(2, "pureté", [syn("virginité")], { variantes: ["purete"], famille: ["pur", "purifier", "purification"] }),
     m(3, "vierge", [syn("pucelle"), assoc("Marie")], { famille: ["virginité", "virginal"] }),
     m(4, "blanc", [syn("immaculé"), inc("noir", "blanc", "blanc")], { variantes: ["blanche"], famille: ["blancheur", "blanchir"] }),
     m(5, "fabuleux", [syn("mythique"), inc("mi", "fa", "fa")], { famille: ["fable", "fabuliste"] }),
@@ -147,7 +147,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
   e("e-544", "La voix de son maître", "Un grand {1} de cuivre, une {2} à tourner, une {3} qui court sur le {4} ; le son grésille quand il est {5}.", "le gramophone", ["gramophone", "le phonographe", "phonographe"], [
     m(1, "pavillon", [syn("drapeau"), inc("maman", "papa", "pa")]),
     m(2, "manivelle", [syn("poignée"), inc("papa", "maman", "ma")]),
-    m(3, "aiguille", [assoc("fil", "paire"), inc("hiver", "été", "ai", "é")], { famille: ["aiguillon", "aiguiser"] }),
+    m(3, "aiguille", [assoc("fil", "paire"), inc("buisson", "haie", "ai", "haie")], { famille: ["aiguillon", "aiguiser"] }),
     m(4, "disque", [syn("vinyle"), inc("neuf", "dix", "di", "dix")], { famille: ["discothèque"] }),
     m(5, "rayé", [syn("strié"), inc("do", "ré", "ra", "ré")], { variantes: ["raye"], famille: ["raie", "rayure", "rayer"] }),
   ]),
@@ -162,7 +162,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
     m(1, "bandeau", [syn("serre-tête"), assoc("borgne")], { famille: ["bande", "bander"] }),
     m(2, "sabre", [assoc("épée"), inc("ta", "sa", "sa")], { famille: ["sabrer"] }),
     m(3, "abordage", [syn("assaut"), assoc("grappin")], { famille: ["bord", "aborder", "abord", "border"] }),
-    m(4, "butin", [syn("magot"), inc("boire", "bu", "bu")]),
+    m(4, "butin", [syn("magot"), inc("avala", "bu", "bu")]),
     m(5, "perroquet", [assoc("ara", "exemple"), inc("guerre", "paix", "pé", "paix")]),
   ]),
   e("e-547", "Le bal de Cendrillon", "D'un coup de baguette, elle change une {1} en {2} ; avant {3}, sa filleule doit fuir le bal et y perd sa {4} : que de {5} !", "la fée", ["fée", "fee", "la bonne fée", "la fée marraine"], [
@@ -173,7 +173,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
     m(5, "sortilèges", [syn("enchantements"), inc("entrée", "sortie", "sort")], { variantes: ["sortilège", "sortileges"], famille: ["sort", "sorcier", "sorcière"] }),
   ]),
   e("e-548", "Avant le stylo-bille", "Logé dans le trou du {1}, il attendait l'{2}, qui venait y {3} sa plume ; un {4} séchait ensuite les {5}.", "l'encrier", ["encrier", "un encrier"], [
-    m(1, "pupitre", [syn("bureau"), inc("pouvoir", "pu", "pu")]),
+    m(1, "pupitre", [syn("bureau"), inc("voulu", "pu", "pu")]),
     m(2, "écolier", [syn("élève"), inc("Umberto", "Eco", "éco", "éco")], { variantes: ["ecolier"], famille: ["école", "scolaire"] }),
     m(3, "tremper", [syn("mouiller"), assoc("acier")], { famille: ["trempe", "détremper"] }),
     m(4, "buvard", [assoc("papier", "genre"), inc("objectif", "but", "bu", "but")], { famille: ["boire", "buveur"] }),

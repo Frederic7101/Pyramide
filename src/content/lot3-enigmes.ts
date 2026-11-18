@@ -100,7 +100,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(2, "crainte", [syn("peur"), assoc("Dieu")], { variantes: ["terreur"], famille: ["craindre", "craintif"] }),
     m(3, "apaisé", [syn("rasséréné"), inc("disciple", "apôtre", "ap")], { variantes: ["apaisée", "apaisés", "apaise"], famille: ["paix", "paisible", "apaiser", "pacifique"] }),
     m(4, "passions", [syn("émotions"), inc("maman", "papa", "pa")], { variantes: ["passion"], famille: ["passionner", "passionnel", "pâtir", "patient"] }),
-    m(5, "purgées", [syn("libérées"), inc("pouvoir", "pu", "pu")], { variantes: ["purgée", "purgés", "purgé", "purgees"], famille: ["purger", "purge", "pur", "pureté"] }),
+    m(5, "purgées", [syn("libérées"), inc("voulu", "pu", "pu")], { variantes: ["purgée", "purgés", "purgé", "purgees"], famille: ["purger", "purge", "pur", "pureté"] }),
   ]),
   e("e-313", "Big Brother", "Dans ce futur {1}, le Parti ne cesse d'{2} chaque citoyen ; la {3} règne, la {4} libre est un crime, et le {5} a remplacé la vérité.", "une dystopie", ["dystopie", "la dystopie", "contre-utopie"], [
     m(1, "sinistre", [syn("lugubre"), inc("cinq", "six", "si")]),
@@ -112,7 +112,7 @@ export const LOT3_ENIGMES: Enigme[] = [
   e("e-314", "Tout s'use", "Le {1} ne fait que croître ; l'ordre cède au {2} ; l'{3} se dissipe en {4} : c'est le second principe de la {5}.", "l'entropie", ["entropie"], [
     m(1, "désordre", [syn("pagaille"), inc("cube", "dé", "dé")], { variantes: ["desordre"], famille: ["ordre", "ordonner", "ordinaire"] }),
     m(2, "chaos", [contraire("harmonie"), inc("secousse", "cahot", "chao", "caho")], { famille: ["chaotique"] }),
-    m(3, "énergie", [syn("vigueur"), inc("hiver", "été", "é", "é")], { variantes: ["energie"], famille: ["énergique", "énergétique"] }),
+    m(3, "énergie", [syn("vigueur"), inc("buisson", "haie", "é", "haie")], { variantes: ["energie"], famille: ["énergique", "énergétique"] }),
     m(4, "chaleur", [contraire("froid"), inc("souris", "chat", "cha")], { famille: ["chaud", "chauffer", "chaudière", "calorie", "calorifique"] }),
     m(5, "thermodynamique", [assoc("physique"), assoc("Carnot", "exemple"), inc("bains", "thermes", "therm")], { famille: ["thermique", "thermomètre", "dynamique", "dynamo"] }),
   ]),
@@ -191,7 +191,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(2, "jeûne", [contraire("festin"), inc("vieux", "jeune", "jeû", "jeu")], { variantes: ["jeune"], famille: ["jeûner", "déjeuner"] }),
     m(3, "abstinence", [syn("continence"), inc("manquant", "absent", "abs")], { famille: ["abstenir", "abstention", "tenir"] }),
     m(4, "discipline", [syn("rigueur"), inc("neuf", "dix", "di", "dix")], { famille: ["disciple", "disciplinaire"] }),
-    m(5, "purification", [assoc("ablutions", "exemple"), inc("pouvoir", "pu", "pu")], { famille: ["pur", "purifier", "pureté", "purger"] }),
+    m(5, "purification", [assoc("ablutions", "exemple"), inc("voulu", "pu", "pu")], { famille: ["pur", "purifier", "pureté", "purger"] }),
   ]),
   e("e-326", "La lanterne de Diogène", "Le philosophe vivait dans un {1} ; il méprisait les {2} et l'{3} ; son {4} provocante choquait les {5} d'Athènes : quelle est sa doctrine ?", "le cynisme", ["cynisme"], [
     m(1, "tonneau", [syn("fût"), inc("mon", "ton", "ton")], { famille: ["tonnelier", "tonnelle", "tonne"] }),
@@ -202,7 +202,7 @@ export const LOT3_ENIGMES: Enigme[] = [
   ]),
   e("e-327", "Le temps qui coule", "Avant l'{1}, on mesurait les {2} grâce à l'{3} qui s'écoulait d'un {4} percé ; les {5} grecs la consultaient.", "la clepsydre", ["clepsydre"], [
     m(1, "horloge", [syn("pendule"), inc("argent", "or", "hor", "or")], { famille: ["horaire", "heure", "horlogerie"] }),
-    m(2, "heures", [assoc("minutes", "voisin"), inc("avoir", "eu", "heu", "eu")], { variantes: ["heure"], famille: ["horaire", "horloge"] }),
+    m(2, "heures", [assoc("minutes", "voisin"), inc("minute", "heure", "heure")], { variantes: ["heure"], famille: ["horaire", "horloge"] }),
     m(3, "eau", [assoc("liquide", "genre"), inc("bas", "haut", "eau", "hau")], { famille: ["aqueux", "aquarium", "aquatique"] }),
     m(4, "vase", [syn("récipient"), inc("vient", "va", "va")], { famille: ["vaisseau", "vaisselle"] }),
     m(5, "tribunaux", [syn("juridictions"), assoc("verdict"), inc("Iseut", "Tristan", "tri")], { variantes: ["tribunal"], famille: ["tribun", "tribune", "tribu"] }),
@@ -233,7 +233,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(2, "excommunication", [syn("anathème"), assoc("pape"), inc("divorcé", "ex", "ex")], { famille: ["communion", "commun", "communier"] }),
     m(3, "inquisition", [syn("tribunal"), inc("out", "in", "in")], { famille: ["inquisiteur", "enquête", "question", "quête"] }),
     m(4, "dissidents", [syn("opposants"), inc("neuf", "dix", "di")], { variantes: ["dissident"], famille: ["dissidence"] }),
-    m(5, "bûcher", [syn("autodafé"), inc("boire", "bu", "bu")], { variantes: ["bucher"], famille: ["bûche", "bûcheron"] }),
+    m(5, "bûcher", [syn("autodafé"), inc("avala", "bu", "bu")], { variantes: ["bucher"], famille: ["bûche", "bûcheron"] }),
   ]),
   e("e-332", "Le vote des potiers", "À Athènes, on gravait un nom sur un {1} pour {2} un citoyen trop {3} ; cet {4} durait dix ans : une {5} légale.", "l'ostracisme", ["ostracisme"], [
     m(1, "tesson", [syn("débris"), inc("mes", "tes", "tes")], { variantes: ["tessons"] }),

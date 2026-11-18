@@ -70,7 +70,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
     m(2, "marteau", [syn("maillet"), inc("lundi", "mardi", "mar")], { famille: ["marteler", "martèlement"] }),
     m(3, "fer", [assoc("acier", "voisin"), assoc("repasser")], { famille: ["ferreux", "ferrer", "ferraille", "ferronnier"] }),
     m(4, "soufflet", [syn("gifle"), inc("chat", "souris", "sou")], { famille: ["souffler", "souffle", "souffleur"] }),
-    m(5, "étincelles", [syn("flammèches"), inc("hiver", "été", "é", "é")], { variantes: ["étincelle", "etincelles"], famille: ["étinceler", "étincelant"] }),
+    m(5, "étincelles", [syn("flammèches"), inc("hiver", "été", "ét", "ét")], { variantes: ["étincelle", "etincelles"], famille: ["étinceler", "étincelant"] }),
   ]),
   moyen("e-557", "Les trois coups", "Le {1} se lève ; sur la {2}, les {3} entrent ; une longue {4}, et la salle croule sous les {5}.", "le théâtre", ["théâtre", "theatre", "le theatre"], [
     m(1, "rideau", [syn("voilage"), inc("pleurer", "rire", "ri")], { famille: ["rideaux"] }),
@@ -111,7 +111,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
     m(1, "armure", [syn("cuirasse"), inc("septième", "art", "ar", "art")], { famille: ["arme", "armer", "armée"] }),
     m(2, "destrier", [syn("coursier"), inc("cube", "dé", "dé")]),
     m(3, "tournoi", [syn("joute"), inc("Eiffel", "tour", "tour")], { famille: ["tourner", "tour"] }),
-    m(4, "écuyer", [assoc("valet", "voisin"), inc("hiver", "été", "é", "é")], { variantes: ["ecuyer"], famille: ["écurie", "écu"] }),
+    m(4, "écuyer", [assoc("valet", "voisin"), inc("buisson", "haie", "é", "haie")], { variantes: ["ecuyer"], famille: ["écurie", "écu"] }),
     m(5, "dame", [syn("demoiselle"), assoc("échecs")], { famille: ["madame", "damer"] }),
   ]),
   moyen("e-563", "Trois minutes pour un œuf", "Les {1} glissent d'une {2} à l'autre par un {3} étroit ; quand tout est tombé, on le {4} : c'est l'image du {5} qui passe.", "le sablier", ["sablier", "un sablier"], [
@@ -150,7 +150,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
     m(5, "réchauffement", [assoc("climatique"), contraire("refroidissement")], { variantes: ["rechauffement"], famille: ["réchauffer", "chauffer", "chaud", "chaleur"] }),
   ]),
   moyen("e-568", "Le dimanche matin", "Sur les {1}, les {2} disposent leurs {3} de fruits ; on pèse sur la {4} et l'on rend la {5}.", "le marché", ["marché", "marche", "un marché"], [
-    m(1, "étals", [syn("éventaires"), inc("hiver", "été", "é", "é")], { variantes: ["étal", "etals"], famille: ["étaler", "étalage"] }),
+    m(1, "étals", [syn("éventaires"), inc("hiver", "été", "ét", "ét")], { variantes: ["étal", "etals"], famille: ["étaler", "étalage"] }),
     m(2, "maraîchers", [syn("jardiniers"), inc("lundi", "mardi", "mar")], { variantes: ["maraîcher", "maraichers"], famille: ["marais"] }),
     m(3, "cageots", [syn("caisses"), assoc("clémentines")], { variantes: ["cageot"], famille: ["cage"] }),
     m(4, "balance", [syn("bascule"), inc("haut", "bas", "ba")], { famille: ["balancer", "balancier", "équilibre"] }),
@@ -213,7 +213,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(2, "abnégation", [syn("renoncement"), inc("ventre", "abdomen", "ab")], { variantes: ["abnegation"], famille: ["nier", "négation"] }),
     m(3, "bénévoles", [syn("volontaires"), assoc("association")], { variantes: ["bénévole", "benevoles"], famille: ["bénévolat", "bienveillance"] }),
     m(4, "intérêt", [syn("profit"), inc("extérieur", "intérieur", "int", "int")], { variantes: ["interet"], famille: ["intéresser", "intéressé", "intéressant"] }),
-    m(5, "égoïsme", [syn("individualisme"), inc("hiver", "été", "é", "é")], { variantes: ["egoisme"], famille: ["égoïste", "ego", "égocentrique"] }),
+    m(5, "égoïsme", [syn("individualisme"), inc("buisson", "haie", "é", "haie")], { variantes: ["egoisme"], famille: ["égoïste", "ego", "égocentrique"] }),
   ]),
   difficile("e-377", "Aveuglement", "Un {1} sans bornes, une {2} absolue : ses adeptes, {3}, mènent leur {4} contre les {5}. Voltaire le combattit toute sa vie. Quelle est cette passion ?", "le fanatisme", ["fanatisme", "le fanatique", "fanatique"], [
     m(1, "zèle", [syn("ardeur"), assoc("excès")], { variantes: ["zele"], famille: ["zélé", "zélateur", "jalousie"] }),
@@ -226,7 +226,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(1, "exagération", [syn("outrance"), inc("divorcé", "ex", "ex")], { variantes: ["exageration"], famille: ["exagérer", "exagéré"] }),
     m(2, "amplifie", [syn("grossit"), inc("volt", "ampère", "amp", "amp")], { famille: ["amplifier", "ampleur", "ample", "ampli", "amplificateur"] }),
     m(3, "auditoire", [syn("public"), inc("bas", "haut", "au", "au")], { famille: ["auditeur", "audition", "audience", "audible"] }),
-    m(4, "publicitaires", [syn("annonceurs"), inc("pouvoir", "pu", "pu")], { variantes: ["publicitaire"], famille: ["publicité", "public", "publier"] }),
+    m(4, "publicitaires", [syn("annonceurs"), inc("voulu", "pu", "pu")], { variantes: ["publicitaire"], famille: ["publicité", "public", "publier"] }),
     m(5, "atténuation", [syn("adoucissement"), inc("arobase", "at", "at")], { variantes: ["attenuation"], famille: ["atténuer", "atténuant", "ténu"] }),
   ]),
   difficile("e-379", "Va, je ne te hais point", "Dire « ce n'est pas {1} » pour « c'est excellent » : on dit {2} pour faire entendre {3} ; cette {4} feinte cache souvent une grande {5}. Quelle est cette figure ?", "la litote", ["litote"], [
@@ -234,7 +234,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(2, "moins", [assoc("soustraction"), contraire("davantage")], { famille: ["moindre", "minus"] }),
     m(3, "plus", [contraire("moins"), assoc("addition")], { famille: ["plusieurs", "surplus"] }),
     m(4, "modestie", [syn("humilité"), contraire("vanité")], { famille: ["modeste", "modestement", "mode"] }),
-    m(5, "pudeur", [syn("retenue"), inc("pouvoir", "pu", "pu")], { famille: ["pudique", "pudibond", "impudeur"] }),
+    m(5, "pudeur", [syn("retenue"), inc("voulu", "pu", "pu")], { famille: ["pudique", "pudibond", "impudeur"] }),
   ]),
   difficile("e-380", "Pour qui sont ces serpents", "Chez Racine, les {1} {2} reviennent sans cesse : cette {3} de {4} produit une {5} imitative. Quelle est cette figure ?", "l'allitération", ["allitération", "alliteration"], [
     m(1, "consonnes", [contraire("voyelles"), inc("pour", "contre", "con")], { variantes: ["consonne"], famille: ["consonance", "consonantique", "sonner"] }),
@@ -258,7 +258,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(5, "simpliste", [syn("réducteur"), assoc("naïf")], { famille: ["simple", "simplicité", "simplifier"] }),
   ]),
   difficile("e-383", "Le pouvoir de quelques-uns", "Une petite {1} accapare le pouvoir ; ses {2} colossales lui ouvrent toutes les portes ; cette {3} défend ses {4} ; on est loin de la {5}. Quel est ce régime ?", "l'oligarchie", ["oligarchie", "la ploutocratie", "ploutocratie"], [
-    m(1, "élite", [syn("crème"), inc("hiver", "été", "é", "é")], { variantes: ["elite"], famille: ["élitisme", "élitiste", "élire"] }),
+    m(1, "élite", [syn("crème"), inc("buisson", "haie", "é", "haie")], { variantes: ["elite"], famille: ["élitisme", "élitiste", "élire"] }),
     m(2, "fortunes", [syn("richesses"), inc("faible", "fort", "for")], { variantes: ["fortune"], famille: ["fortuné", "infortune"] }),
     m(3, "caste", [assoc("Inde"), assoc("intouchables")], { famille: ["castes"] }),
     m(4, "privilèges", [syn("prérogatives"), inc("coût", "prix", "pri")], { variantes: ["privilège", "privileges"], famille: ["privilégié", "privilégier"] }),
@@ -266,7 +266,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
   ]),
   difficile("e-384", "Rome et Constantinople", "Une {1} déchire l'{2} : les chrétiens {3} refusent l'autorité du {4} ; les deux camps échangent des {5}. Quel est cet événement ?", "le schisme", ["schisme", "le grand schisme"], [
     m(1, "rupture", [syn("cassure"), assoc("stock")], { famille: ["rompre", "rompu", "irruption"] }),
-    m(2, "Église", [assoc("paroisse", "genre"), inc("hiver", "été", "é", "é")], { variantes: ["église", "eglise"], famille: ["ecclésiastique"] }),
+    m(2, "Église", [assoc("paroisse", "genre"), inc("buisson", "haie", "é", "haie")], { variantes: ["église", "eglise"], famille: ["ecclésiastique"] }),
     m(3, "orthodoxes", [syn("conformistes"), inc("argent", "or", "or")], { variantes: ["orthodoxe"], famille: ["orthodoxie", "hétérodoxe", "paradoxe"] }),
     m(4, "pape", [syn("pontife"), inc("maman", "papa", "pa")], { famille: ["papauté", "papal", "papesse"] }),
     m(5, "anathèmes", [syn("malédictions"), assoc("concile")], { variantes: ["anathème", "anathemes"], famille: ["anathématiser"] }),
@@ -289,7 +289,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(1, "génial", [syn("surdoué"), assoc("idée")], { variantes: ["genial"], famille: ["génie", "génialement", "ingénieux"] }),
     m(2, "triomphes", [syn("victoires"), assoc("arc")], { variantes: ["triomphe"], famille: ["triompher", "triomphal", "triomphant"] }),
     m(3, "statues", [syn("sculptures"), assoc("Liberté")], { variantes: ["statue"], famille: ["statuaire", "statuette"] }),
-    m(4, "ego", [syn("moi"), inc("hiver", "été", "é", "é")], { variantes: ["égo"], famille: ["égoïsme", "égocentrique"] }),
+    m(4, "ego", [syn("moi"), inc("buisson", "haie", "é", "haie")], { variantes: ["égo"], famille: ["égoïsme", "égocentrique"] }),
     m(5, "limites", [syn("bornes"), inc("matelas", "lit", "li")], { variantes: ["limite"], famille: ["limiter", "illimité", "limitation"] }),
   ]),
   difficile("e-388", "Trou noir", "Après un {1} à la tête, il a tout {2} : son {3}, son {4} ; seule l'{5} pourrait l'aider à retrouver ses souvenirs. De quoi souffre-t-il ?", "l'amnésie", ["amnésie", "amnesie"], [
@@ -356,7 +356,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(5, "synthèse", [syn("résumé"), contraire("analyse")], { variantes: ["synthese"], famille: ["synthétique", "synthétiser", "thèse"] }),
   ]),
   difficile("e-397", "Boris Cyrulnik", "Après de terribles {1}, il a su {2} : de sa {3} il a tiré une {4} nouvelle, comme le {5} qui plie mais ne rompt pas. Quelle est cette capacité ?", "la résilience", ["résilience", "resilience"], [
-    m(1, "épreuves", [syn("tribulations"), inc("hiver", "été", "é", "é")], { variantes: ["épreuve", "epreuves"], famille: ["éprouver", "éprouvant", "preuve"] }),
+    m(1, "épreuves", [syn("tribulations"), inc("buisson", "haie", "é", "haie")], { variantes: ["épreuve", "epreuves"], famille: ["éprouver", "éprouvant", "preuve"] }),
     m(2, "rebondir", [syn("ricocher"), inc("encore", "re", "re")], { famille: ["bondir", "rebond", "bond"] }),
     m(3, "blessure", [syn("plaie"), inc("épi", "blé", "ble", "blé")], { famille: ["blesser", "blessé"] }),
     m(4, "force", [syn("vigueur"), inc("faible", "fort", "for")], { famille: ["fort", "forcer", "renforcer", "fortifier"] }),

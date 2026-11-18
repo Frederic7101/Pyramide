@@ -36,8 +36,8 @@ export const LOT4A_ENIGMES: Enigme[] = [
   e("e-403", "Pôle Nord de la cuisine", "Dans la cuisine, cette grande {1} blanche garde au {2} le {3}, les {4} et le {5}.", "le réfrigérateur", ["réfrigérateur", "refrigerateur", "frigo", "le frigo", "frigidaire", "le frigidaire"], [
     m(1, "armoire", [syn("placard"), inc("septième", "art", "ar", "art")]),
     m(2, "frais", [syn("frisquet"), inc("sœur", "frère", "frai", "frè")], { variantes: ["fraîche", "fraiche"], famille: ["fraîcheur", "rafraîchir"] }),
-    m(3, "beurre", [assoc("margarine", "voisin"), inc("courage", "peur", "eurre", "eur", "fin")], { famille: ["beurrer", "beurrier"] }),
-    m(4, "yaourts", [assoc("Danone", "marque"), inc("long", "court", "ourts", "ourt", "fin")], { variantes: ["yaourt", "yogourt", "yoghourt"] }),
+    m(3, "beurre", [assoc("margarine", "voisin")], { famille: ["beurrer", "beurrier"] }),
+    m(4, "yaourts", [assoc("Yoplait", "marque")], { variantes: ["yaourt", "yogourt", "yoghourt"] }),
     m(5, "jambon", [assoc("saucisson", "voisin"), inc("bras", "jambe", "jam", "jambe")], { famille: ["jambonneau", "jambe"] }),
   ]),
   e("e-404", "Après la pluie", "Après l'{1}, quand le {2} perce les {3}, sept {4} jettent un {5} entre la terre et le firmament.", "l'arc-en-ciel", ["arc-en-ciel", "arc en ciel", "un arc-en-ciel"], [
@@ -162,13 +162,13 @@ export const LOT4A_ENIGMES: Enigme[] = [
   e("e-421", "Debout là-dedans !", "Posé sur la {1} de nuit, sa {2} retentit à six {3} ; on tape dessus pour {4} encore un peu sous la {5}.", "le réveil", ["réveil", "reveil", "le réveille-matin", "réveille-matin"], [
     m(1, "table", [assoc("bureau", "voisin"), inc("chaise", "table", "table")], { famille: ["tablette", "tableau", "attabler"] }),
     m(2, "sonnerie", [syn("carillon"), inc("lumière", "son", "son")], { famille: ["sonner", "son", "sonore"] }),
-    m(3, "heures", [assoc("minutes", "voisin"), inc("avoir", "eu", "heu", "eu")], { variantes: ["heure"], famille: ["horaire", "horloge"] }),
+    m(3, "heures", [assoc("minutes", "voisin"), inc("minute", "heure", "heure")], { variantes: ["heure"], famille: ["horaire", "horloge"] }),
     m(4, "dormir", [syn("sommeiller"), inc("argenté", "doré", "dor")], { famille: ["dortoir", "endormir", "dormeur"] }),
     m(5, "couette", [syn("édredon"), inc("nuque", "cou", "cou")]),
   ]),
   e("e-422", "Veillée au chalet", "Sur le {1}, le caquelon fait chauffer le {2} ; chacun y trempe un {3} de pain au bout de sa {4} ; qui le perd paie la {5}.", "la fondue", ["fondue", "la fondue savoyarde", "fondue savoyarde"], [
     m(1, "réchaud", [assoc("Camping-Gaz", "marque"), inc("do", "ré", "ré")], { variantes: ["rechaud"], famille: ["chaud", "chauffer", "réchauffer"] }),
-    m(2, "fromage", [assoc("camembert", "exemple"), inc("son", "image", "mage", undefined, "fin")], { famille: ["fromager", "fromagerie"] }),
+    m(2, "fromage", [assoc("Saint-Nectaire", "exemple")], { famille: ["fromager", "fromagerie"] }),
     m(3, "morceau", [syn("bout"), inc("vivant", "mort", "mor")], { famille: ["morceler", "morcellement"] }),
     m(4, "fourchette", [assoc("couteau", "paire"), inc("cigale", "fourmi", "four")], { famille: ["fourche", "fourchu"] }),
     m(5, "tournée", [syn("virée"), assoc("générale"), inc("rien", "tout", "tou")], { variantes: ["tournee"], famille: ["tour", "tourner", "tournoi"] }),

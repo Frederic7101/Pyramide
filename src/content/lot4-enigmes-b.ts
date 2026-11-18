@@ -47,7 +47,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(5, "apéritif", [assoc("pastis", "exemple"), assoc("olives")], { variantes: ["aperitif"], famille: ["apéro"] }),
   ]),
   e("e-430", "Hotte sur le dos", "Dans son {1} tiré par des {2}, il descend par la {3} et dépose les {4} au pied du {5}.", "le père Noël", ["père Noël", "pere noel", "le pere noel", "papa Noël"], [
-    m(1, "traîneau", [assoc("luge", "voisin"), assoc("chiens"), inc("vos", "nos", "neau", "nos", "fin")], { variantes: ["traineau"], famille: ["traîner", "traîne"] }),
+    m(1, "traîneau", [assoc("luge", "voisin"), inc("ligne", "trait", "traî", "trait")], { variantes: ["traineau"], famille: ["traîner", "traîne"] }),
     m(2, "rennes", [assoc("cervidés", "genre"), inc("roi", "reine", "ren", "rein")], { variantes: ["renne"] }),
     m(3, "cheminée", [syn("âtre"), inc("sentier", "chemin", "chemin")], { variantes: ["cheminee"] }),
     m(4, "cadeaux", [syn("présents"), inc("aîné", "cadet", "cad")], { variantes: ["cadeau"] }),

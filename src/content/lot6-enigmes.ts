@@ -127,7 +127,7 @@ export const LOT6_ENIGMES: Enigme[] = [
   e("e-366", "L'oiseau d'Héliopolis", "Cet oiseau {1}, au plumage {2}, se consume sur un {3} puis renaît de ses cendres : il est l'{4} de l'{5}.", "le phénix", ["phénix", "phenix", "le phoenix", "phoenix"], [
     m(1, "sacré", [syn("divin"), precise(contraire("profane"), "divin amène aussi délicieux, sublime ; profane fixe le sens religieux")], { variantes: ["sacre"], famille: ["sacrer", "sacrifice", "consacrer", "sacrement"] }),
     m(2, "pourpre", [syn("écarlate"), inc("contre", "pour", "pour")], { famille: ["pourpré"] }),
-    m(3, "bûcher", [syn("brasier"), inc("boire", "bu", "bu")], { variantes: ["bucher"], famille: ["bûche", "bûcheron"] }),
+    m(3, "bûcher", [syn("brasier"), inc("avala", "bu", "bu")], { variantes: ["bucher"], famille: ["bûche", "bûcheron"] }),
     m(4, "emblème", [syn("symbole"), inc("bissextile", "an", "em", "an")], { variantes: ["embleme"], famille: ["emblématique"] }),
     m(5, "immortalité", [syn("éternité"), inc("out", "in", "im", "in")], { variantes: ["immortalite"], famille: ["mort", "mortel", "immortel", "mourir", "mortalité"] }),
   ]),
@@ -161,7 +161,7 @@ export const LOT6_ENIGMES: Enigme[] = [
   ]),
   e("e-371", "L'astre chevelu", "Son {1} de glace décrit une longue {2} ; près du Soleil se déploie sa {3} ; jadis, chaque {4} passait pour un {5}.", "la comète", ["comète", "comete"], [
     m(1, "noyau", [syn("cœur"), assoc("atome")], { famille: ["noyauter", "noix"] }),
-    m(2, "ellipse", [syn("ovale"), inc("hiver", "été", "é", "é")], { famille: ["elliptique"] }),
+    m(2, "ellipse", [syn("ovale"), inc("buisson", "haie", "é", "haie")], { famille: ["elliptique"] }),
     m(3, "queue", [syn("traîne"), assoc("billard")], { famille: ["queuter"] }),
     m(4, "apparition", [syn("manifestation"), assoc("fantôme")], { famille: ["apparaître", "paraître", "apparent", "disparition"] }),
     m(5, "présage", [syn("augure"), inc("champs", "prés", "pré")], { variantes: ["presage"], famille: ["présager", "sage"] }),
