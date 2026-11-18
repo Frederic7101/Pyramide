@@ -20,14 +20,14 @@ function e(id: string, titre: string, texte: string, solution: string, solutionV
 export const LOT5B_ENIGMES: Enigme[] = [
   e("e-526", "Le monstre aux yeux verts", "Rongé par le {1}, Othello voit en Desdémone une épouse {2} ; ce {3} le rend {4}, jusqu'au {5}.", "la jalousie", ["jalousie", "le jaloux"], [
     m(1, "soupçon", [syn("suspicion"), inc("potage", "soupe", "soup")], { variantes: ["soupcon"], famille: ["soupçonner", "soupçonneux"] }),
-    m(2, "infidèle", [syn("volage"), assoc("adultère")], { variantes: ["infidele"], famille: ["fidèle", "fidélité", "infidélité"] }),
+    m(2, "infidèle", [syn("volage"), inc("out", "in", "in")], { variantes: ["infidele"], famille: ["fidèle", "fidélité", "infidélité"] }),
     m(3, "tourment", [syn("supplice"), inc("Eiffel", "tour", "tour")], { famille: ["tourmenter"] }),
     m(4, "possessif", [syn("exclusif"), assoc("pronom")], { variantes: ["possessive"], famille: ["posséder", "possession"] }),
     m(5, "crime", [syn("meurtre"), assoc("passionnel")], { famille: ["criminel"] }),
   ]),
   e("e-527", "Rouge aux joues", "Ce garçon {1} se sent {2} dès qu'on lui parle ; l'{3} le paralyse ; il fuit les {4} et cultive la {5}.", "la timidité", ["timidité", "timidite", "le timide"], [
     m(1, "réservé", [syn("retenu"), inc("do", "ré", "ré")], { variantes: ["reserve"], famille: ["réserve", "réserver", "réservation"] }),
-    m(2, "emprunté", [syn("embarrassé"), assoc("prêt", "paire")], { variantes: ["emprunte"], famille: ["emprunt", "emprunter", "emprunteur"] }),
+    m(2, "emprunté", [syn("embarrassé"), inc("volt", "ampère", "emp", "amp")], { variantes: ["emprunte"], famille: ["emprunt", "emprunter", "emprunteur"] }),
     m(3, "appréhension", [syn("crainte"), inc("avant", "après", "appr", "apr")], { variantes: ["apprehension"], famille: ["appréhender"] }),
     m(4, "foules", [syn("multitude"), inc("dingue", "fou", "fou")], { variantes: ["foule"], famille: ["fouler"] }),
     m(5, "discrétion", [syn("effacement"), assoc("assurée"), inc("vinyle", "disque", "disc", "disque")], { variantes: ["discretion"], famille: ["discret", "discrètement", "discerner"] }),
@@ -50,7 +50,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
     m(1, "affront", [syn("outrage"), assoc("laver")], { famille: ["front", "affronter"] }),
     m(2, "ressentiment", [syn("rancœur"), inc("similitude", "ressemblance", "ressen", "ressem")], { famille: ["ressentir", "sentir", "sentiment"] }),
     m(3, "représailles", [syn("rétorsions"), inc("do", "ré", "ré")], { variantes: ["represailles"] }),
-    m(4, "implacable", [syn("inexorable"), assoc("ennemi")]),
+    m(4, "implacable", [syn("inexorable"), inc("out", "in", "im", "in")]),
     m(5, "châtiment", [syn("punition"), assoc("crime"), inc("félin", "chat", "chat")], { variantes: ["chatiment"], famille: ["châtier"] }),
   ]),
   e("e-531", "La boîte de Pandore", "Cette {1} passe ses journées à {2} ses voisins, l'œil collé à la {3} ; aucun {4} ne lui résiste : c'est un bien {5} défaut.", "la curiosité", ["curiosité", "curiosite", "le curieux"], [
@@ -58,10 +58,10 @@ export const LOT5B_ENIGMES: Enigme[] = [
     m(2, "espionner", [syn("épier"), assoc("voisins"), inc("ouest", "est", "es")], { famille: ["espion", "espionnage"] }),
     m(3, "serrure", [assoc("clé", "paire"), assoc("trou")], { famille: ["serrer", "serrurier"] }),
     m(4, "secret", [syn("mystère"), assoc("défense")], { famille: ["secrète", "secrètement", "secrétaire"] }),
-    m(5, "vilain", [syn("méchant"), assoc("canard")], { variantes: ["vilaine"] }),
+    m(5, "vilain", [syn("méchant"), inc("mort", "vie", "vi", "vie")], { variantes: ["vilaine"] }),
   ]),
   e("e-532", "Les bras croisés", "L'{1} est son seul horizon : une {2} à midi dans un {3}, {4} le soir sur les boulevards ; l'Église y voit un {5} capital.", "la paresse", ["paresse", "le paresseux"], [
-    m(1, "oisiveté", [syn("désœuvrement"), inc("hiver", "été", "té", "été", "fin")], { variantes: ["oisivete"], famille: ["oisif"] }),
+    m(1, "oisiveté", [syn("désœuvrement"), inc("jars", "oie", "oi", "oie")], { variantes: ["oisivete"], famille: ["oisif"] }),
     m(2, "sieste", [syn("roupillon"), assoc("après-midi")]),
     m(3, "hamac", [assoc("transat", "voisin"), assoc("suspendu")]),
     m(4, "flâner", [syn("musarder"), assoc("badaud")], { variantes: ["flaner"], famille: ["flâneur", "flânerie"] }),
@@ -84,8 +84,8 @@ export const LOT5B_ENIGMES: Enigme[] = [
   e("e-535", "Pour le meilleur et pour le pire", "Après les {1}, on échange l'{2} devant le maire et les {3} ; jadis la promise préparait son {4} ; on fête ensuite les {5}.", "le mariage", ["mariage", "l'union"], [
     m(1, "fiançailles", [syn("accordailles"), assoc("bague")], { variantes: ["fiancailles"], famille: ["fiancé", "fiancer", "confiance"] }),
     m(2, "alliance", [syn("anneau"), assoc("OTAN")], { famille: ["allier", "allié"] }),
-    m(3, "témoins", [syn("garants"), inc("plus", "moins", "moins", "moins", "fin")], { variantes: ["témoin", "temoins"], famille: ["témoigner", "témoignage"] }),
-    m(4, "trousseau", [syn("linge"), inc("pelle", "seau", "seau", "seau", "fin")]),
+    m(3, "témoins", [syn("garants"), inc("ses", "tes", "té", "tes")], { variantes: ["témoin", "temoins"], famille: ["témoigner", "témoignage"] }),
+    m(4, "trousseau", [syn("linge"), inc("gruyère", "trous", "trou", "trou")]),
     m(5, "noces", [syn("épousailles"), inc("vos", "nos", "no", "nos")], { variantes: ["noce"] }),
   ]),
   e("e-536", "Je sens la chair fraîche", "Chaussé de {1} de sept lieues, ce {2} rêve de {3} sept frères ; il égorge ses filles, trompé par leurs {4}, échangées par le petit dernier, celui des {5}.", "l'ogre", ["ogre", "un ogre"], [
@@ -93,14 +93,14 @@ export const LOT5B_ENIGMES: Enigme[] = [
     m(2, "colosse", [syn("géant"), assoc("Rhodes")], { famille: ["colossal"] }),
     m(3, "dévorer", [syn("engloutir"), assoc("livres")], { variantes: ["devorer"], famille: ["vorace", "dévoreur"] }),
     m(4, "couronnes", [syn("diadèmes"), inc("nuque", "cou", "cou")], { variantes: ["couronne"], famille: ["couronner", "couronnement"] }),
-    m(5, "cailloux", [syn("pierres"), inc("agneau", "loup", "loux", "loup", "fin")], { variantes: ["caillou"], famille: ["caillouteux"] }),
+    m(5, "cailloux", [syn("pierres"), inc("perdrix", "caille", "cail", "caille")], { variantes: ["caillou"], famille: ["caillouteux"] }),
   ]),
   e("e-537", "Maître Corbeau", "Ce court {1} met en scène des {2} qui parlent ; écrit en {3}, il se clôt sur une {4} ; La Fontaine y cherche à plaire et à {5}.", "la fable", ["fable", "l'apologue"], [
     m(1, "récit", [syn("narration"), inc("corail", "récif", "réci")], { variantes: ["recit"], famille: ["réciter", "récitation"] }),
     m(2, "animaux", [syn("bêtes"), assoc("zoo")], { famille: ["animal", "animalier"] }),
     m(3, "vers", [assoc("alexandrins", "exemple"), assoc("rimes"), inc("rouge", "vert", "ver")], { famille: ["versification", "versifier"] }),
     m(4, "morale", [syn("leçon"), inc("vie", "mort", "mor")], { famille: ["moral", "moralité", "moraliste"] }),
-    m(5, "instruire", [syn("éduquer"), assoc("juge")], { famille: ["instruction", "instruit", "instructeur"] }),
+    m(5, "instruire", [syn("éduquer"), inc("out", "in", "in")], { famille: ["instruction", "instruit", "instructeur"] }),
   ]),
   e("e-538", "Ronsard pour Hélène", "Deux {1}, deux {2}, des {3} embrassées et une {4} saisissante : ce poème {5} fut le favori de la Pléiade.", "le sonnet", ["sonnet", "un sonnet"], [
     m(1, "quatrains", [assoc("strophes", "genre"), inc("wagons", "trains", "trains", "trin", "fin")], { variantes: ["quatrain"], famille: ["quatre"] }),

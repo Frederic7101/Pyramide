@@ -108,7 +108,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
     m(5, "cuve", [syn("citerne"), assoc("fioul")], { famille: ["cuvée", "cuvette", "cuver"] }),
   ]),
   moyen("e-562", "La lance et l'écu", "Revêtu de son {1}, monté sur son {2}, il brille au {3} ; son {4} l'assiste ; il porte les couleurs de sa {5}.", "le chevalier", ["chevalier", "un chevalier"], [
-    m(1, "armure", [syn("cuirasse"), assoc("heaume")], { famille: ["arme", "armer", "armée"] }),
+    m(1, "armure", [syn("cuirasse"), inc("septième", "art", "ar", "art")], { famille: ["arme", "armer", "armée"] }),
     m(2, "destrier", [syn("coursier"), assoc("galop")]),
     m(3, "tournoi", [syn("joute"), inc("Eiffel", "tour", "tour")], { famille: ["tourner", "tour"] }),
     m(4, "écuyer", [assoc("valet", "voisin"), assoc("Saumur")], { variantes: ["ecuyer"], famille: ["écurie", "écu"] }),
@@ -116,7 +116,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
   ]),
   moyen("e-563", "Trois minutes pour un œuf", "Les {1} glissent d'une {2} à l'autre par un {3} étroit ; quand tout est tombé, on le {4} : c'est l'image du {5} qui passe.", "le sablier", ["sablier", "un sablier"], [
     m(1, "grains", [syn("particules"), assoc("chapelet")], { variantes: ["grain"], famille: ["granulé", "grainetier"] }),
-    m(2, "ampoule", [assoc("lampe", "voisin"), inc("coq", "poule", "poule", "poule", "fin")]),
+    m(2, "ampoule", [assoc("lampe", "voisin"), inc("volt", "ampère", "amp", "amp")]),
     m(3, "goulot", [syn("col"), assoc("bouteille")], { famille: ["goulet", "goulée", "gueule"] }),
     m(4, "retourne", [syn("renverse"), assoc("veste")], { famille: ["retourner", "retour", "tourner"] }),
     m(5, "temps", [syn("durée"), assoc("météo")], { famille: ["temporel", "temporaire"] }),
@@ -144,7 +144,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
   ]),
   moyen("e-567", "Au bout du monde, tout en haut", "Cette immense étendue de {1} flotte sur l'{2} ; l'{3} blanc y chasse le {4} ; mais le {5} la fait fondre.", "la banquise", ["banquise"], [
     m(1, "glace", [syn("miroir"), assoc("vanille")], { famille: ["glacier", "glacial", "glacer", "glaçon"] }),
-    m(2, "océan", [assoc("Pacifique", "exemple"), assoc("vagues")], { variantes: ["ocean"], famille: ["océanique", "océanographie"] }),
+    m(2, "océan", [assoc("Pacifique", "exemple"), inc("bas", "haut", "o", "au")], { variantes: ["ocean"], famille: ["océanique", "océanographie"] }),
     m(3, "ours", [assoc("grizzli", "exemple"), assoc("miel")], { famille: ["ourson", "nounours", "ourse"] }),
     m(4, "phoque", [assoc("otarie", "voisin"), assoc("Bardot")]),
     m(5, "réchauffement", [assoc("climatique"), contraire("refroidissement")], { variantes: ["rechauffement"], famille: ["réchauffer", "chauffer", "chaud", "chaleur"] }),
@@ -159,15 +159,15 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
   moyen("e-569", "Bel canto", "Sur un {1} en italien, la {2} et le {3} s'aiment ; l'{4} joue dans la fosse ; au dernier {5}, tout finit mal.", "l'opéra", ["opéra", "opera", "un opéra"], [
     m(1, "livret", [syn("carnet"), inc("matelas", "lit", "li")], { famille: ["livre", "livresque"] }),
     m(2, "soprano", [assoc("alto", "voisin"), assoc("cantatrice")], {}),
-    m(3, "ténor", [assoc("baryton", "voisin"), inc("argent", "or", "or", "or", "fin")], { variantes: ["tenor"] }),
+    m(3, "ténor", [assoc("baryton", "voisin"), inc("ses", "tes", "té", "tes")], { variantes: ["tenor"] }),
     m(4, "orchestre", [syn("formation"), inc("argent", "or", "or")], { famille: ["orchestrer", "orchestration"] }),
     m(5, "acte", [assoc("scène"), assoc("notaire")], { famille: ["acteur", "action", "agir"] }),
   ]),
   moyen("e-570", "Silence, on lit", "Sur les {1}, des milliers d'{2} attendent leurs {3} ; avec sa {4}, chacun emprunte pour un mois ; gare à l'{5} si on rend en retard !", "la bibliothèque", ["bibliothèque", "bibliotheque"], [
-    m(1, "rayonnages", [syn("étagères"), assoc("supermarché")], { variantes: ["rayonnage"], famille: ["rayon"] }),
+    m(1, "rayonnages", [syn("étagères"), inc("do", "ré", "ra", "ré")], { variantes: ["rayonnage"], famille: ["rayon"] }),
     m(2, "ouvrages", [syn("livres"), assoc("chantier")], { variantes: ["ouvrage"], famille: ["ouvrier", "œuvre", "ouvrer"] }),
     m(3, "lecteurs", [syn("liseurs"), assoc("DVD")], { variantes: ["lecteur"], famille: ["lire", "lecture"] }),
-    m(4, "carte", [assoc("menu"), inc("bus", "car", "car")], { famille: ["carton", "cartable"] }),
+    m(4, "carte", [assoc("menu", "voisin"), inc("bus", "car", "car")], { famille: ["carton", "cartable"] }),
     m(5, "amende", [syn("contravention")]),
   ]),
   moyen("e-571", "Le savetier", "Il remplace les {1} et les {2} usés, coud le {3}, étale la {4} ; il reproduit même vos {5}. Quel est son métier ?", "le cordonnier", ["cordonnier", "un cordonnier"], [
@@ -212,19 +212,19 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(1, "prochain", [syn("suivant"), inc("amateur", "pro", "pro")], { famille: ["proche", "prochainement", "approcher"] }),
     m(2, "abnégation", [syn("renoncement"), inc("ventre", "abdomen", "ab")], { variantes: ["abnegation"], famille: ["nier", "négation"] }),
     m(3, "bénévoles", [syn("volontaires"), assoc("association")], { variantes: ["bénévole", "benevoles"], famille: ["bénévolat", "bienveillance"] }),
-    m(4, "intérêt", [syn("profit"), assoc("taux")], { variantes: ["interet"], famille: ["intéresser", "intéressé", "intéressant"] }),
+    m(4, "intérêt", [syn("profit"), inc("extérieur", "intérieur", "int", "int")], { variantes: ["interet"], famille: ["intéresser", "intéressé", "intéressant"] }),
     m(5, "égoïsme", [syn("individualisme"), assoc("moi")], { variantes: ["egoisme"], famille: ["égoïste", "ego", "égocentrique"] }),
   ]),
   difficile("e-377", "Aveuglement", "Un {1} sans bornes, une {2} absolue : ses adeptes, {3}, mènent leur {4} contre les {5}. Voltaire le combattit toute sa vie. Quelle est cette passion ?", "le fanatisme", ["fanatisme", "le fanatique", "fanatique"], [
     m(1, "zèle", [syn("ardeur"), assoc("excès")], { variantes: ["zele"], famille: ["zélé", "zélateur", "jalousie"] }),
-    m(2, "intolérance", [syn("sectarisme"), assoc("lactose")], { variantes: ["intolerance"], famille: ["tolérance", "tolérer", "intolérant"] }),
+    m(2, "intolérance", [syn("sectarisme"), inc("extérieur", "intérieur", "int", "int")], { variantes: ["intolerance"], famille: ["tolérance", "tolérer", "intolérant"] }),
     m(3, "exaltés", [syn("enflammés"), inc("divorcé", "ex", "ex")], { variantes: ["exalté", "exaltes"], famille: ["exalter", "exaltation"] }),
     m(4, "croisade", [syn("campagne"), assoc("Jérusalem")], { famille: ["croisé", "croix", "croiser"] }),
-    m(5, "infidèles", [syn("mécréants"), assoc("impies")], { variantes: ["infidèle", "infideles"], famille: ["fidèle", "fidélité", "infidélité"] }),
+    m(5, "infidèles", [syn("mécréants"), inc("out", "in", "in")], { variantes: ["infidèle", "infideles"], famille: ["fidèle", "fidélité", "infidélité"] }),
   ]),
   difficile("e-378", "Mourir de rire", "Dire « je meurs de faim » : une {1} voulue ; on {2} pour frapper l'{3} ; les {4} en abusent ; c'est tout l'inverse de l'{5}. Quelle est cette figure ?", "l'hyperbole", ["hyperbole"], [
-    m(1, "exagération", [syn("outrance"), assoc("Marseillais")], { variantes: ["exageration"], famille: ["exagérer", "exagéré"] }),
-    m(2, "amplifie", [syn("grossit"), assoc("rumeur")], { famille: ["amplifier", "ampleur", "ample", "ampli", "amplificateur"] }),
+    m(1, "exagération", [syn("outrance"), inc("divorcé", "ex", "ex")], { variantes: ["exageration"], famille: ["exagérer", "exagéré"] }),
+    m(2, "amplifie", [syn("grossit"), inc("volt", "ampère", "amp", "amp")], { famille: ["amplifier", "ampleur", "ample", "ampli", "amplificateur"] }),
     m(3, "auditoire", [syn("public"), inc("bas", "haut", "au", "au")], { famille: ["auditeur", "audition", "audience", "audible"] }),
     m(4, "publicitaires", [syn("annonceurs"), assoc("slogans")], { variantes: ["publicitaire"], famille: ["publicité", "public", "publier"] }),
     m(5, "atténuation", [syn("adoucissement"), assoc("circonstances")], { variantes: ["attenuation"], famille: ["atténuer", "atténuant", "ténu"] }),
@@ -241,7 +241,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(2, "sifflantes", [assoc("chuintantes", "voisin"), assoc("vipères")], { variantes: ["sifflante"], famille: ["siffler", "sifflet", "sifflement"] }),
     m(3, "répétition", [syn("redite"), inc("do", "ré", "ré")], { variantes: ["repetition"], famille: ["répéter", "répétitif"] }),
     m(4, "sons", [syn("bruits"), assoc("lumières")], { variantes: ["son"], famille: ["sonner", "sonore", "sonorité"] }),
-    m(5, "harmonie", [syn("accord"), contraire("cacophonie")], { famille: ["harmonieux", "harmoniser", "harmonique"] }),
+    m(5, "harmonie", [syn("accord"), inc("septième", "art", "har", "art")], { famille: ["harmonieux", "harmoniser", "harmonique"] }),
   ]),
   difficile("e-381", "Locke et Hume", "Toute {1} vient de l'{2} : rien n'est dans l'esprit qui ne soit d'abord passé par les {3} ; contre les {4} innées, Locke compare l'esprit à une {5} blanche. Quelle est cette doctrine ?", "l'empirisme", ["empirisme", "l'empiriste", "empiriste"], [
     m(1, "connaissance", [syn("savoir"), assoc("perdre")], { famille: ["connaître", "connaisseur", "reconnaître"] }),
@@ -281,7 +281,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
   difficile("e-386", "Pax Romana", "La {1} d'une {2} sur toutes les autres : son {3} s'étend, ses {4} obéissent, ses {5} se taisent. Comment nomme-t-on cette prépondérance ?", "l'hégémonie", ["hégémonie", "hegemonie"], [
     m(1, "domination", [syn("emprise"), contraire("soumission")], { famille: ["dominer", "dominant", "domaine"] }),
     m(2, "puissance", [syn("force"), assoc("exposant")], { famille: ["puissant", "pouvoir", "impuissance"] }),
-    m(3, "empire", [syn("royaume"), inc("meilleur", "pire", "pire", "pire", "fin")], { famille: ["empereur", "impérial", "impératrice"] }),
+    m(3, "empire", [syn("royaume"), inc("volt", "ampère", "emp", "amp")], { famille: ["empereur", "impérial", "impératrice"] }),
     m(4, "vassaux", [syn("feudataires"), inc("vient", "va", "va")], { variantes: ["vassal"], famille: ["vassalité", "vasselage"] }),
     m(5, "rivaux", [syn("concurrents"), inc("pleurer", "rire", "ri")], { variantes: ["rival"], famille: ["rivalité", "rivaliser"] }),
   ]),
@@ -302,7 +302,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
   difficile("e-389", "Nuit blanche", "Il se retourne sur son {1}, compte les {2}, regarde le {3} : trois heures ! Au matin, des {4} creusent ses yeux ; il finira par boire une {5}. De quoi souffre-t-il ?", "l'insomnie", ["insomnie"], [
     m(1, "matelas", [syn("paillasse"), inc("papa", "maman", "ma")], { famille: ["matelassé", "matelasser"] }),
     m(2, "moutons", [syn("brebis"), inc("dur", "mou", "mou")], { variantes: ["mouton"], famille: ["moutonner", "moutonneux"] }),
-    m(3, "réveil", [assoc("sonnerie", "voisin"), assoc("matin")], { variantes: ["reveil"], famille: ["réveiller", "éveil", "veiller"] }),
+    m(3, "réveil", [assoc("sonnerie", "voisin"), inc("do", "ré", "ré")], { variantes: ["reveil"], famille: ["réveiller", "éveil", "veiller"] }),
     m(4, "cernes", [syn("valises"), assoc("yeux")], { variantes: ["cerne"], famille: ["cerner", "cerné"] }),
     m(5, "tisane", [syn("infusion"), assoc("verveine")], { famille: ["tisanière"] }),
   ]),
@@ -330,8 +330,8 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
   difficile("e-393", "Sous l'arbre de la Bodhi", "Pour le bouddhiste, éteindre le {1}, c'est mettre fin à la {2} et au cycle des {3} ; cette {4} totale mène à l'{5} suprême. Quel est cet état ?", "le nirvana", ["nirvana"], [
     m(1, "désir", [syn("envie"), assoc("tramway")], { variantes: ["desir"], famille: ["désirer", "désirable", "désireux"] }),
     m(2, "souffrance", [syn("douleur"), inc("chat", "souris", "sou")], { famille: ["souffrir", "souffrant", "souffreteux"] }),
-    m(3, "réincarnations", [assoc("vies"), assoc("karma")], { variantes: ["réincarnation", "reincarnations"], famille: ["incarner", "chair", "carnation"] }),
-    m(4, "extinction", [assoc("dinosaures", "exemple"), assoc("voix")], { famille: ["éteindre", "extincteur", "éteint"] }),
+    m(3, "réincarnations", [assoc("karma", "voisin"), inc("do", "ré", "ré")], { variantes: ["réincarnation", "reincarnations"], famille: ["incarner", "chair", "carnation"] }),
+    m(4, "extinction", [syn("disparition"), inc("divorcé", "ex", "ex")], { famille: ["éteindre", "extincteur", "éteint"] }),
     m(5, "éveil", [contraire("sommeil"), assoc("musical")], { variantes: ["eveil"], famille: ["éveiller", "réveil", "veiller"] }),
   ]),
   difficile("e-394", "Échange à travers la paroi", "À travers une {1}, l'{2} passe du côté où la {3} de sel est la plus forte ; ainsi les {4} trouvent leur {5}. Quel est ce phénomène ?", "l'osmose", ["osmose"], [
@@ -346,10 +346,10 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(2, "masse", [syn("poids"), inc("papa", "maman", "ma")], { famille: ["massif", "amasser", "masser"] }),
     m(3, "orbite", [syn("trajectoire"), inc("argent", "or", "or")], { famille: ["orbital", "orbe"] }),
     m(4, "chute", [syn("culbute"), assoc("reins")], { famille: ["chuter"] }),
-    m(5, "espace", [syn("étendue"), assoc("cosmonaute")], { famille: ["spatial", "espacer", "espacement"] }),
+    m(5, "espace", [syn("étendue"), inc("ouest", "est", "es", "est")], { famille: ["spatial", "espacer", "espacement"] }),
   ]),
   difficile("e-396", "Thèse, antithèse...", "Par le {1}, Socrate faisait surgir la {2} ; chez Hegel, la {3} des contraires mène à leur {4} dans une {5}. Quelle est cette méthode ?", "la dialectique", ["dialectique"], [
-    m(1, "dialogue", [syn("conversation"), assoc("sourds")], { famille: ["dialoguer", "dialoguiste"] }),
+    m(1, "dialogue", [syn("conversation"), inc("neuf", "dix", "di", "dix")], { famille: ["dialoguer", "dialoguiste"] }),
     m(2, "contradiction", [syn("incohérence"), inc("pour", "contre", "contr", "contre")], { famille: ["contredire", "contradictoire", "dire"] }),
     m(3, "lutte", [syn("combat"), assoc("classes")], { famille: ["lutter", "lutteur"] }),
     m(4, "dépassement", [syn("doublement"), assoc("soi")], { variantes: ["depassement"], famille: ["dépasser", "passer", "passage"] }),
@@ -358,9 +358,9 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
   difficile("e-397", "Boris Cyrulnik", "Après de terribles {1}, il a su {2} : de sa {3} il a tiré une {4} nouvelle, comme le {5} qui plie mais ne rompt pas. Quelle est cette capacité ?", "la résilience", ["résilience", "resilience"], [
     m(1, "épreuves", [syn("tribulations"), assoc("examen")], { variantes: ["épreuve", "epreuves"], famille: ["éprouver", "éprouvant", "preuve"] }),
     m(2, "rebondir", [syn("ricocher"), assoc("balle")], { famille: ["bondir", "rebond", "bond"] }),
-    m(3, "blessure", [syn("plaie"), inc("sous", "sur", "sure", "sur", "fin")], { famille: ["blesser", "blessé"] }),
+    m(3, "blessure", [syn("plaie"), inc("épi", "blé", "ble", "blé")], { famille: ["blesser", "blessé"] }),
     m(4, "force", [syn("vigueur"), inc("faible", "fort", "for")], { famille: ["fort", "forcer", "renforcer", "fortifier"] }),
-    m(5, "roseau", [assoc("jonc", "voisin"), inc("pelle", "seau", "seau", "seau", "fin")], { famille: ["roseaux", "roselière"] }),
+    m(5, "roseau", [assoc("jonc", "voisin"), inc("tulipe", "rose", "ros", "rose")], { famille: ["roseaux", "roselière"] }),
   ]),
   difficile("e-398", "Revenez demain", "Des {1} en trois exemplaires, des {2} fermés, des {3} sur chaque page : la {4} étouffe le citoyen, et l'on raille ses {5}. Quel est ce fléau ?", "la bureaucratie", ["bureaucratie", "la paperasserie", "paperasserie"], [
     m(1, "formulaires", [syn("imprimés"), inc("faible", "fort", "for")], { variantes: ["formulaire"], famille: ["formuler", "formule"] }),
@@ -370,10 +370,10 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(5, "fonctionnaires", [syn("agents"), assoc("ministère")], { variantes: ["fonctionnaire"], famille: ["fonction", "fonctionner", "fonctionnement"] }),
   ]),
   difficile("e-399", "Anastasie et ses ciseaux", "Elle prononce des {1}, opère des {2}, bâillonne la {3} et met les livres à l'{4} ; on la déjoue par l'{5}. Quelle est-elle ?", "la censure", ["censure", "le censeur", "censeur"], [
-    m(1, "interdictions", [syn("prohibitions"), assoc("panneau")], { variantes: ["interdiction"], famille: ["interdire", "interdit", "dire"] }),
+    m(1, "interdictions", [syn("prohibitions"), inc("extérieur", "intérieur", "int", "int")], { variantes: ["interdiction"], famille: ["interdire", "interdit", "dire"] }),
     m(2, "coupures", [syn("entailles"), inc("nuque", "cou", "cou")], { variantes: ["coupure"], famille: ["couper", "coupe", "coupant"] }),
     m(3, "presse", [syn("journaux"), inc("champs", "prés", "pré")], { famille: ["presser", "pression", "pressoir"] }),
-    m(4, "index", [assoc("pouce", "voisin"), assoc("Vatican")], { variantes: ["Index"], famille: ["indexer", "indiquer", "indice"] }),
+    m(4, "index", [assoc("pouce", "voisin"), inc("out", "in", "in")], { variantes: ["Index"], famille: ["indexer", "indiquer", "indice"] }),
     m(5, "allusion", [syn("sous-entendu"), assoc("voilée")], { famille: ["allusif", "illusion"] }),
   ]),
   difficile("e-400", "Le baron de Münchhausen", "Il enchaîne les {1}, invente des {2} héroïques et dupe les {3} ; son {4} est devenue {5}. De quel trouble souffre-t-il ?", "la mythomanie", ["mythomanie", "le mythomane", "mythomane"], [

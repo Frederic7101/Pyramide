@@ -36,7 +36,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(2, "tige", [syn("tringle"), assoc("fleur")]),
     m(3, "foudre", [syn("éclair"), inc("dingue", "fou", "fou")], { famille: ["foudroyer", "foudroyant"] }),
     m(4, "câble", [syn("filin"), assoc("télévision")], { variantes: ["cable"], famille: ["câbler", "câblage"] }),
-    m(5, "incendie", [syn("brasier"), assoc("pompiers")], { famille: ["incendier", "incendiaire"] }),
+    m(5, "incendie", [syn("brasier"), inc("out", "in", "in")], { famille: ["incendier", "incendiaire"] }),
   ]),
   e("e-504", "La Bible à quarante-deux lignes", "Des {1} mobiles coulés dans un {2}, une {3} à vis et de l'{4} grasse : l'atelier de Mayence fit du {5} un bien partagé.", "l'imprimerie", ["imprimerie", "l'impression", "impression"], [
     m(1, "caractères", [syn("lettres"), inc("bus", "car", "car")], { variantes: ["caractère", "caracteres"], famille: ["caractériser", "caractéristique"] }),
@@ -57,21 +57,21 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(2, "enduit", [syn("crépi"), assoc("plâtrier")], { famille: ["enduire"] }),
     m(3, "humide", [syn("moite"), assoc("éponge"), inc("audacieux", "timide", "mide", undefined, "fin")], { famille: ["humidité", "humidifier"] }),
     m(4, "échafaudage", [assoc("grue", "voisin"), assoc("façade"), inc("foulard", "écharpe", "écha")], { variantes: ["echafaudage"], famille: ["échafaud", "échafauder"] }),
-    m(5, "plafond", [contraire("plancher"), inc("forme", "fond", "fond", "fond", "fin")], { famille: ["plafonner", "plafonnier"] }),
+    m(5, "plafond", [contraire("plancher"), inc("assiette", "plat", "pla", "plat")], { famille: ["plafonner", "plafonnier"] }),
   ]),
   e("e-507", "Mémoire de pierre", "Pris dans l'{1}, le squelette s'est {2} au fil des {3} ; le {4} le dégage au pinceau ; il témoigne d'une espèce {5}.", "le fossile", ["fossile", "un fossile", "les fossiles", "fossiles"], [
-    m(1, "argile", [syn("glaise"), assoc("potier")], { famille: ["argileux"] }),
+    m(1, "argile", [syn("glaise"), inc("septième", "art", "ar", "art")], { famille: ["argileux"] }),
     m(2, "pétrifié", [syn("figé"), assoc("Méduse")], { variantes: ["petrifie", "pétrifiée", "pétrifier"], famille: ["pétrifier", "pétrification", "pierre"] }),
     m(3, "ères", [syn("époques"), assoc("quaternaire")], { variantes: ["ère", "eres", "ere"] }),
     m(4, "paléontologue", [assoc("savant", "genre"), inc("maman", "papa", "pa")], { variantes: ["paleontologue"], famille: ["paléontologie"] }),
-    m(5, "disparue", [syn("éteinte"), assoc("dodo")], { variantes: ["disparu", "disparues", "disparus"], famille: ["disparaître", "disparition", "paraître", "apparaître"] }),
+    m(5, "disparue", [syn("éteinte"), inc("neuf", "dix", "dis", "dix")], { variantes: ["disparu", "disparues", "disparus"], famille: ["disparaître", "disparition", "paraître", "apparaître"] }),
   ]),
   e("e-508", "Rivière gelée", "Né des {1} éternelles, il paraît {2} vers la vallée ; ses {3} piègent les alpinistes ; il charrie des {4} ; le climat le fait {5}.", "le glacier", ["glacier"], [
     m(1, "neiges", [assoc("grêle", "voisin"), assoc("ski")], { variantes: ["neige"], famille: ["neiger", "enneigé"] }),
     m(2, "glisser", [syn("déraper"), assoc("toboggan")], { famille: ["glissade", "glissement", "glissière"] }),
     m(3, "crevasses", [syn("fissures"), assoc("piolet")], { variantes: ["crevasse"], famille: ["crever", "crevaison"] }),
     m(4, "roches", [syn("pierres"), assoc("granit", "exemple")], { variantes: ["roche", "rochers", "rocher"], famille: ["rocheux", "rocaille"] }),
-    m(5, "fondre", [syn("dégeler"), assoc("chocolat")], { famille: ["fonte", "fondu", "fondant", "fonderie"] }),
+    m(5, "fondre", [syn("dégeler"), inc("forme", "fond", "fon", "fond")], { famille: ["fonte", "fondu", "fondant", "fonderie"] }),
   ]),
   e("e-509", "Embouchure en éventail", "Le {1} se divise en {2} ; ses {3} y déposent des {4} ; celui du Nil a la forme d'un {5}.", "le delta", ["delta"], [
     m(1, "fleuve", [assoc("Loire", "exemple"), assoc("océan")], { famille: ["fluvial"] }),
@@ -85,7 +85,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(2, "verre", [syn("cristal"), inc("rouge", "vert", "ver")], { famille: ["verrerie", "verrier", "verrière"] }),
     m(3, "mortier", [syn("ciment"), inc("vie", "mort", "mort")]),
     m(4, "motif", [syn("dessin"), assoc("tapisserie")], { famille: ["motiver", "motivation"] }),
-    m(5, "villas", [syn("demeures"), inc("sol", "la", "las", "la", "fin")], { variantes: ["villa"], famille: ["village", "villégiature"] }),
+    m(5, "villas", [syn("demeures"), inc("mort", "vie", "vi", "vie")], { variantes: ["villa"], famille: ["village", "villégiature"] }),
   ]),
   e("e-511", "Assiégé", "Ceint de {1} et de {2} remplies d'eau, il se dresse autour de son {3} ; on entre sous la {4} par le pont-levis ; les archers tirent par les {5}.", "le château fort", ["château fort", "château-fort", "chateau fort", "le château-fort", "la forteresse", "forteresse"], [
     m(1, "remparts", [syn("fortifications"), assoc("Carcassonne")], { variantes: ["rempart"], famille: ["remparer"] }),
@@ -105,7 +105,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(1, "miroir", [syn("glace"), inc("ré", "mi", "mi")], { famille: ["miroiter", "mirer", "admirer"] }),
     m(2, "étoiles", [syn("astres"), inc("araignée", "toile", "toiles", "toile", "fin")], { variantes: ["étoile", "etoiles"], famille: ["étoilé"] }),
     m(3, "astronome", [assoc("savant", "genre"), inc("prénom", "nom", "nome", "nom", "fin")], { famille: ["astronomie", "astre", "astral"] }),
-    m(4, "galaxies", [assoc("Andromède", "exemple"), assoc("spirale")], { variantes: ["galaxie"], famille: ["galactique"] }),
+    m(4, "galaxies", [assoc("Andromède", "exemple"), inc("courtois", "galant", "ga", "ga")], { variantes: ["galaxie"], famille: ["galactique"] }),
     m(5, "orbite", [syn("trajectoire"), inc("argent", "or", "or")], { famille: ["orbital", "orbe"] }),
   ]),
   e("e-514", "Le secret de maître Cornille", "Ses {1} tournent sous la brise ; la {2} broie le {3} ; on en tire la {4} ; Don Quichotte, lui, y voyait des {5}.", "le moulin à vent", ["moulin à vent", "moulin a vent", "le moulin", "moulin"], [
@@ -123,10 +123,10 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(5, "rails", [syn("barre"), assoc("train"), inc("ironiser", "railler", "rail")], { variantes: ["rail"], famille: ["dérailler", "déraillement"] }),
   ]),
   e("e-516", "Piqûre de rappel", "On va {1} un {2} affaibli ; le corps produit des {3} et acquiert une {4} contre l'{5}.", "le vaccin", ["vaccin", "la vaccination", "vaccination"], [
-    m(1, "injecter", [syn("inoculer"), assoc("seringue")], { famille: ["injection", "jeter"] }),
-    m(2, "virus", [assoc("microbe", "voisin"), assoc("informatique")], { famille: ["viral", "virulent"] }),
-    m(3, "anticorps", [assoc("défenses", "voisin"), inc("âme", "corps", "corps", "corps", "fin")], { famille: ["corps", "corporel"] }),
-    m(4, "immunité", [syn("protection"), assoc("parlementaire")], { variantes: ["immunite"], famille: ["immunisé", "immuniser", "immun"] }),
+    m(1, "injecter", [syn("inoculer"), inc("out", "in", "in")], { famille: ["injection", "jeter"] }),
+    m(2, "virus", [assoc("microbe", "voisin"), inc("mort", "vie", "vi", "vie")], { famille: ["viral", "virulent"] }),
+    m(3, "anticorps", [assoc("défenses", "voisin"), inc("pro", "anti", "anti")], { famille: ["corps", "corporel"] }),
+    m(4, "immunité", [syn("protection"), inc("out", "in", "im", "in")], { variantes: ["immunite"], famille: ["immunisé", "immuniser", "immun"] }),
     m(5, "épidémie", [assoc("peste", "exemple"), assoc("contagion"), inc("blé", "épi", "épi")], { variantes: ["epidemie"], famille: ["épidémique", "endémie"] }),
   ]),
   e("e-517", "L'œil de Leeuwenhoek", "Sous l'{1}, une {2} de verre révèle des {3} ; on règle la {4} et le {5}.", "le microscope", ["microscope"], [
@@ -158,7 +158,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(5, "revolver", [syn("pistolet"), assoc("barillet")]),
   ]),
   e("e-521", "Avant le parlant", "Pas de {1} : des {2} s'affichent entre les plans ; un {3} accompagne l'image ; Chaplin y triomphe en {4} ; l'arrivée du son le rendit {5}.", "le film muet", ["film muet", "le cinéma muet", "cinéma muet", "le muet"], [
-    m(1, "dialogues", [syn("conversations"), assoc("Platon")], { variantes: ["dialogue"], famille: ["dialoguer", "dialoguiste"] }),
+    m(1, "dialogues", [syn("conversations"), inc("neuf", "dix", "di", "dix")], { variantes: ["dialogue"], famille: ["dialoguer", "dialoguiste"] }),
     m(2, "cartons", [syn("boîtes"), inc("bus", "car", "car")], { variantes: ["carton"], famille: ["cartonner", "cartonnage"] }),
     m(3, "pianiste", [assoc("musicien", "genre"), assoc("Polanski")], { famille: ["piano"] }),
     m(4, "vagabond", [syn("clochard"), inc("vient", "va", "va")], { famille: ["vagabonder", "vagabondage"] }),
@@ -172,8 +172,8 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(5, "vertige", [syn("tournis"), inc("rouge", "vert", "ver")], { famille: ["vertigineux"] }),
   ]),
   e("e-523", "Ouvrage d'art romain", "Les {1} romains bâtirent ces {2} superposées ; une légère {3} permet à l'eau de {4} jusqu'aux {5} de la cité.", "l'aqueduc", ["aqueduc", "un aqueduc"], [
-    m(1, "ingénieurs", [syn("techniciens"), assoc("Polytechnique")], { variantes: ["ingénieur", "ingenieurs"], famille: ["ingénieux", "génie", "ingénierie"] }),
-    m(2, "arches", [syn("voûtes"), assoc("Noé")], { variantes: ["arche"], famille: ["arc", "arcade"] }),
+    m(1, "ingénieurs", [syn("techniciens"), inc("out", "in", "in")], { variantes: ["ingénieur", "ingenieurs"], famille: ["ingénieux", "génie", "ingénierie"] }),
+    m(2, "arches", [syn("voûtes"), inc("septième", "art", "ar", "art")], { variantes: ["arche"], famille: ["arc", "arcade"] }),
     m(3, "pente", [syn("déclivité"), assoc("savonneuse")], { famille: ["pentu"] }),
     m(4, "couler", [syn("ruisseler"), inc("nuque", "cou", "cou")], { famille: ["coulée", "écouler", "coulant"] }),
     m(5, "thermes", [syn("bains"), assoc("Caracalla")], { famille: ["thermal", "thermique"] }),
@@ -189,7 +189,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(1, "renaissance", [syn("renouveau"), assoc("Florence")], { famille: ["naître", "naissance", "renaître"] }),
     m(2, "profondeur", [syn("abysses"), inc("amateur", "pro", "pro")], { famille: ["profond", "approfondir"] }),
     m(3, "parallèles", [syn("latitude"), inc("via", "par", "par")], { variantes: ["parallèle", "paralleles"], famille: ["parallélisme"] }),
-    m(4, "horizon", [syn("lointain"), assoc("ligne")], { famille: ["horizontal", "horizontalité"] }),
+    m(4, "horizon", [syn("lointain"), inc("argent", "or", "hor", "or")], { famille: ["horizontal", "horizontalité"] }),
     m(5, "carrelage", [syn("dallage"), inc("bus", "car", "car")], { famille: ["carreau", "carreler", "carré", "carreleur"] }),
   ]),
 ];

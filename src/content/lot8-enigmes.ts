@@ -201,7 +201,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(2, "quilles", [assoc("bowling", "voisin"), assoc("navire")], { variantes: ["quille"] }),
     m(3, "équilibre", [syn("aplomb"), assoc("funambule")], { variantes: ["equilibre"], famille: ["équilibrer", "équilibriste", "déséquilibre"] }),
     m(4, "assiette", [syn("plat"), assoc("anglaise")]),
-    m(5, "ovation", [syn("acclamation"), assoc("debout")], { famille: ["ovationner"] }),
+    m(5, "ovation", [syn("acclamation"), inc("bas", "haut", "o", "au")], { famille: ["ovationner"] }),
   ]),
 ];
 
@@ -228,7 +228,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
     m(5, "mélancolie", [syn("spleen"), inc("tes", "mes", "mé")], { variantes: ["melancolie"], famille: ["mélancolique"] }),
   ]),
   difficile("e-454", "André Breton et ses amis", "Il plonge dans l'{1}, pratique l'écriture {2}, s'inspire du {3}, se fie au {4} et cultive l'{5} noir. Quel est ce mouvement ?", "le surréalisme", ["surréalisme", "surrealisme", "les surréalistes", "surréaliste"], [
-    m(1, "inconscient", [assoc("psychanalyse", "voisin"), assoc("téméraire")], { famille: ["conscience", "conscient", "inconscience"] }),
+    m(1, "inconscient", [syn("refoulé"), inc("out", "in", "in")], { famille: ["conscience", "conscient", "inconscience"] }),
     m(2, "automatique", [syn("machinale"), inc("bas", "haut", "au", "au")], { famille: ["automate", "automatisme", "automatiser"] }),
     m(3, "rêve", [syn("songe"), assoc("américain")], { variantes: ["reve"], famille: ["rêver", "rêverie", "rêveur"] }),
     m(4, "hasard", [syn("chance"), assoc("dés")], { famille: ["hasardeux", "hasarder"] }),
@@ -242,11 +242,11 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
     m(5, "angoisse", [syn("anxiété"), assoc("Munch")], { famille: ["angoisser", "angoissant", "angoissé"] }),
   ]),
   difficile("e-456", "Les ténèbres contre les Lumières", "Il combat la {1}, brûle les {2}, entretient l'{3} et la {4} ; il redoute l'{5} du peuple. Quelle est cette attitude ?", "l'obscurantisme", ["obscurantisme", "obscurantiste"], [
-    m(1, "science", [syn("savoir"), assoc("fiction")], { famille: ["scientifique", "scientisme"] }),
+    m(1, "science", [syn("savoir"), inc("la", "si", "sci", "si")], { famille: ["scientifique", "scientisme"] }),
     m(2, "livres", [syn("bouquins"), inc("matelas", "lit", "li")], { variantes: ["livre"], famille: ["livresque", "librairie", "livret"] }),
     m(3, "ignorance", [syn("inculture"), assoc("crasse")], { famille: ["ignorer", "ignorant"] }),
     m(4, "superstition", [syn("croyance"), inc("hyper", "super", "super")], { famille: ["superstitieux"] }),
-    m(5, "instruction", [syn("éducation"), assoc("juge")], { famille: ["instruire", "instruit", "instructeur"] }),
+    m(5, "instruction", [syn("éducation"), inc("out", "in", "in")], { famille: ["instruire", "instruit", "instructeur"] }),
   ]),
   difficile("e-457", "Hors de l'Église point de salut", "Il tient ses {1} pour {2}, refuse le {3} et toute {4} ; il impose sa {5}. Quelle est cette attitude ?", "le dogmatisme", ["dogmatisme", "dogmatique", "le dogme", "dogme"], [
     m(1, "certitudes", [syn("convictions"), inc("biche", "cerf", "cert", "cerf")], { variantes: ["certitude"], famille: ["certain", "certifier", "incertitude"] }),
@@ -270,7 +270,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
     m(5, "banque", [assoc("caisse", "voisin"), assoc("guichet")], { famille: ["banquier", "bancaire"] }),
   ]),
   difficile("e-460", "Acheter bas, vendre haut", "L'{1} parie sur la {2} des {3} ; il rêve d'une prompte {4}, au risque du {5}. Quelle est cette pratique ?", "la spéculation", ["spéculation", "speculation", "le spéculateur", "spéculateur"], [
-    m(1, "investisseur", [syn("actionnaire"), inc("frère", "sœur", "sseur", "sœur", "fin")], { famille: ["investir", "investissement"] }),
+    m(1, "investisseur", [syn("actionnaire"), inc("out", "in", "in")], { famille: ["investir", "investissement"] }),
     m(2, "hausse", [syn("montée"), inc("fémur", "os", "hau", "os")], { famille: ["hausser", "haussier", "rehausser"] }),
     m(3, "cours", [syn("leçons"), inc("long", "court", "cours", "court")]),
     m(4, "fortune", [syn("richesse"), inc("faible", "fort", "for")], { famille: ["fortuné", "infortune"] }),
@@ -278,14 +278,14 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
   ]),
   difficile("e-461", "Un seul vendeur", "Sans {1}, une seule {2} fixe les {3} ; l'État peut en être {4} ; les {5} n'ont pas le choix. Quelle est cette situation ?", "le monopole", ["monopole"], [
     m(1, "concurrence", [syn("rivalité"), inc("pour", "contre", "con")], { famille: ["concurrent", "concourir", "concurrencer"] }),
-    m(2, "entreprise", [syn("société"), inc("coût", "prix", "prise", "prix", "fin")], { famille: ["entreprendre", "entrepreneur"] }),
+    m(2, "entreprise", [syn("société"), inc("sortir", "entrer", "entre", "entre")], { famille: ["entreprendre", "entrepreneur"] }),
     m(3, "tarifs", [syn("barèmes"), inc("tôt", "tard", "tar")], { variantes: ["tarif"], famille: ["tarifer", "tarification"] }),
     m(4, "propriétaire", [syn("possesseur"), inc("amateur", "pro", "pro")], { variantes: ["proprietaire"], famille: ["propriété", "approprier"] }),
     m(5, "consommateurs", [syn("clients"), inc("pour", "contre", "con")], { variantes: ["consommateur"], famille: ["consommer", "consommation"] }),
   ]),
   difficile("e-462", "De l'origine des espèces", "Par la {1} naturelle, seuls les {2} les plus {3} survivent ; les {4} s'accumulent, et l'homme partage un ancêtre avec le {5}. Quelle est cette théorie ?", "l'évolution", ["évolution", "evolution", "l'évolutionnisme", "évolutionnisme", "le darwinisme", "darwinisme"], [
     m(1, "sélection", [syn("tri"), assoc("équipe")], { variantes: ["selection"], famille: ["sélectionner", "sélectif"] }),
-    m(2, "individus", [syn("spécimens"), assoc("louche")], { variantes: ["individu"], famille: ["individuel", "individualisme"] }),
+    m(2, "individus", [syn("spécimens"), inc("out", "in", "in")], { variantes: ["individu"], famille: ["individuel", "individualisme"] }),
     m(3, "aptes", [syn("capables"), assoc("service")], { variantes: ["apte"], famille: ["aptitude", "inapte"] }),
     m(4, "mutations", [syn("transformations"), assoc("génétiques")], { variantes: ["mutation"], famille: ["muter", "mutant"] }),
     m(5, "singe", [assoc("primate", "genre"), assoc("banane")], { famille: ["singer", "singerie"] }),
@@ -300,8 +300,8 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
   difficile("e-464", "Les travaux de Becquerel", "Certains {1}, comme ceux de l'{2}, émettent des {3} ; on mesure leur {4} au compteur Geiger ; le {5} dure des millénaires. Quel est ce phénomène ?", "la radioactivité", ["radioactivité", "radioactivite"], [
     m(1, "atomes", [syn("particules"), assoc("crochus")], { variantes: ["atome"], famille: ["atomique"] }),
     m(2, "uranium", [assoc("plutonium", "voisin"), assoc("enrichi")]),
-    m(3, "rayons", [syn("rais"), assoc("supermarché")], { variantes: ["rayon"], famille: ["rayonner", "rayonnement"] }),
-    m(4, "intensité", [syn("vigueur"), inc("hiver", "été", "té", "été", "fin")], { variantes: ["intensite"], famille: ["intense", "intensifier"] }),
+    m(3, "rayons", [syn("rais"), inc("do", "ré", "ra", "ré")], { variantes: ["rayon"], famille: ["rayonner", "rayonnement"] }),
+    m(4, "intensité", [syn("vigueur"), inc("extérieur", "intérieur", "int", "int")], { variantes: ["intensite"], famille: ["intense", "intensifier"] }),
     m(5, "danger", [syn("péril"), inc("molaire", "dent", "dan", "den")], { famille: ["dangereux", "dangerosité"] }),
   ]),
   difficile("e-465", "La pierre de Magnésie", "L'{1} attire le {2} ; l'{3} de la boussole pointe vers le {4} ; la Terre a deux {5}. Quel est ce phénomène ?", "le magnétisme", ["magnétisme", "magnetisme"], [
@@ -341,7 +341,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
   ]),
   difficile("e-470", "Je ne suis rien", "Sans {1} ni {2}, il connaît ses {3} et reste {4} jusque dans le {5}. Quelle est cette vertu ?", "l'humilité", ["humilité", "humilite", "la modestie"], [
     m(1, "orgueil", [syn("fierté"), inc("argent", "or", "or")], { famille: ["orgueilleux"] }),
-    m(2, "arrogance", [syn("morgue"), assoc("hautain")], { famille: ["arrogant"] }),
+    m(2, "arrogance", [syn("morgue"), inc("septième", "art", "ar", "art")], { famille: ["arrogant"] }),
     m(3, "limites", [syn("bornes"), assoc("vitesse")], { variantes: ["limite"], famille: ["limiter", "illimité", "limitation"] }),
     m(4, "modeste", [syn("effacé"), assoc("Moussorgski")], { famille: ["modestie", "modestement"] }),
     m(5, "succès", [syn("réussite"), assoc("fou")], { variantes: ["succes"] }),
@@ -363,20 +363,20 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
   difficile("e-473", "Bof...", "Sans {1} ni {2}, il reste {3} à tout ; rien n'éveille son {4} ; on le dit {5}. Quel est cet état ?", "l'apathie", ["apathie", "l'apathique", "apathique", "l'indolence"], [
     m(1, "énergie", [syn("dynamisme"), assoc("solaire")], { variantes: ["energie"], famille: ["énergique", "énergétique"] }),
     m(2, "envie", [syn("désir"), assoc("jalousie")], { famille: ["envier", "envieux"] }),
-    m(3, "indifférent", [syn("insensible"), assoc("froid")], { variantes: ["indifferent"], famille: ["différence", "indifférence", "différent"] }),
-    m(4, "intérêt", [syn("attrait"), assoc("banque")], { variantes: ["interet"], famille: ["intéresser", "intéressant"] }),
+    m(3, "indifférent", [syn("insensible"), inc("out", "in", "in")], { variantes: ["indifferent"], famille: ["différence", "indifférence", "différent"] }),
+    m(4, "intérêt", [syn("attrait"), inc("extérieur", "intérieur", "int", "int")], { variantes: ["interet"], famille: ["intéresser", "intéressant"] }),
     m(5, "amorphe", [syn("avachi"), assoc("cristal")]),
   ]),
   difficile("e-474", "La peur de l'autre", "Il se méfie de l'{1}, rejette les {2}, veut fermer les {3} ; nourri de {4}, il prône le {5} sur soi. Quelle est cette attitude ?", "la xénophobie", ["xénophobie", "xenophobie", "le xénophobe", "xénophobe"], [
     m(1, "étranger", [syn("inconnu"), assoc("Camus")], { variantes: ["etranger"], famille: ["étrange", "étrangeté"] }),
-    m(2, "immigrés", [syn("migrants"), assoc("clandestins")], { variantes: ["immigré", "immigres"], famille: ["immigration", "émigré", "immigrer"] }),
+    m(2, "immigrés", [syn("migrants"), inc("out", "in", "im", "in")], { variantes: ["immigré", "immigres"], famille: ["immigration", "émigré", "immigrer"] }),
     m(3, "frontières", [syn("lisières"), assoc("douane")], { variantes: ["frontière", "frontieres"], famille: ["frontalier"] }),
     m(4, "préjugés", [syn("stéréotypes"), inc("champs", "prés", "pré")], { variantes: ["préjugé", "prejuges"], famille: ["juger", "jugement"] }),
     m(5, "repli", [syn("retraite"), inc("matelas", "lit", "li", "lit", "fin")], { famille: ["replier", "plier"] }),
   ]),
   difficile("e-475", "Le village global", "Le {1} traverse les {2} ; les {3} se délocalisent ; les {4} réagissent d'un bout à l'autre de la {5}. Quel est ce phénomène ?", "la mondialisation", ["mondialisation"], [
     m(1, "commerce", [syn("négoce"), assoc("équitable")], { famille: ["commercial", "commerçant"] }),
-    m(2, "océans", [syn("mers"), assoc("Pacifique")], { variantes: ["océan", "oceans"], famille: ["océanique"] }),
+    m(2, "océans", [syn("mers"), inc("bas", "haut", "o", "au")], { variantes: ["océan", "oceans"], famille: ["océanique"] }),
     m(3, "usines", [syn("fabriques"), assoc("cheminées")], { variantes: ["usine"], famille: ["usinage", "usiner"] }),
     m(4, "marchés", [syn("foires"), inc("lundi", "mardi", "mar")], { variantes: ["marché", "marches"], famille: ["marchand", "marchander"] }),
     m(5, "planète", [assoc("astre", "genre"), assoc("bleue")], { variantes: ["planete"], famille: ["planétaire"] }),

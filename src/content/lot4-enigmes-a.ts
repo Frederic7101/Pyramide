@@ -34,7 +34,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
     m(5, "thé", [assoc("tisane", "voisin"), inc("hiver", "été", "thé", "té", "fin")], { variantes: ["the"], famille: ["théière"] }),
   ]),
   e("e-403", "Pôle Nord de la cuisine", "Dans la cuisine, cette grande {1} blanche garde au {2} le {3}, les {4} et le {5}.", "le réfrigérateur", ["réfrigérateur", "refrigerateur", "frigo", "le frigo", "frigidaire", "le frigidaire"], [
-    m(1, "armoire", [syn("placard"), inc("toi", "moi", "moi", "moi", "milieu")]),
+    m(1, "armoire", [syn("placard"), inc("septième", "art", "ar", "art")]),
     m(2, "frais", [syn("frisquet"), inc("sœur", "frère", "frai", "frè")], { variantes: ["fraîche", "fraiche"], famille: ["fraîcheur", "rafraîchir"] }),
     m(3, "beurre", [assoc("margarine", "voisin"), inc("courage", "peur", "eurre", "eur", "fin")], { famille: ["beurrer", "beurrier"] }),
     m(4, "yaourts", [assoc("Danone", "marque"), inc("long", "court", "ourts", "ourt", "fin")], { variantes: ["yaourt", "yogourt", "yoghourt"] }),
@@ -71,13 +71,13 @@ export const LOT4A_ENIGMES: Enigme[] = [
   e("e-408", "Petite ouvrière", "Dans sa {1}, elle sert sa {2} ; {3}, elle porte des {4} plus lourdes qu'elle et ne prête rien à la {5}.", "la fourmi", ["fourmi", "une fourmi"], [
     m(1, "colonie", [syn("communauté"), assoc("vacances"), inc("glue", "colle", "col")], { famille: ["colon", "coloniser", "colonial"] }),
     m(2, "reine", [syn("souveraine"), inc("caribou", "renne", "reine", "renne")], { famille: ["régner", "règne", "régent"] }),
-    m(3, "infatigable", [syn("inlassable")], { famille: ["fatigue", "fatiguer", "fatigant"] }),
+    m(3, "infatigable", [syn("inlassable"), inc("out", "in", "in")], { famille: ["fatigue", "fatiguer", "fatigant"] }),
     m(4, "charges", [syn("fardeaux"), inc("tank", "char", "char")], { variantes: ["charge"], famille: ["charger", "chargement", "décharger"] }),
     m(5, "cigale", [assoc("grillon", "voisin"), assoc("Provence"), inc("cinq", "six", "ci", "si")]),
   ]),
   e("e-409", "Petite pelote vivante", "Il hiberne sous un {1} de feuilles et croque des {2} la nuit ; menacé, il se roule en {3} et dresse ses {4} ; hélas, la {5} lui est souvent fatale.", "le hérisson", ["hérisson", "herisson", "un hérisson"], [
     m(1, "tas", [syn("monceau"), inc("soucoupe", "tasse", "tas")], { famille: ["entasser", "tasser"] }),
-    m(2, "insectes", [assoc("scarabée", "exemple"), assoc("antennes")], { variantes: ["insecte"], famille: ["insecticide"] }),
+    m(2, "insectes", [assoc("scarabée", "exemple"), inc("out", "in", "in")], { variantes: ["insecte"], famille: ["insecticide"] }),
     m(3, "boule", [syn("sphère"), inc("coq", "poule", "oule", undefined, "fin")], { famille: ["boulet", "boulette", "bouler"] }),
     m(4, "épines", [syn("piquants"), inc("Popeye", "épinards", "épin")], { variantes: ["épine", "epines"], famille: ["épineux", "aubépine"] }),
     m(5, "route", [syn("chemin"), assoc("nationale")], { famille: ["routier", "autoroute", "déroute"] }),
@@ -94,7 +94,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
     m(2, "poussière", [assoc("cendre", "voisin"), assoc("plumeau"), inc("index", "pouce", "pous", "pouc")], { variantes: ["poussiere"], famille: ["poussiéreux", "dépoussiérer", "poudre"] }),
     m(3, "poils", [syn("duvet"), assoc("rasoir"), inc("casserole", "poêle", "poil", "poêl")], { variantes: ["poil"], famille: ["poilu", "épiler"] }),
     m(4, "bruit", [syn("vacarme"), inc("jour", "nuit", "uit", undefined, "fin")], { famille: ["bruyant", "bruitage", "ébruiter"] }),
-    m(5, "sac", [syn("besace"), assoc("poubelle")], { famille: ["sacoche", "sachet"] }),
+    m(5, "sac", [syn("besace"), inc("ta", "sa", "sa")], { famille: ["sacoche", "sachet"] }),
   ]),
   e("e-412", "Rien ne sert de courir", "Sous sa {1} couverte d'{2}, elle peut vivre {3} ans, broute les {4} tombées et, chez La Fontaine, bat le {5} à la course.", "la tortue", ["tortue", "une tortue"], [
     m(1, "carapace", [syn("cuirasse"), inc("rond", "carré", "car")]),

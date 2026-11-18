@@ -166,7 +166,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(5, "service", [syn("engagement"), assoc("militaire"), inc("biche", "cerf", "ser", "cer")], { famille: ["servir", "serveur", "serviteur"] }),
   ]),
   e("e-447", "Faire un vœu", "On souffle les {1} plantées dans le {2} ; tout le monde chante en {3} ; on déballe les {4} ; et l'on compte une {5} de plus.", "l'anniversaire", ["anniversaire", "un anniversaire"], [
-    m(1, "bougies", [syn("chandelles"), assoc("cire")], { variantes: ["bougie"] }),
+    m(1, "bougies", [syn("chandelles"), inc("chèvre", "bouc", "bou", "bouc")], { variantes: ["bougie"] }),
     m(2, "gâteau", [syn("pâtisserie"), inc("tard", "tôt", "teau", "tôt", "fin")], { variantes: ["gateau", "gâteaux"] }),
     m(3, "chœur", [syn("chorale"), assoc("enfants"), inc("pique", "cœur", "chœur", "cœur")], { variantes: ["choeur", "chœurs"], famille: ["choral", "choriste"] }),
     m(4, "paquets", [syn("colis"), inc("maman", "papa", "pa")], { variantes: ["paquet"], famille: ["empaqueter"] }),
