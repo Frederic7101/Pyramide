@@ -42,7 +42,7 @@ export const LOT3_ENIGMES: Enigme[] = [
   e("e-304", "Faux dévot", "Sous le {1} de la vertu se cache la {2} ; Tartuffe en est le {3} ; ses {4} sont des larmes de {5}.", "l'hypocrisie", ["hypocrisie", "l'hypocrite", "hypocrite"], [
     m(1, "masque", [syn("loup"), assoc("carnaval")], { famille: ["masquer", "mascarade"] }),
     m(2, "duplicité", [syn("fausseté"), assoc("Janus")], { variantes: ["duplicite"], famille: ["double", "dupliquer", "duplicata"] }),
-    m(3, "parangon", [syn("modèle"), assoc("vertu")], { famille: ["parangonner"] }),
+    m(3, "parangon", [syn("modèle"), inc("cousin", "parent", "paran", "paren")], { famille: ["parangonner"] }),
     m(4, "simagrées", [syn("minauderies"), assoc("grimaces"), inc("sommet", "cime", "sim", "cim")], { variantes: ["simagrée", "simagrees"] }),
     m(5, "crocodile", [assoc("caïman", "voisin"), assoc("Nil")], { variantes: ["crocodiles"] }),
   ]),
@@ -55,7 +55,7 @@ export const LOT3_ENIGMES: Enigme[] = [
   ]),
   e("e-306", "Un seul jour", "Sorti d'une {1}, je danse au-dessus de la {2} ; ma vie {3} fait de moi le symbole de la {4} ; le soir venu, je dois {5}.", "l'éphémère", ["éphémère", "ephemere", "un éphémère"], [
     m(1, "larve", [assoc("asticot", "exemple"), assoc("chenille", "exemple"), inc("bacon", "lard", "lar")], { famille: ["larvaire", "larvé"] }),
-    m(2, "rivière", [assoc("fleuve", "voisin"), assoc("berge")], { variantes: ["riviere"], famille: ["rive", "riverain", "arriver"] }),
+    m(2, "rivière", [syn("fleuve"), inc("pleurer", "rire", "ri")], { variantes: ["riviere"], famille: ["rive", "riverain", "arriver"] }),
     m(3, "fugace", [syn("passagère"), inc("rage", "fureur", "fu")], { famille: ["fuir", "fugue", "fugitif"] }),
     m(4, "précarité", [syn("fragilité"), assoc("emploi"), inc("prairie", "pré", "pré")], { variantes: ["precarite"], famille: ["précaire", "prier", "prière"] }),
     m(5, "périr", [syn("mourir"), inc("mère", "père", "pér")], { variantes: ["perir"] }),
@@ -71,7 +71,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(1, "rigoureux", [syn("strict"), assoc("hiver")], { variantes: ["rigoureuse"], famille: ["rigueur", "rigide", "rigidité"] }),
     m(2, "faille", [syn("brèche"), assoc("sismique")], { famille: ["faillir", "faillite", "défaillance"] }),
     m(3, "prémisses", [syn("postulats"), assoc("syllogisme")], { variantes: ["prémisse", "premisses"], famille: ["mettre", "émettre", "promesse"] }),
-    m(4, "conclusion", [syn("déduction"), contraire("introduction")], { famille: ["conclure", "inclure", "exclure", "clore", "clos"] }),
+    m(4, "conclusion", [syn("déduction"), inc("pour", "contre", "con")], { famille: ["conclure", "inclure", "exclure", "clore", "clos"] }),
     m(5, "piège", [syn("traquenard"), assoc("souris")], { variantes: ["piege"], famille: ["piéger", "pied"] }),
   ]),
   e("e-309", "Nature morte", "Un {1} posé près d'une {2} éteinte, un {3} renversé, des fleurs {4} : tout rappelle la {5} de la vie.", "une vanité", ["vanité", "la vanité", "vanite"], [
@@ -83,7 +83,7 @@ export const LOT3_ENIGMES: Enigme[] = [
   ]),
   e("e-310", "Obscure clarté", "Cette lueur qui tombe des {1} unit deux termes {2} ; cette figure de {3} cultive le {4} et ravit les amateurs de {5}.", "l'oxymore", ["oxymore", "un oxymore", "oxymoron"], [
     m(1, "étoiles", [syn("astres"), assoc("firmament")], { variantes: ["étoile", "etoiles"], famille: ["étoilé", "stellaire", "constellation"] }),
-    m(2, "contradictoires", [syn("opposés"), assoc("débat")], { variantes: ["contradictoire"], famille: ["contredire", "dire", "diction", "contradiction"] }),
+    m(2, "contradictoires", [syn("opposés"), inc("pour", "contre", "contr", "contre")], { variantes: ["contradictoire"], famille: ["contredire", "dire", "diction", "contradiction"] }),
     m(3, "style", [syn("manière"), assoc("Flaubert")], { famille: ["styliste", "stylo", "stylet"] }),
     m(4, "paradoxe", [syn("antinomie"), assoc("Zénon"), inc("ombrelle", "parasol", "para")], { famille: ["doxa", "orthodoxe", "hétérodoxe"] }),
     m(5, "rhétorique", [syn("éloquence"), assoc("Cicéron")], { variantes: ["rhetorique"], famille: ["rhéteur"] }),
@@ -124,7 +124,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(5, "évocation", [syn("rappel"), inc("régression", "évolution", "évo")], { variantes: ["evocation"], famille: ["évoquer", "voix", "vocal", "invoquer"] }),
   ]),
   e("e-316", "Femme aux yeux bandés", "Une femme tenant une {1} et un {2} : voici la {3} figurée ; l'{4} rend visible une idée {5}.", "l'allégorie", ["allégorie", "allegorie", "une allégorie"], [
-    m(1, "balance", [syn("bascule"), assoc("plateaux")], { famille: ["balancer", "balancier"] }),
+    m(1, "balance", [syn("bascule"), inc("haut", "bas", "ba")], { famille: ["balancer", "balancier"] }),
     m(2, "glaive", [syn("épée"), assoc("centurion")], { famille: ["gladiateur"] }),
     m(3, "justice", [syn("équité"), assoc("tribunal")], { famille: ["juste", "justicier", "injustice", "juge", "juridique"] }),
     m(4, "artiste", [syn("créateur"), assoc("atelier"), inc("veine", "artère", "art")], { famille: ["art", "artisan", "artistique"] }),
@@ -194,7 +194,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(5, "purification", [assoc("ablutions", "exemple"), assoc("encens")], { famille: ["pur", "purifier", "pureté", "purger"] }),
   ]),
   e("e-326", "La lanterne de Diogène", "Le philosophe vivait dans un {1} ; il méprisait les {2} et l'{3} ; son {4} provocante choquait les {5} d'Athènes : quelle est sa doctrine ?", "le cynisme", ["cynisme"], [
-    m(1, "tonneau", [syn("fût"), assoc("vin")], { famille: ["tonnelier", "tonnelle", "tonne"] }),
+    m(1, "tonneau", [syn("fût"), inc("mon", "ton", "ton")], { famille: ["tonnelier", "tonnelle", "tonne"] }),
     m(2, "conventions", [syn("usages"), assoc("Genève"), inc("invité", "convive", "conv")], { variantes: ["convention"], famille: ["convenir", "venir", "conventionnel"] }),
     m(3, "argent", [syn("fric"), assoc("Harpagon")], { famille: ["argenté", "argenterie", "argentin"] }),
     m(4, "impudence", [syn("effronterie"), inc("taxe", "impôt", "imp")], { famille: ["pudeur", "pudique", "impudique", "impudent"] }),
@@ -211,7 +211,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(1, "laiton", [assoc("cuivre", "voisin"), assoc("zinc"), inc("beau", "laid", "lai")]),
     m(2, "hauteur", [syn("altitude"), inc("bas", "haut", "hau")], { famille: ["haut", "hausser", "exhausser"] }),
     m(3, "savants", [syn("érudits"), assoc("Nobel")], { variantes: ["savant"], famille: ["savoir"] }),
-    m(4, "pilotes", [syn("timoniers"), assoc("avion")], { variantes: ["pilote"], famille: ["piloter", "pilotage"] }),
+    m(4, "pilotes", [syn("timoniers"), inc("face", "pile", "pil")], { variantes: ["pilote"], famille: ["piloter", "pilotage"] }),
     m(5, "point", [syn("position"), assoc("virgule")], { famille: ["pointe", "pointu", "ponctuel", "ponctuation"] }),
   ]),
   e("e-329", "Bernin et Borromini", "Cet art de la {1} aime les {2} et les colonnes {3} ; il cultive le {4} et le goût de l'{5}.", "le baroque", ["baroque", "l'art baroque"], [
@@ -251,10 +251,10 @@ export const LOT3_ENIGMES: Enigme[] = [
   ]),
   e("e-334", "Le tribun", "Le tribun sait {1} la plèbe et promettre monts et {2} ; ses {3} {4} enflamment la {5} : voilà sa méthode.", "la démagogie", ["démagogie", "demagogie"], [
     m(1, "flatter", [syn("cajoler"), assoc("corbeau")], { famille: ["flatteur", "flatterie"] }),
-    m(2, "merveilles", [syn("prodiges"), assoc("Alice")], { variantes: ["merveille"], famille: ["merveilleux", "émerveiller", "miracle"] }),
-    m(3, "discours", [syn("harangues"), assoc("tribune")], { famille: ["discourir", "courir", "cours"] }),
+    m(2, "merveilles", [syn("prodiges"), inc("père", "mère", "mer", "mèr")], { variantes: ["merveille"], famille: ["merveilleux", "émerveiller", "miracle"] }),
+    m(3, "discours", [syn("harangues"), inc("neuf", "dix", "dis", "dix")], { famille: ["discourir", "courir", "cours"] }),
     m(4, "populistes", [contraire("élitistes"), assoc("tribuns"), inc("cuisine", "popote", "pop")], { variantes: ["populiste"], famille: ["peuple", "populaire", "population"] }),
-    m(5, "foule", [syn("multitude"), assoc("cohue")], { famille: ["fouler", "foulée", "refouler"] }),
+    m(5, "foule", [syn("multitude"), inc("dingue", "fou", "fou")], { famille: ["fouler", "foulée", "refouler"] }),
   ]),
   e("e-335", "Querelle des images", "À Byzance, l'{1} faisait briser les {2} ; aujourd'hui, l'esprit {3} aime {4} les {5} établis.", "un iconoclaste", ["iconoclaste", "l'iconoclaste", "iconoclasme"], [
     m(1, "empereur", [syn("césar"), assoc("Napoléon")], { famille: ["empire", "impérial", "impératrice"] }),

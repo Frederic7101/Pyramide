@@ -49,7 +49,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
   e("e-530", "Un plat qui se mange froid", "Trahi, il ne pardonne pas l'{1} ; son {2} grandit au château d'If ; Monte-Cristo prépare ses {3} avec une froideur {4} : le {5} des traîtres sera exemplaire.", "la vengeance", ["vengeance", "la revanche"], [
     m(1, "affront", [syn("outrage"), assoc("laver")], { famille: ["front", "affronter"] }),
     m(2, "ressentiment", [syn("rancœur"), inc("similitude", "ressemblance", "ressen", "ressem")], { famille: ["ressentir", "sentir", "sentiment"] }),
-    m(3, "représailles", [syn("rétorsions"), assoc("guerre")], { variantes: ["represailles"] }),
+    m(3, "représailles", [syn("rétorsions"), inc("do", "ré", "ré")], { variantes: ["represailles"] }),
     m(4, "implacable", [syn("inexorable"), assoc("ennemi")]),
     m(5, "châtiment", [syn("punition"), assoc("crime"), inc("félin", "chat", "chat")], { variantes: ["chatiment"], famille: ["châtier"] }),
   ]),
@@ -86,20 +86,20 @@ export const LOT5B_ENIGMES: Enigme[] = [
     m(2, "alliance", [syn("anneau"), assoc("OTAN")], { famille: ["allier", "allié"] }),
     m(3, "témoins", [syn("garants"), assoc("relais")], { variantes: ["témoin", "temoins"], famille: ["témoigner", "témoignage"] }),
     m(4, "trousseau", [syn("linge"), assoc("clés")]),
-    m(5, "noces", [syn("épousailles"), assoc("or")], { variantes: ["noce"] }),
+    m(5, "noces", [syn("épousailles"), inc("vos", "nos", "no", "nos")], { variantes: ["noce"] }),
   ]),
   e("e-536", "Je sens la chair fraîche", "Chaussé de {1} de sept lieues, ce {2} rêve de {3} sept frères ; il égorge ses filles, trompé par leurs {4}, échangées par le petit dernier, celui des {5}.", "l'ogre", ["ogre", "un ogre"], [
     m(1, "bottes", [assoc("cuissardes", "exemple"), assoc("éperons")], { variantes: ["botte"], famille: ["botté", "bottine"] }),
     m(2, "colosse", [syn("géant"), assoc("Rhodes")], { famille: ["colossal"] }),
     m(3, "dévorer", [syn("engloutir"), assoc("livres")], { variantes: ["devorer"], famille: ["vorace", "dévoreur"] }),
-    m(4, "couronnes", [syn("diadèmes"), assoc("rois")], { variantes: ["couronne"], famille: ["couronner", "couronnement"] }),
+    m(4, "couronnes", [syn("diadèmes"), inc("nuque", "cou", "cou")], { variantes: ["couronne"], famille: ["couronner", "couronnement"] }),
     m(5, "cailloux", [syn("pierres"), assoc("Poucet")], { variantes: ["caillou"], famille: ["caillouteux"] }),
   ]),
   e("e-537", "Maître Corbeau", "Ce court {1} met en scène des {2} qui parlent ; écrit en {3}, il se clôt sur une {4} ; La Fontaine y cherche à plaire et à {5}.", "la fable", ["fable", "l'apologue"], [
     m(1, "récit", [syn("narration"), inc("corail", "récif", "réci")], { variantes: ["recit"], famille: ["réciter", "récitation"] }),
     m(2, "animaux", [syn("bêtes"), assoc("zoo")], { famille: ["animal", "animalier"] }),
     m(3, "vers", [assoc("alexandrins", "exemple"), assoc("rimes"), inc("rouge", "vert", "ver")], { famille: ["versification", "versifier"] }),
-    m(4, "morale", [syn("leçon"), assoc("histoire")], { famille: ["moral", "moralité", "moraliste"] }),
+    m(4, "morale", [syn("leçon"), inc("vie", "mort", "mor")], { famille: ["moral", "moralité", "moraliste"] }),
     m(5, "instruire", [syn("éduquer"), assoc("juge")], { famille: ["instruction", "instruit", "instructeur"] }),
   ]),
   e("e-538", "Ronsard pour Hélène", "Deux {1}, deux {2}, des {3} embrassées et une {4} saisissante : ce poème {5} fut le favori de la Pléiade.", "le sonnet", ["sonnet", "un sonnet"], [
@@ -112,7 +112,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
   e("e-539", "Attaché au mât", "Perchée sur les {1}, elle lance son {2} pour {3} les {4} qui passent ; Andersen lui prête une {5} de poisson.", "la sirène", ["sirène", "sirene", "les sirènes"], [
     m(1, "écueils", [syn("récifs"), assoc("obstacles")], { variantes: ["écueil", "ecueils"] }),
     m(2, "chant", [syn("mélodie"), assoc("cygne")], { famille: ["chanter", "chanson", "chanteur"] }),
-    m(3, "charmer", [syn("envoûter"), assoc("serpent")], { famille: ["charme", "charmant", "charmeur"] }),
+    m(3, "charmer", [syn("envoûter"), inc("tank", "char", "char")], { famille: ["charme", "charmant", "charmeur"] }),
     m(4, "matelots", [syn("marins"), assoc("rayures"), inc("papa", "maman", "ma")], { variantes: ["matelot"] }),
     m(5, "queue", [syn("file"), assoc("comète")]),
   ]),
@@ -135,7 +135,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
     m(2, "pureté", [syn("innocence"), assoc("cristal")], { variantes: ["purete"], famille: ["pur", "purifier", "purification"] }),
     m(3, "vierge", [syn("pucelle"), assoc("Marie")], { famille: ["virginité", "virginal"] }),
     m(4, "blanc", [syn("immaculé"), assoc("neige")], { variantes: ["blanche"], famille: ["blancheur", "blanchir"] }),
-    m(5, "fabuleux", [syn("mythique"), assoc("destin")], { famille: ["fable", "fabuliste"] }),
+    m(5, "fabuleux", [syn("mythique"), inc("mi", "fa", "fa")], { famille: ["fable", "fabuliste"] }),
   ]),
   e("e-543", "Piqûre fatale", "Sa roue tourne et le {1} se garnit de {2} ; le pied presse la {3} ; la {4} y passe ses veillées ; la Belle s'y pique et tombe dans un long {5}.", "le rouet", ["rouet"], [
     m(1, "fuseau", [assoc("bobine", "voisin"), assoc("horaire")]),
@@ -146,7 +146,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
   ]),
   e("e-544", "La voix de son maître", "Un grand {1} de cuivre, une {2} à tourner, une {3} qui court sur le {4} ; le son grésille quand il est {5}.", "le gramophone", ["gramophone", "le phonographe", "phonographe"], [
     m(1, "pavillon", [syn("drapeau"), assoc("oreille")]),
-    m(2, "manivelle", [syn("poignée"), assoc("orgue")]),
+    m(2, "manivelle", [syn("poignée"), inc("papa", "maman", "ma")]),
     m(3, "aiguille", [assoc("fil", "paire"), assoc("montre")], { famille: ["aiguillon", "aiguiser"] }),
     m(4, "disque", [syn("vinyle"), assoc("platine")], { famille: ["discothèque"] }),
     m(5, "rayé", [syn("strié"), assoc("zèbre"), assoc("carte")], { variantes: ["raye"], famille: ["raie", "rayure", "rayer"] }),

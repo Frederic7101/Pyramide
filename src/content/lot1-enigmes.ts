@@ -107,7 +107,7 @@ export const LOT1_ENIGMES: Enigme[] = [
     m(1, "toits", [syn("couvertures"), assoc("tuiles"), inc("moi", "toi", "toi")], { variantes: ["toit"], famille: ["toiture"] }),
     m(2, "boules", [syn("sphères"), inc("Bill", "Boule", "bou", "Bou")], { variantes: ["boule"], famille: ["boulet", "boulette", "boulier"] }),
     // oiseaux : pas d'incitation évidente sur [wa] ; « volatiles » + « hirondelles » suffisent.
-    m(3, "oiseaux", [syn("volatiles"), assoc("hirondelles")], { variantes: ["oiseau"], famille: ["oiselet", "oiselier", "oisellerie"] }),
+    m(3, "oiseaux", [syn("volatiles"), inc("jars", "oie", "oi")], { variantes: ["oiseau"], famille: ["oiselet", "oiselier", "oisellerie"] }),
     m(4, "cheminée", [syn("âtre"), inc("sentier", "chemin", "chem")], { variantes: ["cheminee"] }),
     m(5, "décembre", [assoc("mois", "genre"), assoc("Noël"), inc("monter", "descendre", "décem", "descen")], { variantes: ["decembre"], famille: ["décimal", "décennie", "décembriste"] }),
   ]),
