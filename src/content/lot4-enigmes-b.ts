@@ -49,7 +49,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
   e("e-430", "Hotte sur le dos", "Dans son {1} tiré par des {2}, il descend par la {3} et dépose les {4} au pied du {5}.", "le père Noël", ["père Noël", "pere noel", "le pere noel", "papa Noël"], [
     m(1, "traîneau", [assoc("luge", "voisin"), assoc("chiens"), inc("vos", "nos", "neau", "nos", "fin")], { variantes: ["traineau"], famille: ["traîner", "traîne"] }),
     m(2, "rennes", [assoc("cervidés", "genre"), inc("roi", "reine", "ren", "rein")], { variantes: ["renne"] }),
-    m(3, "cheminée", [syn("âtre"), assoc("ramoneur")], { variantes: ["cheminee"] }),
+    m(3, "cheminée", [syn("âtre"), inc("sentier", "chemin", "chemin")], { variantes: ["cheminee"] }),
     m(4, "cadeaux", [syn("présents"), inc("aîné", "cadet", "cad")], { variantes: ["cadeau"] }),
     m(5, "sapin", [assoc("conifère", "genre"), assoc("guirlande"), inc("vin", "pain", "pin", "pain", "fin")], { variantes: ["sapins"], famille: ["sapinière"] }),
   ]),
@@ -120,7 +120,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(1, "bras", [assoc("jambe", "paire"), assoc("droit")], { famille: ["brassard", "embrasser", "bracelet"] }),
     m(2, "doigts", [assoc("orteils", "paire"), assoc("bague")], { variantes: ["doigt"], famille: ["doigté", "digital"] }),
     m(3, "pouce", [assoc("index", "voisin"), inc("tirer", "pousser", "pouc", "pouss")]),
-    m(4, "paume", [contraire("dos"), assoc("lignes")]),
+    m(4, "paume", [contraire("dos"), inc("poire", "pomme", "paume", "pomme")]),
     m(5, "gant", [assoc("moufle", "voisin"), inc("Mahatma", "Gandhi", "gan")], { variantes: ["gants"], famille: ["ganter", "gantier"] }),
   ]),
   e("e-441", "Soldat du feu", "Au son de la {1}, il enfile son {2}, saute dans le {3} et déroule le {4} ; il sauve aussi les {5} perchés dans les arbres.", "le pompier", ["pompier", "un pompier", "les pompiers", "sapeur-pompier"], [
@@ -132,7 +132,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
   ]),
   e("e-442", "Noires et blanches", "Ses {1} cachent des {2} qui frappent les cordes ; on s'assoit sur un {3} pour jouer ses {4} ; Chopin en était un {5}.", "le piano", ["piano", "un piano"], [
     m(1, "touches", [syn("boutons"), assoc("clavier"), inc("rien", "tout", "tou")], { variantes: ["touche"], famille: ["toucher", "attouchement"] }),
-    m(2, "marteaux", [assoc("enclume", "paire"), inc("épouse", "mari", "mar")], { variantes: ["marteau"], famille: ["marteler", "martèlement"] }),
+    m(2, "marteaux", [assoc("enclume", "paire"), inc("époux", "mari", "mar")], { variantes: ["marteau"], famille: ["marteler", "martèlement"] }),
     m(3, "tabouret", [assoc("chaise", "voisin"), inc("totem", "tabou", "tabou")]),
     m(4, "gammes", [assoc("arpèges", "voisin"), inc("bêta", "gamma", "gam")], { variantes: ["gamme"] }),
     m(5, "virtuose", [syn("maestro"), inc("point", "virgule", "vir")], { famille: ["virtuosité", "vertu"] }),
@@ -170,12 +170,12 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(2, "gâteau", [syn("pâtisserie"), inc("tard", "tôt", "teau", "tôt", "fin")], { variantes: ["gateau", "gâteaux"] }),
     m(3, "chœur", [syn("chorale"), assoc("enfants"), inc("pique", "cœur", "chœur", "cœur")], { variantes: ["choeur", "chœurs"], famille: ["choral", "choriste"] }),
     m(4, "paquets", [syn("colis"), inc("maman", "papa", "pa")], { variantes: ["paquet"], famille: ["empaqueter"] }),
-    m(5, "ride", [syn("pli"), assoc("front")], { variantes: ["rides"], famille: ["rider", "ridé"] }),
+    m(5, "ride", [syn("pli"), inc("pleurer", "rire", "ri")], { variantes: ["rides"], famille: ["rider", "ridé"] }),
   ]),
   e("e-448", "Dix heures, on sort !", "La {1} sonne ; dans la {2}, on saute à la {3} ou l'on joue aux {4} ; quand il pleut, on reste sous le {5}.", "la récréation", ["récréation", "recreation"], [
     m(1, "cloche", [assoc("carillon", "voisin"), assoc("Pâques"), inc("beau", "moche", "oche", undefined, "fin")], { famille: ["clocher", "clochette"] }),
     m(2, "cour", [assoc("jardin", "paire"), inc("long", "court", "cour")], { famille: ["courtisan", "courtois"] }),
-    m(3, "marelle", [assoc("élastique", "voisin"), assoc("craie"), inc("épouse", "mari", "mar")]),
+    m(3, "marelle", [assoc("élastique", "voisin"), assoc("craie"), inc("époux", "mari", "mar")]),
     m(4, "billes", [assoc("osselets", "voisin"), inc("garçon", "fille", "illes", "ille", "fin")], { variantes: ["bille"] }),
     m(5, "préau", [syn("abri"), assoc("école"), inc("prairie", "pré", "pré")], { variantes: ["preau"] }),
   ]),
@@ -190,7 +190,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(1, "instrument", [syn("outil"), assoc("musique"), inc("papa", "maman", "ment", "man", "fin")], { famille: ["instrumental", "instrumentiste"] }),
     m(2, "populaire", [syn("apprécié"), assoc("Front"), inc("Olive", "Popeye", "pop")], { famille: ["peuple", "population", "popularité"] }),
     m(3, "bretelles", [assoc("ceinture", "voisin"), inc("il", "elle", "elles", "elle", "fin")], { variantes: ["bretelle"] }),
-    m(4, "valse", [assoc("tango", "voisin"), assoc("Strauss")], { famille: ["valser", "valseur"] }),
+    m(4, "valse", [assoc("danse", "genre"), inc("vient", "va", "va")], { famille: ["valser", "valseur"] }),
     m(5, "guinguettes", [syn("buvette"), assoc("Marne"), inc("perte", "gain", "guin", "gain")], { variantes: ["guinguette"] }),
   ]),
 ];

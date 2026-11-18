@@ -34,7 +34,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
     m(5, "thé", [assoc("tisane", "voisin"), inc("hiver", "été", "thé", "té", "fin")], { variantes: ["the"], famille: ["théière"] }),
   ]),
   e("e-403", "Pôle Nord de la cuisine", "Dans la cuisine, cette grande {1} blanche garde au {2} le {3}, les {4} et le {5}.", "le réfrigérateur", ["réfrigérateur", "refrigerateur", "frigo", "le frigo", "frigidaire", "le frigidaire"], [
-    m(1, "armoire", [syn("placard"), assoc("normande")]),
+    m(1, "armoire", [syn("placard"), inc("toi", "moi", "moi", "moi", "milieu")]),
     m(2, "frais", [syn("frisquet"), inc("sœur", "frère", "frai", "frè")], { variantes: ["fraîche", "fraiche"], famille: ["fraîcheur", "rafraîchir"] }),
     m(3, "beurre", [assoc("margarine", "voisin"), inc("courage", "peur", "eurre", "eur", "fin")], { famille: ["beurrer", "beurrier"] }),
     m(4, "yaourts", [assoc("Danone", "marque"), inc("long", "court", "ourts", "ourt", "fin")], { variantes: ["yaourt", "yogourt", "yoghourt"] }),
@@ -63,7 +63,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
   ]),
   e("e-407", "Ciel en colère", "Le {1} gronde, un {2} zèbre le ciel, la {3} tombe à verse ; le chien se cache sous le {4} et l'on éteint l'{5}.", "l'orage", ["orage", "un orage"], [
     m(1, "tonnerre", [assoc("grondement", "voisin"), inc("barrique", "tonneau", "ton")], { famille: ["tonner", "détoner", "détonation"] }),
-    m(2, "éclair", [assoc("foudre", "voisin"), assoc("chocolat")], { variantes: ["eclair"], famille: ["éclairer", "clair", "éclairage"] }),
+    m(2, "éclair", [assoc("foudre", "voisin"), inc("obscur", "clair", "clair", "clair", "fin")], { variantes: ["eclair"], famille: ["éclairer", "clair", "éclairage"] }),
     m(3, "pluie", [syn("averse"), inc("moins", "plus", "plu")], { famille: ["pleuvoir", "pluvieux", "parapluie", "pluvial"] }),
     m(4, "lit", [syn("couche"), assoc("matelas"), inc("bouquin", "livre", "li")], { famille: ["literie", "alité", "s'aliter"] }),
     m(5, "ordinateur", [assoc("souris", "voisin"), assoc("clavier"), inc("argent", "or", "or")], { famille: ["ordonner", "ordre"] }),
@@ -154,7 +154,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
   ]),
   e("e-420", "Prince charmant ?", "Ancien {1}, elle vit près de la {2}, attrape les {3} avec sa {4} et se met à {5} le soir venu.", "la grenouille", ["grenouille", "une grenouille"], [
     m(1, "têtard", [assoc("larve", "genre"), inc("tôt", "tard", "tard", undefined, "fin")], { variantes: ["tetard"], famille: ["tête"] }),
-    m(2, "mare", [syn("étang"), inc("épouse", "mari", "mar")], { famille: ["marécage", "marais"] }),
+    m(2, "mare", [syn("étang"), inc("époux", "mari", "mar")], { famille: ["marécage", "marais"] }),
     m(3, "mouches", [assoc("guêpes", "voisin"), assoc("tapette"), inc("dur", "mou", "mou")], { variantes: ["mouche"], famille: ["moucheron", "moustique"] }),
     m(4, "langue", [assoc("dents", "voisin"), inc("rapide", "lent", "lan", "len")], { famille: ["langage", "linguiste", "lingual"] }),
     m(5, "coasser", [assoc("crier", "genre"), inc("eucalyptus", "koala", "coa", "koa")], { famille: ["coassement"] }),

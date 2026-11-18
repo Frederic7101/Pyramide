@@ -52,7 +52,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
     m(5, "médaille", [syn("décoration"), inc("tes", "mes", "mé")], { variantes: ["medaille"], famille: ["médaillé", "médaillon"] }),
   ]),
   moyen("e-554", "Les frères d'Annonay", "Dans la {1} d'osier, on allume le {2} ; l'{3} chaud gonfle l'{4} ; et l'on s'élève au gré du {5}.", "la montgolfière", ["montgolfière", "montgolfiere", "une montgolfière"], [
-    m(1, "nacelle", [syn("panier"), assoc("dirigeable")]),
+    m(1, "nacelle", [syn("panier"), inc("poivre", "sel", "celle", "sel", "fin")]),
     m(2, "brûleur", [syn("réchaud"), assoc("propane")], { variantes: ["bruleur"], famille: ["brûler", "brûlure", "brûlant"] }),
     m(3, "air", [syn("atmosphère"), assoc("respirer")], { famille: ["aérer", "aérien", "aération"] }),
     m(4, "enveloppe", [syn("pli"), assoc("timbre")], { famille: ["envelopper", "développer"] }),
@@ -116,7 +116,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
   ]),
   moyen("e-563", "Trois minutes pour un œuf", "Les {1} glissent d'une {2} à l'autre par un {3} étroit ; quand tout est tombé, on le {4} : c'est l'image du {5} qui passe.", "le sablier", ["sablier", "un sablier"], [
     m(1, "grains", [syn("particules"), assoc("chapelet")], { variantes: ["grain"], famille: ["granulé", "grainetier"] }),
-    m(2, "ampoule", [assoc("lampe", "voisin"), assoc("cloque")]),
+    m(2, "ampoule", [assoc("lampe", "voisin"), inc("coq", "poule", "poule", "poule", "fin")]),
     m(3, "goulot", [syn("col"), assoc("bouteille")], { famille: ["goulet", "goulée", "gueule"] }),
     m(4, "retourne", [syn("renverse"), assoc("veste")], { famille: ["retourner", "retour", "tourner"] }),
     m(5, "temps", [syn("durée"), assoc("météo")], { famille: ["temporel", "temporaire"] }),
@@ -133,7 +133,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
     m(2, "chevaux", [syn("montures"), assoc("vapeur")], { variantes: ["cheval"], famille: ["chevalin", "chevalier", "chevaucher"] }),
     m(3, "musique", [syn("mélodie"), assoc("solfège")], { famille: ["musical", "musicien"] }),
     m(4, "pompon", [assoc("bonnet"), assoc("marin")], { famille: ["pomponner"] }),
-    m(5, "tour", [syn("rotation"), assoc("Eiffel")], { famille: ["tourner", "tournée", "tourelle"] }),
+    m(5, "tour", [syn("rotation"), inc("Eiffel", "tour", "tour")], { famille: ["tourner", "tournée", "tourelle"] }),
   ]),
   moyen("e-566", "Grasse", "Dans un {1} de cristal, une {2} de rose ; ses {3} de tête s'envolent ; un {4} l'a composé ; il laisse un {5} derrière lui.", "le parfum", ["parfum", "un parfum"], [
     m(1, "flacon", [syn("fiole"), assoc("ivresse")], { famille: ["flasque"] }),
@@ -159,7 +159,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
   moyen("e-569", "Bel canto", "Sur un {1} en italien, la {2} et le {3} s'aiment ; l'{4} joue dans la fosse ; au dernier {5}, tout finit mal.", "l'opéra", ["opéra", "opera", "un opéra"], [
     m(1, "livret", [syn("carnet"), inc("matelas", "lit", "li")], { famille: ["livre", "livresque"] }),
     m(2, "soprano", [assoc("alto", "voisin"), assoc("cantatrice")], {}),
-    m(3, "ténor", [assoc("baryton", "voisin"), assoc("barreau")], { variantes: ["tenor"] }),
+    m(3, "ténor", [assoc("baryton", "voisin"), inc("argent", "or", "or", "or", "fin")], { variantes: ["tenor"] }),
     m(4, "orchestre", [syn("formation"), inc("argent", "or", "or")], { famille: ["orchestrer", "orchestration"] }),
     m(5, "acte", [assoc("scène"), assoc("notaire")], { famille: ["acteur", "action", "agir"] }),
   ]),
@@ -194,7 +194,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
   moyen("e-574", "Cabosse", "On fait sécher les {1}, on broie le {2}, on coule la {3}, on la casse en {4} ; à Pâques, on en fait des {5}.", "le chocolat", ["chocolat", "du chocolat"], [
     m(1, "fèves", [assoc("haricots", "voisin"), assoc("galette")], { variantes: ["fève", "feves"] }),
     m(2, "cacao", [assoc("Banania", "marque"), assoc("beurre")], { famille: ["cacaoyer", "cacaotier"] }),
-    m(3, "tablette", [syn("étagère"), assoc("tactile")], { famille: ["table", "tableau"] }),
+    m(3, "tablette", [syn("étagère"), inc("chaise", "table", "tabl", "table")], { famille: ["table", "tableau"] }),
     m(4, "carrés", [assoc("losanges"), inc("bus", "car", "car")], { variantes: ["carré", "carres"], famille: ["carrelage", "carreau", "quadrilatère"] }),
     m(5, "œufs", [assoc("poule", "paire"), assoc("omelette")], { variantes: ["œuf", "oeufs", "oeuf"], famille: ["ovale", "ovule"] }),
   ]),
@@ -281,7 +281,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
   difficile("e-386", "Pax Romana", "La {1} d'une {2} sur toutes les autres : son {3} s'étend, ses {4} obéissent, ses {5} se taisent. Comment nomme-t-on cette prépondérance ?", "l'hégémonie", ["hégémonie", "hegemonie"], [
     m(1, "domination", [syn("emprise"), contraire("soumission")], { famille: ["dominer", "dominant", "domaine"] }),
     m(2, "puissance", [syn("force"), assoc("exposant")], { famille: ["puissant", "pouvoir", "impuissance"] }),
-    m(3, "empire", [syn("royaume"), assoc("contre-attaque")], { famille: ["empereur", "impérial", "impératrice"] }),
+    m(3, "empire", [syn("royaume"), inc("meilleur", "pire", "pire", "pire", "fin")], { famille: ["empereur", "impérial", "impératrice"] }),
     m(4, "vassaux", [syn("feudataires"), inc("vient", "va", "va")], { variantes: ["vassal"], famille: ["vassalité", "vasselage"] }),
     m(5, "rivaux", [syn("concurrents"), inc("pleurer", "rire", "ri")], { variantes: ["rival"], famille: ["rivalité", "rivaliser"] }),
   ]),
@@ -358,9 +358,9 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
   difficile("e-397", "Boris Cyrulnik", "Après de terribles {1}, il a su {2} : de sa {3} il a tiré une {4} nouvelle, comme le {5} qui plie mais ne rompt pas. Quelle est cette capacité ?", "la résilience", ["résilience", "resilience"], [
     m(1, "épreuves", [syn("tribulations"), assoc("examen")], { variantes: ["épreuve", "epreuves"], famille: ["éprouver", "éprouvant", "preuve"] }),
     m(2, "rebondir", [syn("ricocher"), assoc("balle")], { famille: ["bondir", "rebond", "bond"] }),
-    m(3, "blessure", [syn("plaie"), assoc("pansement")], { famille: ["blesser", "blessé"] }),
+    m(3, "blessure", [syn("plaie"), inc("sous", "sur", "sure", "sur", "fin")], { famille: ["blesser", "blessé"] }),
     m(4, "force", [syn("vigueur"), inc("faible", "fort", "for")], { famille: ["fort", "forcer", "renforcer", "fortifier"] }),
-    m(5, "roseau", [assoc("jonc", "voisin"), assoc("pensant")], { famille: ["roseaux", "roselière"] }),
+    m(5, "roseau", [assoc("jonc", "voisin"), inc("pelle", "seau", "seau", "seau", "fin")], { famille: ["roseaux", "roselière"] }),
   ]),
   difficile("e-398", "Revenez demain", "Des {1} en trois exemplaires, des {2} fermés, des {3} sur chaque page : la {4} étouffe le citoyen, et l'on raille ses {5}. Quel est ce fléau ?", "la bureaucratie", ["bureaucratie", "la paperasserie", "paperasserie"], [
     m(1, "formulaires", [syn("imprimés"), inc("faible", "fort", "for")], { variantes: ["formulaire"], famille: ["formuler", "formule"] }),
@@ -377,7 +377,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(5, "allusion", [syn("sous-entendu"), assoc("voilée")], { famille: ["allusif", "illusion"] }),
   ]),
   difficile("e-400", "Le baron de Münchhausen", "Il enchaîne les {1}, invente des {2} héroïques et dupe les {3} ; son {4} est devenue {5}. De quel trouble souffre-t-il ?", "la mythomanie", ["mythomanie", "le mythomane", "mythomane"], [
-    m(1, "mensonges", [syn("bobards"), contraire("vérité")], { variantes: ["mensonge"], famille: ["mentir", "menteur", "mensonger"] }),
+    m(1, "mensonges", [syn("bobards"), inc("rêves", "songes", "songes", "songe", "fin")], { variantes: ["mensonge"], famille: ["mentir", "menteur", "mensonger"] }),
     m(2, "exploits", [syn("prouesses"), inc("divorcé", "ex", "ex")], { variantes: ["exploit"], famille: ["exploiter", "exploitation"] }),
     m(3, "naïfs", [syn("crédules"), assoc("peintres")], { variantes: ["naïf", "naifs"], famille: ["naïveté", "naïvement", "natif"] }),
     m(4, "imagination", [syn("fantaisie"), assoc("pouvoir")], { famille: ["imaginer", "image", "imaginaire"] }),

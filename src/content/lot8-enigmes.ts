@@ -95,7 +95,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(1, "farine", [assoc("blé", "voisin"), inc("mi", "fa", "fa")], { famille: ["fariner", "farineux", "enfariner"] }),
     m(2, "levure", [syn("ferment"), assoc("chimique")], { famille: ["lever", "levain", "levée"] }),
     m(3, "repos", [syn("pause"), assoc("guerrier")], { famille: ["reposer", "reposant"] }),
-    m(4, "baguette", [assoc("magique", "paire"), assoc("tradition")]),
+    m(4, "baguette", [assoc("ficelle", "voisin"), inc("anneau", "bague", "bag", "bague")]),
     m(5, "tranches", [syn("rondelles"), assoc("jambon")], { variantes: ["tranche"], famille: ["trancher", "tranchant", "tranchée"] }),
   ]),
   moyen("e-586", "Cocorico au lever du jour", "Le {1} chante ; on trait les {2} dans l'{3} ; on ramasse les {4} au poulailler ; le {5} retourne la terre.", "la ferme", ["ferme", "une ferme"], [
@@ -270,7 +270,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
     m(5, "banque", [assoc("caisse", "voisin"), assoc("guichet")], { famille: ["banquier", "bancaire"] }),
   ]),
   difficile("e-460", "Acheter bas, vendre haut", "L'{1} parie sur la {2} des {3} ; il rêve d'une prompte {4}, au risque du {5}. Quelle est cette pratique ?", "la spéculation", ["spéculation", "speculation", "le spéculateur", "spéculateur"], [
-    m(1, "investisseur", [syn("actionnaire"), assoc("placements")], { famille: ["investir", "investissement"] }),
+    m(1, "investisseur", [syn("actionnaire"), inc("frère", "sœur", "sseur", "sœur", "fin")], { famille: ["investir", "investissement"] }),
     m(2, "hausse", [syn("montée"), inc("fémur", "os", "hau", "os")], { famille: ["hausser", "haussier", "rehausser"] }),
     m(3, "cours", [syn("leçons"), inc("long", "court", "cours", "court")]),
     m(4, "fortune", [syn("richesse"), inc("faible", "fort", "for")], { famille: ["fortuné", "infortune"] }),
@@ -278,7 +278,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
   ]),
   difficile("e-461", "Un seul vendeur", "Sans {1}, une seule {2} fixe les {3} ; l'État peut en être {4} ; les {5} n'ont pas le choix. Quelle est cette situation ?", "le monopole", ["monopole"], [
     m(1, "concurrence", [syn("rivalité"), inc("pour", "contre", "con")], { famille: ["concurrent", "concourir", "concurrencer"] }),
-    m(2, "entreprise", [syn("société"), assoc("PME")], { famille: ["entreprendre", "entrepreneur"] }),
+    m(2, "entreprise", [syn("société"), inc("coût", "prix", "prise", "prix", "fin")], { famille: ["entreprendre", "entrepreneur"] }),
     m(3, "tarifs", [syn("barèmes"), inc("tôt", "tard", "tar")], { variantes: ["tarif"], famille: ["tarifer", "tarification"] }),
     m(4, "propriétaire", [syn("possesseur"), inc("amateur", "pro", "pro")], { variantes: ["proprietaire"], famille: ["propriété", "approprier"] }),
     m(5, "consommateurs", [syn("clients"), inc("pour", "contre", "con")], { variantes: ["consommateur"], famille: ["consommer", "consommation"] }),
@@ -301,7 +301,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
     m(1, "atomes", [syn("particules"), assoc("crochus")], { variantes: ["atome"], famille: ["atomique"] }),
     m(2, "uranium", [assoc("plutonium", "voisin"), assoc("enrichi")]),
     m(3, "rayons", [syn("rais"), assoc("supermarché")], { variantes: ["rayon"], famille: ["rayonner", "rayonnement"] }),
-    m(4, "intensité", [syn("vigueur"), assoc("ampère")], { variantes: ["intensite"], famille: ["intense", "intensifier"] }),
+    m(4, "intensité", [syn("vigueur"), inc("hiver", "été", "té", "été", "fin")], { variantes: ["intensite"], famille: ["intense", "intensifier"] }),
     m(5, "danger", [syn("péril"), inc("molaire", "dent", "dan", "den")], { famille: ["dangereux", "dangerosité"] }),
   ]),
   difficile("e-465", "La pierre de Magnésie", "L'{1} attire le {2} ; l'{3} de la boussole pointe vers le {4} ; la Terre a deux {5}. Quel est ce phénomène ?", "le magnétisme", ["magnétisme", "magnetisme"], [
@@ -314,7 +314,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
   difficile("e-466", "Fête de la musique", "Le {1} culmine ; le {2} est le plus long de l'année ; l'{3} commence ; on danse autour des {4} de la Saint-Jean ; puis les nuits se font plus {5}. Quel est ce moment ?", "le solstice", ["solstice", "le solstice d'été", "solstice d'été"], [
     m(1, "soleil", [assoc("lune", "paire"), inc("fa", "sol", "sol")], { famille: ["solaire", "ensoleillé"] }),
     m(2, "jour", [syn("lumière"), inc("nuit", "jour", "jour")], { famille: ["journée", "journal", "toujours"] }),
-    m(3, "été", [assoc("hiver", "paire"), assoc("indien")], { variantes: ["ete"], famille: ["estival"] }),
+    m(3, "été", [assoc("saison", "genre"), inc("hiver", "été", "été")], { variantes: ["ete"], famille: ["estival"] }),
     m(4, "feux", [syn("flammes"), assoc("artifice")], { variantes: ["feu"] }),
     m(5, "longues", [syn("interminables"), assoc("vue")], { variantes: ["longue", "long", "longs"], famille: ["longueur", "allonger", "rallonger"] }),
   ]),
@@ -326,7 +326,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
     m(5, "souvenir", [syn("mémoire"), inc("chat", "souris", "sou")], { famille: ["souvenance", "se souvenir"] }),
   ]),
   difficile("e-468", "Huis clos", "Dans un {1} bloqué entre deux étages, il suffoque ; la {2} l'envahit ; son {3} s'emballe ; il redoute l'{4} et les lieux {5}. Quelle est cette phobie ?", "la claustrophobie", ["claustrophobie", "le claustrophobe", "claustrophobe"], [
-    m(1, "ascenseur", [syn("élévateur"), assoc("renvoyer")], { famille: ["ascension", "ascendant"] }),
+    m(1, "ascenseur", [syn("élévateur"), inc("frère", "sœur", "seur", "sœur", "fin")], { famille: ["ascension", "ascendant"] }),
     m(2, "panique", [syn("affolement"), inc("maman", "papa", "pa")], { famille: ["paniquer"] }),
     m(3, "cœur", [syn("palpitant"), assoc("artichaut")], { variantes: ["coeur"], famille: ["cardiaque"] }),
     m(4, "isolement", [syn("réclusion"), assoc("cellule")], { famille: ["isoler", "isolé", "isolant"] }),
@@ -337,7 +337,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
     m(2, "service", [syn("assistance"), inc("biche", "cerf", "ser", "cer")], { famille: ["servir", "serviteur", "servante"] }),
     m(3, "privations", [syn("manques"), inc("coût", "prix", "pri")], { variantes: ["privation"], famille: ["priver", "privé"] }),
     m(4, "plaindre", [syn("geindre"), inc("vide", "plein", "plain", "plein")], { famille: ["plainte", "plaintif"] }),
-    m(5, "générosité", [syn("largesse"), assoc("cœur")], { variantes: ["generosite"], famille: ["généreux", "généreusement"] }),
+    m(5, "générosité", [syn("largesse"), inc("hiver", "été", "té", "été", "fin")], { variantes: ["generosite"], famille: ["généreux", "généreusement"] }),
   ]),
   difficile("e-470", "Je ne suis rien", "Sans {1} ni {2}, il connaît ses {3} et reste {4} jusque dans le {5}. Quelle est cette vertu ?", "l'humilité", ["humilité", "humilite", "la modestie"], [
     m(1, "orgueil", [syn("fierté"), inc("argent", "or", "or")], { famille: ["orgueilleux"] }),
@@ -350,7 +350,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
     m(1, "or", [syn("métal"), inc("argent", "or", "or")], { famille: ["doré", "dorure", "dorer"] }),
     m(2, "biens", [syn("possessions"), assoc("immobiliers")], { variantes: ["bien"] }),
     m(3, "appétit", [syn("faim"), assoc("ogre")], { variantes: ["appetit"], famille: ["appétissant"] }),
-    m(4, "fin", [syn("terme"), assoc("mot")], { famille: ["final", "finir", "finale"] }),
+    m(4, "fin", [syn("terme"), inc("début", "fin", "fin")], { famille: ["final", "finir", "finale"] }),
     m(5, "âme", [syn("esprit"), inc("corps", "âme", "âme")], { variantes: ["ame"] }),
   ]),
   difficile("e-472", "Le corbeau et le renard", "Il multiplie les {1} et les {2} ; ce {3} vit aux dépens de celui qui l'{4} ; il n'attend qu'une {5}. Quel est ce travers ?", "la flagornerie", ["flagornerie", "la flatterie", "flatterie", "le flagorneur", "flagorneur"], [
@@ -372,7 +372,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
     m(2, "immigrés", [syn("migrants"), assoc("clandestins")], { variantes: ["immigré", "immigres"], famille: ["immigration", "émigré", "immigrer"] }),
     m(3, "frontières", [syn("lisières"), assoc("douane")], { variantes: ["frontière", "frontieres"], famille: ["frontalier"] }),
     m(4, "préjugés", [syn("stéréotypes"), inc("champs", "prés", "pré")], { variantes: ["préjugé", "prejuges"], famille: ["juger", "jugement"] }),
-    m(5, "repli", [syn("retraite"), assoc("identitaire")], { famille: ["replier", "plier"] }),
+    m(5, "repli", [syn("retraite"), inc("matelas", "lit", "li", "lit", "fin")], { famille: ["replier", "plier"] }),
   ]),
   difficile("e-475", "Le village global", "Le {1} traverse les {2} ; les {3} se délocalisent ; les {4} réagissent d'un bout à l'autre de la {5}. Quel est ce phénomène ?", "la mondialisation", ["mondialisation"], [
     m(1, "commerce", [syn("négoce"), assoc("équitable")], { famille: ["commercial", "commerçant"] }),

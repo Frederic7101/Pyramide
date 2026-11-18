@@ -57,13 +57,13 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(2, "enduit", [syn("crépi"), assoc("plâtrier")], { famille: ["enduire"] }),
     m(3, "humide", [syn("moite"), assoc("éponge"), inc("audacieux", "timide", "mide", undefined, "fin")], { famille: ["humidité", "humidifier"] }),
     m(4, "échafaudage", [assoc("grue", "voisin"), assoc("façade"), inc("foulard", "écharpe", "écha")], { variantes: ["echafaudage"], famille: ["échafaud", "échafauder"] }),
-    m(5, "plafond", [assoc("plancher", "paire"), assoc("lustre")], { famille: ["plafonner", "plafonnier"] }),
+    m(5, "plafond", [contraire("plancher"), inc("forme", "fond", "fond", "fond", "fin")], { famille: ["plafonner", "plafonnier"] }),
   ]),
   e("e-507", "Mémoire de pierre", "Pris dans l'{1}, le squelette s'est {2} au fil des {3} ; le {4} le dégage au pinceau ; il témoigne d'une espèce {5}.", "le fossile", ["fossile", "un fossile", "les fossiles", "fossiles"], [
     m(1, "argile", [syn("glaise"), assoc("potier")], { famille: ["argileux"] }),
     m(2, "pétrifié", [syn("figé"), assoc("Méduse")], { variantes: ["petrifie", "pétrifiée", "pétrifier"], famille: ["pétrifier", "pétrification", "pierre"] }),
     m(3, "ères", [syn("époques"), assoc("quaternaire")], { variantes: ["ère", "eres", "ere"] }),
-    m(4, "paléontologue", [assoc("savant", "genre"), assoc("dinosaures")], { variantes: ["paleontologue"], famille: ["paléontologie"] }),
+    m(4, "paléontologue", [assoc("savant", "genre"), inc("maman", "papa", "pa")], { variantes: ["paleontologue"], famille: ["paléontologie"] }),
     m(5, "disparue", [syn("éteinte"), assoc("dodo")], { variantes: ["disparu", "disparues", "disparus"], famille: ["disparaître", "disparition", "paraître", "apparaître"] }),
   ]),
   e("e-508", "Rivière gelée", "Né des {1} éternelles, il paraît {2} vers la vallée ; ses {3} piègent les alpinistes ; il charrie des {4} ; le climat le fait {5}.", "le glacier", ["glacier"], [
@@ -85,7 +85,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(2, "verre", [syn("cristal"), inc("rouge", "vert", "ver")], { famille: ["verrerie", "verrier", "verrière"] }),
     m(3, "mortier", [syn("ciment"), inc("vie", "mort", "mort")]),
     m(4, "motif", [syn("dessin"), assoc("tapisserie")], { famille: ["motiver", "motivation"] }),
-    m(5, "villas", [syn("demeures"), assoc("Médicis")], { variantes: ["villa"], famille: ["village", "villégiature"] }),
+    m(5, "villas", [syn("demeures"), inc("sol", "la", "las", "la", "fin")], { variantes: ["villa"], famille: ["village", "villégiature"] }),
   ]),
   e("e-511", "Assiégé", "Ceint de {1} et de {2} remplies d'eau, il se dresse autour de son {3} ; on entre sous la {4} par le pont-levis ; les archers tirent par les {5}.", "le château fort", ["château fort", "château-fort", "chateau fort", "le château-fort", "la forteresse", "forteresse"], [
     m(1, "remparts", [syn("fortifications"), assoc("Carcassonne")], { variantes: ["rempart"], famille: ["remparer"] }),
@@ -103,8 +103,8 @@ export const LOT5A_ENIGMES: Enigme[] = [
   ]),
   e("e-513", "L'œil du mont Palomar", "Son {1} concave capte la lumière des {2} ; l'{3} y observe des {4} lointaines ; Hubble en a placé un en {5}.", "le télescope", ["télescope", "telescope"], [
     m(1, "miroir", [syn("glace"), inc("ré", "mi", "mi")], { famille: ["miroiter", "mirer", "admirer"] }),
-    m(2, "étoiles", [syn("astres"), assoc("filante")], { variantes: ["étoile", "etoiles"], famille: ["étoilé"] }),
-    m(3, "astronome", [assoc("savant", "genre"), assoc("Copernic")], { famille: ["astronomie", "astre", "astral"] }),
+    m(2, "étoiles", [syn("astres"), inc("araignée", "toile", "toiles", "toile", "fin")], { variantes: ["étoile", "etoiles"], famille: ["étoilé"] }),
+    m(3, "astronome", [assoc("savant", "genre"), inc("prénom", "nom", "nome", "nom", "fin")], { famille: ["astronomie", "astre", "astral"] }),
     m(4, "galaxies", [assoc("Andromède", "exemple"), assoc("spirale")], { variantes: ["galaxie"], famille: ["galactique"] }),
     m(5, "orbite", [syn("trajectoire"), inc("argent", "or", "or")], { famille: ["orbital", "orbe"] }),
   ]),
@@ -125,7 +125,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
   e("e-516", "Piqûre de rappel", "On va {1} un {2} affaibli ; le corps produit des {3} et acquiert une {4} contre l'{5}.", "le vaccin", ["vaccin", "la vaccination", "vaccination"], [
     m(1, "injecter", [syn("inoculer"), assoc("seringue")], { famille: ["injection", "jeter"] }),
     m(2, "virus", [assoc("microbe", "voisin"), assoc("informatique")], { famille: ["viral", "virulent"] }),
-    m(3, "anticorps", [assoc("antigène", "paire"), assoc("défenses")], { famille: ["corps", "corporel"] }),
+    m(3, "anticorps", [assoc("défenses", "voisin"), inc("âme", "corps", "corps", "corps", "fin")], { famille: ["corps", "corporel"] }),
     m(4, "immunité", [syn("protection"), assoc("parlementaire")], { variantes: ["immunite"], famille: ["immunisé", "immuniser", "immun"] }),
     m(5, "épidémie", [assoc("peste", "exemple"), assoc("contagion"), inc("blé", "épi", "épi")], { variantes: ["epidemie"], famille: ["épidémique", "endémie"] }),
   ]),
@@ -165,7 +165,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(5, "obsolète", [syn("dépassé"), assoc("technologie"), inc("entrave", "obstacle", "obs")], { variantes: ["obsolete"], famille: ["obsolescence"] }),
   ]),
   e("e-522", "Manhattan à la verticale", "Né à Chicago grâce à l'{1}, il empile ses {2} vers les nuages ; une {3} d'acier le soutient ; ses {4} de verre reflètent la ville ; au sommet, gare au {5} !", "le gratte-ciel", ["gratte-ciel", "gratte ciel", "la tour", "tour"], [
-    m(1, "ascenseur", [syn("élévateur"), assoc("cabine")], { famille: ["ascension", "ascendant", "monter"] }),
+    m(1, "ascenseur", [syn("élévateur"), inc("frère", "sœur", "seur", "sœur", "fin")], { famille: ["ascension", "ascendant", "monter"] }),
     m(2, "étages", [syn("niveaux"), assoc("palier")], { variantes: ["étage", "etages"], famille: ["étager", "étagère"] }),
     m(3, "charpente", [syn("ossature"), inc("tank", "char", "char")], { famille: ["charpentier"] }),
     m(4, "façades", [syn("devantures"), inc("mi", "fa", "fa")], { variantes: ["façade", "facades"], famille: ["face"] }),

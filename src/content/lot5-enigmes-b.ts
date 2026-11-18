@@ -61,7 +61,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
     m(5, "vilain", [syn("méchant"), assoc("canard")], { variantes: ["vilaine"] }),
   ]),
   e("e-532", "Les bras croisés", "L'{1} est son seul horizon : une {2} à midi dans un {3}, {4} le soir sur les boulevards ; l'Église y voit un {5} capital.", "la paresse", ["paresse", "le paresseux"], [
-    m(1, "oisiveté", [syn("désœuvrement"), assoc("vices")], { variantes: ["oisivete"], famille: ["oisif"] }),
+    m(1, "oisiveté", [syn("désœuvrement"), inc("hiver", "été", "té", "été", "fin")], { variantes: ["oisivete"], famille: ["oisif"] }),
     m(2, "sieste", [syn("roupillon"), assoc("après-midi")]),
     m(3, "hamac", [assoc("transat", "voisin"), assoc("suspendu")]),
     m(4, "flâner", [syn("musarder"), assoc("badaud")], { variantes: ["flaner"], famille: ["flâneur", "flânerie"] }),
@@ -84,8 +84,8 @@ export const LOT5B_ENIGMES: Enigme[] = [
   e("e-535", "Pour le meilleur et pour le pire", "Après les {1}, on échange l'{2} devant le maire et les {3} ; jadis la promise préparait son {4} ; on fête ensuite les {5}.", "le mariage", ["mariage", "l'union"], [
     m(1, "fiançailles", [syn("accordailles"), assoc("bague")], { variantes: ["fiancailles"], famille: ["fiancé", "fiancer", "confiance"] }),
     m(2, "alliance", [syn("anneau"), assoc("OTAN")], { famille: ["allier", "allié"] }),
-    m(3, "témoins", [syn("garants"), assoc("relais")], { variantes: ["témoin", "temoins"], famille: ["témoigner", "témoignage"] }),
-    m(4, "trousseau", [syn("linge"), assoc("clés")]),
+    m(3, "témoins", [syn("garants"), inc("plus", "moins", "moins", "moins", "fin")], { variantes: ["témoin", "temoins"], famille: ["témoigner", "témoignage"] }),
+    m(4, "trousseau", [syn("linge"), inc("pelle", "seau", "seau", "seau", "fin")]),
     m(5, "noces", [syn("épousailles"), inc("vos", "nos", "no", "nos")], { variantes: ["noce"] }),
   ]),
   e("e-536", "Je sens la chair fraîche", "Chaussé de {1} de sept lieues, ce {2} rêve de {3} sept frères ; il égorge ses filles, trompé par leurs {4}, échangées par le petit dernier, celui des {5}.", "l'ogre", ["ogre", "un ogre"], [
@@ -93,7 +93,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
     m(2, "colosse", [syn("géant"), assoc("Rhodes")], { famille: ["colossal"] }),
     m(3, "dévorer", [syn("engloutir"), assoc("livres")], { variantes: ["devorer"], famille: ["vorace", "dévoreur"] }),
     m(4, "couronnes", [syn("diadèmes"), inc("nuque", "cou", "cou")], { variantes: ["couronne"], famille: ["couronner", "couronnement"] }),
-    m(5, "cailloux", [syn("pierres"), assoc("Poucet")], { variantes: ["caillou"], famille: ["caillouteux"] }),
+    m(5, "cailloux", [syn("pierres"), inc("agneau", "loup", "loux", "loup", "fin")], { variantes: ["caillou"], famille: ["caillouteux"] }),
   ]),
   e("e-537", "Maître Corbeau", "Ce court {1} met en scène des {2} qui parlent ; écrit en {3}, il se clôt sur une {4} ; La Fontaine y cherche à plaire et à {5}.", "la fable", ["fable", "l'apologue"], [
     m(1, "récit", [syn("narration"), inc("corail", "récif", "réci")], { variantes: ["recit"], famille: ["réciter", "récitation"] }),
@@ -132,13 +132,13 @@ export const LOT5B_ENIGMES: Enigme[] = [
   ]),
   e("e-542", "La dame de Cluny", "Sur la {1}, elle incarne la {2} ; seule une {3} peut l'apprivoiser ; ce cheval {4} à une seule défense est un animal {5}.", "la licorne", ["licorne"], [
     m(1, "tapisserie", [syn("tenture"), assoc("Bayeux")], { famille: ["tapis", "tapissier", "tapisser"] }),
-    m(2, "pureté", [syn("innocence"), assoc("cristal")], { variantes: ["purete"], famille: ["pur", "purifier", "purification"] }),
+    m(2, "pureté", [syn("innocence"), inc("hiver", "été", "té", "été", "fin")], { variantes: ["purete"], famille: ["pur", "purifier", "purification"] }),
     m(3, "vierge", [syn("pucelle"), assoc("Marie")], { famille: ["virginité", "virginal"] }),
     m(4, "blanc", [syn("immaculé"), inc("noir", "blanc", "blanc")], { variantes: ["blanche"], famille: ["blancheur", "blanchir"] }),
     m(5, "fabuleux", [syn("mythique"), inc("mi", "fa", "fa")], { famille: ["fable", "fabuliste"] }),
   ]),
   e("e-543", "Piqûre fatale", "Sa roue tourne et le {1} se garnit de {2} ; le pied presse la {3} ; la {4} y passe ses veillées ; la Belle s'y pique et tombe dans un long {5}.", "le rouet", ["rouet"], [
-    m(1, "fuseau", [assoc("bobine", "voisin"), assoc("horaire")]),
+    m(1, "fuseau", [assoc("bobine", "voisin"), inc("pelle", "seau", "seau", "seau", "fin")]),
     m(2, "laine", [syn("toison"), assoc("pelote")], { famille: ["lainage", "laineux"] }),
     m(3, "pédale", [assoc("embrayage", "voisin"), assoc("douce")], { variantes: ["pedale"], famille: ["pédaler", "pédalier", "pédestre"] }),
     m(4, "fileuse", [syn("tisserande"), assoc("quenouille")], { famille: ["filer", "fil", "filature"] }),
@@ -168,7 +168,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
   e("e-547", "Le bal de Cendrillon", "D'un coup de baguette, elle change une {1} en {2} ; avant {3}, sa filleule doit fuir le bal et y perd sa {4} : que de {5} !", "la fée", ["fée", "fee", "la bonne fée", "la fée marraine"], [
     m(1, "citrouille", [syn("potiron"), assoc("Halloween")]),
     m(2, "carrosse", [syn("calèche"), inc("bus", "car", "car")]),
-    m(3, "minuit", [assoc("midi", "paire"), assoc("messe")], { famille: ["nuit"] }),
+    m(3, "minuit", [assoc("heure", "genre"), inc("midi", "minuit", "minuit")], { famille: ["nuit"] }),
     m(4, "pantoufle", [syn("chausson"), assoc("vair")]),
     m(5, "sortilèges", [syn("enchantements"), inc("entrée", "sortie", "sort")], { variantes: ["sortilège", "sortileges"], famille: ["sort", "sorcier", "sorcière"] }),
   ]),

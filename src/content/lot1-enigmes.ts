@@ -40,7 +40,7 @@ export const LOT1_ENIGMES: Enigme[] = [
     "Je m'ouvre quand le {1} est menaçant ; je suis votre {2} contre l'averse ; mes {3} plient par grand {4} ; on m'oublie souvent dans le {5}.",
     "un parapluie", ["parapluie", "le parapluie"], [
     // ciel : pas d'incitation évidente sur [sjɛ] ; « firmament » est quasi univoque.
-    m(1, "ciel", [syn("firmament"), assoc("nuages")], { famille: ["céleste", "cieux"] }),
+    m(1, "ciel", [syn("firmament"), inc("terre", "ciel", "ciel")], { famille: ["céleste", "cieux"] }),
     m(2, "bouclier", [syn("écu"), assoc("épée", "paire"), inc("bouteille", "bouchon", "bou")], { famille: ["boucle", "boucler"] }),
     m(3, "baleines", [assoc("cétacés", "genre"), inc("haut", "bas", "ba")], { variantes: ["baleine"], famille: ["baleinier", "baleineau", "baleinière"] }),
     m(4, "vent", [syn("brise"), inc("acheter", "vendre", "ven")], { famille: ["venter", "venteux", "éventer", "ventiler", "ventilateur", "éventail"] }),
@@ -50,8 +50,8 @@ export const LOT1_ENIGMES: Enigme[] = [
     "Je me lève avant le {1} ; je pétris la {2} ; ma {3} sort dorée de mon {4} ; on me paie souvent avec la petite {5}.",
     "le boulanger", ["boulanger", "un boulanger", "la boulangère", "boulangère"], [
     // jour : pas d'incitation évidente sur [ʒu] ; « nuit » est un contraire univoque.
-    m(1, "jour", [contraire("nuit"), assoc("aube")], { famille: ["journée", "journal", "journalier", "ajourner", "séjour", "toujours", "bonjour", "aujourd'hui"] }),
-    m(2, "pâte", [assoc("Panzani", "marque", "mot", "4.1.3.f"), assoc("pizza")], { variantes: ["pate", "pâtes"], famille: ["pâtisserie", "pâtissier", "pâté", "empâter", "pâteux"] }),
+    m(1, "jour", [assoc("aube", "voisin"), inc("nuit", "jour", "jour")], { famille: ["journée", "journal", "journalier", "ajourner", "séjour", "toujours", "bonjour", "aujourd'hui"] }),
+    m(2, "pâte", [assoc("pizza", "voisin"), inc("maman", "papa", "pâ", "pa")], { variantes: ["pate", "pâtes"], famille: ["pâtisserie", "pâtissier", "pâté", "empâter", "pâteux"] }),
     m(3, "baguette", [syn("flûte"), assoc("magique"), inc("haut", "bas", "ba")]),
     m(4, "four", [syn("fiasco"), inc("couteau", "fourchette", "four")], { famille: ["fourneau", "fournée", "fournil", "enfourner"] }),
     m(5, "monnaie", [syn("argent"), assoc("pièces"), inc("vivant", "mort", "mo")], { famille: ["monétaire", "monnayer", "monnayeur"] }),

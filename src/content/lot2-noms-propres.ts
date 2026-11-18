@@ -81,7 +81,7 @@ export const LOT2_NOMS_PROPRES: ListeNomsPropres[] = [
       { rang: 1, reponse: "Austerlitz", briques: [assoc("Napoléon"), assoc("soleil"), inc("feu", "eau", "Au", "eau")] },
       { rang: 2, reponse: "Verdun", briques: [assoc("Meuse"), assoc("poilus"), inc("rouge", "vert", "Ver", "ver")] },
       { rang: 3, reponse: "Alésia", variantes: ["Alesia"], briques: [assoc("Vercingétorix"), assoc("César"), inc("retour", "aller", "Alé", "alle")] },
-      { rang: 4, reponse: "Marignan", briques: [assoc("François Ier"), assoc("Suisses"), inc("épouse", "mari", "Mari")] },
+      { rang: 4, reponse: "Marignan", briques: [assoc("François Ier"), assoc("Suisses"), inc("époux", "mari", "Mari")] },
     ],
   },
   {
