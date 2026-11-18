@@ -20,7 +20,7 @@ function e(id: string, titre: string, texte: string, solution: string, solutionV
 export const LOT3_ENIGMES: Enigme[] = [
   e("e-301", "Sagesse du Portique", "Face à l'{1}, garde ton {2} ; Sénèque prônait l'{3} ; Épictète, ancien {4}, enseignait la {5}.", "le stoïcisme", ["stoïcisme", "stoicisme"], [
     m(1, "adversité", [syn("infortune"), inc("soustraction", "addition", "ad")], { variantes: ["adversite"], famille: ["adverse", "adversaire"] }),
-    m(2, "flegme", [syn("impassibilité"), assoc("Anglais")], { famille: ["flegmatique"] }),
+    m(2, "flegme", [syn("impassibilité"), inc("arc", "flèche", "fle", "flè")], { famille: ["flegmatique"] }),
     m(3, "ataraxie", [syn("quiétude"), assoc("Épicure"), inc("offensive", "attaque", "ata", "atta")]),
     m(4, "esclave", [syn("serf"), inc("ouest", "est", "es", "est")], { famille: ["esclavage", "esclavagiste"] }),
     m(5, "résignation", [syn("acceptation"), inc("domicile", "résidence", "rési")], { variantes: ["resignation"], famille: ["résigner", "signer", "signe"] }),
@@ -125,8 +125,8 @@ export const LOT3_ENIGMES: Enigme[] = [
   ]),
   e("e-316", "Femme aux yeux bandés", "Une femme tenant une {1} et un {2} : voici la {3} figurée ; l'{4} rend visible une idée {5}.", "l'allégorie", ["allégorie", "allegorie", "une allégorie"], [
     m(1, "balance", [syn("bascule"), inc("haut", "bas", "ba")], { famille: ["balancer", "balancier"] }),
-    m(2, "glaive", [syn("épée"), assoc("centurion")], { famille: ["gladiateur"] }),
-    m(3, "justice", [syn("équité"), assoc("tribunal")], { famille: ["juste", "justicier", "injustice", "juge", "juridique"] }),
+    m(2, "glaive", [syn("épée"), inc("argile", "glaise", "glai", "glaise")], { famille: ["gladiateur"] }),
+    m(3, "justice", [syn("équité"), inc("Roméo", "Juliette", "ju", "ju")], { famille: ["juste", "justicier", "injustice", "juge", "juridique"] }),
     m(4, "artiste", [syn("créateur"), assoc("atelier"), inc("veine", "artère", "art")], { famille: ["art", "artisan", "artistique"] }),
     m(5, "abstraite", [syn("théorique"), inc("curé", "abbé", "ab")], { variantes: ["abstrait"], famille: ["abstraire", "abstraction", "traction"] }),
   ]),
@@ -152,7 +152,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(5, "ivresse", [syn("griserie"), inc("elle", "il", "i", "il")], { famille: ["ivre", "ivrogne", "enivrer"] }),
   ]),
   e("e-320", "Pyrrhon d'Élis", "Le sage suspendait son {1} ; il tenait toute {2} pour {3} ; l'{4} l'inquiétait moins que la {5}.", "le scepticisme", ["scepticisme"], [
-    m(1, "jugement", [syn("verdict"), assoc("dernier")], { famille: ["juger", "juge", "préjugé"] }),
+    m(1, "jugement", [syn("verdict"), inc("Roméo", "Juliette", "ju", "ju")], { famille: ["juger", "juge", "préjugé"] }),
     m(2, "certitude", [syn("conviction"), inc("biche", "cerf", "cer")], { famille: ["certain", "certifier", "certes", "incertitude"] }),
     m(3, "illusoire", [syn("chimérique"), inc("atoll", "île", "il")], { famille: ["illusion", "illusionniste"] }),
     m(4, "ignorance", [contraire("connaissance"), inc("elle", "il", "i", "il")], { famille: ["ignorer", "ignare"] }),
@@ -250,7 +250,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(5, "mérite", [syn("valeur"), assoc("médaille"), inc("océan", "mer", "mer")], { variantes: ["merite"], famille: ["mériter", "méritoire", "émérite"] }),
   ]),
   e("e-334", "Le tribun", "Le tribun sait {1} la plèbe et promettre monts et {2} ; ses {3} {4} enflamment la {5} : voilà sa méthode.", "la démagogie", ["démagogie", "demagogie"], [
-    m(1, "flatter", [syn("cajoler"), assoc("corbeau")], { famille: ["flatteur", "flatterie"] }),
+    m(1, "flatter", [syn("cajoler"), inc("Wallon", "Flamand", "fla", "fla")], { famille: ["flatteur", "flatterie"] }),
     m(2, "merveilles", [syn("prodiges"), inc("père", "mère", "mer", "mèr")], { variantes: ["merveille"], famille: ["merveilleux", "émerveiller", "miracle"] }),
     m(3, "discours", [syn("harangues"), inc("neuf", "dix", "dis", "dix")], { famille: ["discourir", "courir", "cours"] }),
     m(4, "populistes", [contraire("élitistes"), assoc("tribuns"), inc("cuisine", "popote", "pop")], { variantes: ["populiste"], famille: ["peuple", "populaire", "population"] }),
@@ -278,15 +278,15 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(5, "élixir", [syn("potion"), inc("voter", "élire", "éli")], { variantes: ["elixir"] }),
   ]),
   e("e-338", "Fin des temps", "Saint Jean y décrit quatre {1}, une {2} aux sept têtes et le {3} final ; son nom signifie {4} ; on l'emploie pour toute {5}.", "l'apocalypse", ["apocalypse"], [
-    m(1, "cavaliers", [syn("écuyers"), assoc("Zorro")], { variantes: ["cavalier"], famille: ["cheval", "cavalerie", "chevalier", "cavale"] }),
+    m(1, "cavaliers", [syn("écuyers"), inc("Abel", "Caïn", "ca", "ca")], { variantes: ["cavalier"], famille: ["cheval", "cavalerie", "chevalier", "cavale"] }),
     m(2, "bête", [syn("animal"), assoc("Belle")], { variantes: ["bete"], famille: ["bêtise", "abêtir", "bestial"] }),
-    m(3, "jugement", [syn("verdict"), assoc("dernier")], { famille: ["juger", "juge"] }),
+    m(3, "jugement", [syn("verdict"), inc("Roméo", "Juliette", "ju", "ju")], { famille: ["juger", "juge"] }),
     m(4, "révélation", [syn("découverte"), assoc("scoop"), inc("rébellion", "révolte", "rév")], { variantes: ["revelation"], famille: ["révéler", "voile", "dévoiler"] }),
-    m(5, "catastrophe", [syn("désastre"), assoc("naturelle")], { famille: ["catastrophique", "strophe"] }),
+    m(5, "catastrophe", [syn("désastre"), inc("Abel", "Caïn", "ca", "ca")], { famille: ["catastrophique", "strophe"] }),
   ]),
   e("e-339", "Héraclès au marais", "Ce {1} aux têtes {2} renaissait à chaque {3} ; Héraclès dut {4} les plaies pour en venir à {5}.", "l'hydre", ["hydre", "l'hydre de Lerne", "hydre de Lerne"], [
     m(1, "monstre", [syn("créature"), inc("ton", "mon", "mon")], { famille: ["monstrueux", "montrer"] }),
-    m(2, "multiples", [syn("nombreuses"), assoc("choix")], { variantes: ["multiple"], famille: ["multiplier", "multitude"] }),
+    m(2, "multiples", [syn("nombreuses"), inc("sourd", "muet", "mu", "mu")], { variantes: ["multiple"], famille: ["multiplier", "multitude"] }),
     m(3, "décapitation", [syn("décollation"), inc("cube", "dé", "dé")], { variantes: ["decapitation"], famille: ["capital", "cap", "chef", "capitaine"] }),
     m(4, "cautériser", [assoc("cicatriser"), syn("brûler"), inc("littoral", "côte", "cau", "cô")], { variantes: ["cauteriser"], famille: ["cautère"] }),
     m(5, "bout", [syn("extrémité"), assoc("chandelle")], { famille: ["aboutir", "debout"] }),
@@ -300,7 +300,7 @@ export const LOT3_ENIGMES: Enigme[] = [
   ]),
   e("e-341", "Coup de dés", "Ni {1} ni calcul : seule la {2} décide ; la {3} sourit aux audacieux ; le joueur invoque sa bonne {4} et redoute la {5}.", "le hasard", ["hasard"], [
     m(1, "destin", [syn("sort"), inc("cube", "dé", "dé")], { famille: ["destinée", "destiner", "destination"] }),
-    m(2, "chance", [syn("veine"), assoc("trèfle")]),
+    m(2, "chance", [syn("veine"), inc("Élysées", "Champs", "chan", "champ")]),
     m(3, "fortune", [syn("aubaine"), inc("faible", "fort", "for")], { famille: ["fortuné", "infortune"] }),
     m(4, "étoile", [syn("astre"), inc("hiver", "été", "ét", "ét")], { variantes: ["etoile"], famille: ["étoilé", "stellaire"] }),
     m(5, "poisse", [syn("malchance"), inc("sardine", "poisson", "poiss")], { famille: ["poisseux", "poix"] }),

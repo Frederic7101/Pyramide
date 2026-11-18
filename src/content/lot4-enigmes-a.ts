@@ -111,7 +111,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
     m(5, "sauter", [syn("bondir"), inc("pelle", "seau", "sau", "seau")], { famille: ["saut", "sautiller", "sauterelle", "sauteur"] }),
   ]),
   e("e-414", "Sentinelle de paille", "Planté au milieu du {1}, ce {2} de paille porte un vieux {3} ; ses bras en croix effraient les {4}, sauf les plus {5}.", "l'épouvantail", ["épouvantail", "epouvantail", "un épouvantail"], [
-    m(1, "champ", [syn("pré"), assoc("blé")], { famille: ["champêtre", "camper", "campagne"] }),
+    m(1, "champ", [syn("pré"), inc("Élysées", "Champs", "champ", "champ")], { famille: ["champêtre", "camper", "campagne"] }),
     m(2, "pantin", [syn("marionnette"), inc("bambou", "panda", "pan")]),
     m(3, "chapeau", [syn("couvre-chef"), inc("chien", "chat", "cha")], { famille: ["chapelier", "chapelle"] }),
     m(4, "corbeaux", [assoc("corneille", "voisin"), assoc("fromage"), inc("âme", "corps", "cor", "corps")], { variantes: ["corbeau"] }),
@@ -121,7 +121,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
     m(1, "voile", [syn("rideau"), assoc("mariée"), inc("voici", "voilà", "voil")], { famille: ["voiler", "dévoiler", "voilette"] }),
     m(2, "campagne", [syn("cambrousse"), inc("tente", "camp", "cam", "camp")], { famille: ["campagnard", "champ", "champêtre"] }),
     m(3, "nez", [assoc("bouche", "voisin"), assoc("Pinocchio")], { famille: ["nasal", "nasiller"] }),
-    m(4, "feux", [syn("flammes"), assoc("tricolore")], { variantes: ["feu"], famille: ["foyer", "feu follet"] }),
+    m(4, "feux", [syn("flammes"), inc("eau", "feu", "feu")], { variantes: ["feu"], famille: ["foyer", "feu follet"] }),
     m(5, "lentement", [syn("doucement"), inc("lunettes", "lentilles", "lent")], { famille: ["lent", "lenteur", "ralentir", "ralenti"] }),
   ]),
   e("e-416", "Sauteur des antipodes", "En Australie, il avance par {1} ; la femelle porte son {2} dans sa {3} ; appuyé sur sa {4}, il se bat comme un {5}.", "le kangourou", ["kangourou", "un kangourou"], [

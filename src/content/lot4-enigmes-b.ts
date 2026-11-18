@@ -117,7 +117,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(5, "capitales", [assoc("Paris", "exemple"), inc("épée", "cape", "cap")], { variantes: ["capitale"], famille: ["capital", "capitaine", "chef"] }),
   ]),
   e("e-440", "Celle qu'on tend", "Au bout du {1}, elle compte cinq {2}, dont le {3} ; la voyante lit dans sa {4} ; l'hiver, on la glisse dans un {5}.", "la main", ["main", "une main"], [
-    m(1, "bras", [assoc("jambe", "paire"), assoc("droit")], { famille: ["brassard", "embrasser", "bracelet"] }),
+    m(1, "bras", [assoc("biceps", "voisin"), inc("jambe", "bras", "bras")], { famille: ["brassard", "embrasser", "bracelet"] }),
     m(2, "doigts", [assoc("orteils", "paire"), assoc("bague")], { variantes: ["doigt"], famille: ["doigté", "digital"] }),
     m(3, "pouce", [assoc("index", "voisin"), inc("tirer", "pousser", "pouc", "pouss")]),
     m(4, "paume", [contraire("dos"), inc("poire", "pomme", "paume", "pomme")]),
@@ -126,7 +126,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
   e("e-441", "Soldat du feu", "Au son de la {1}, il enfile son {2}, saute dans le {3} et déroule le {4} ; il sauve aussi les {5} perchés dans les arbres.", "le pompier", ["pompier", "un pompier", "les pompiers", "sapeur-pompier"], [
     m(1, "sirène", [assoc("gyrophare", "voisin"), inc("la", "si", "si")], { variantes: ["sirene"] }),
     m(2, "casque", [assoc("képi", "voisin"), assoc("moto")], { famille: ["casquette", "casqué"] }),
-    m(3, "camion", [syn("fourgon"), assoc("échelle")], { famille: ["camionnette", "camionneur"] }),
+    m(3, "camion", [syn("fourgon"), inc("Abel", "Caïn", "ca", "ca")], { famille: ["camionnette", "camionneur"] }),
     m(4, "tuyau", [syn("conduit"), inc("je", "tu", "tu")], { variantes: ["tuyaux"], famille: ["tuyauterie"] }),
     m(5, "chats", [syn("matous"), inc("souris", "chat", "cha")], { variantes: ["chat"], famille: ["chaton", "chatte"] }),
   ]),

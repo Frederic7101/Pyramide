@@ -32,7 +32,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(5, "oxygène", [assoc("gaz", "genre"), assoc("plongeur"), inc("embarras", "gêne", "gène", "gêne", "fin")], { variantes: ["oxygene"], famille: ["oxygéner"] }),
   ]),
   e("e-503", "Le cerf-volant de Benjamin", "Dressée sur le {1} de l'édifice, une {2} métallique attire la {3} ; un {4} la conduit jusqu'au sol, évitant l'{5}.", "le paratonnerre", ["paratonnerre"], [
-    m(1, "faîte", [syn("sommet"), assoc("toit")], { variantes: ["faite"] }),
+    m(1, "faîte", [syn("sommet"), inc("Clochette", "fée", "faî", "fée")], { variantes: ["faite"] }),
     m(2, "tige", [syn("tringle"), assoc("fleur")]),
     m(3, "foudre", [syn("éclair"), inc("dingue", "fou", "fou")], { famille: ["foudroyer", "foudroyant"] }),
     m(4, "câble", [syn("filin"), assoc("télévision")], { variantes: ["cable"], famille: ["câbler", "câblage"] }),
@@ -53,7 +53,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(5, "bleu", [syn("azur"), assoc("Klein")], { famille: ["bleuté", "bleuir"] }),
   ]),
   e("e-506", "Peindre dans le frais", "Les {1} sont posés sur un {2} encore {3} ; juché sur un {4}, Michel-Ange couvrit ainsi le {5} de la Sixtine.", "la fresque", ["fresque", "une fresque"], [
-    m(1, "pigments", [syn("colorants"), assoc("ocre", "exemple")], { variantes: ["pigment"], famille: ["pigmentation"] }),
+    m(1, "pigments", [syn("colorants"), inc("mieux", "pis", "pi", "pis")], { variantes: ["pigment"], famille: ["pigmentation"] }),
     m(2, "enduit", [syn("crépi"), inc("bissextile", "an", "en", "an")], { famille: ["enduire"] }),
     m(3, "humide", [syn("moite"), inc("renifle", "hume", "hum", "hum")], { famille: ["humidité", "humidifier"] }),
     m(4, "échafaudage", [assoc("grue", "voisin"), assoc("façade"), inc("foulard", "écharpe", "écha")], { variantes: ["echafaudage"], famille: ["échafaud", "échafauder"] }),
@@ -67,7 +67,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(5, "disparue", [syn("éteinte"), inc("neuf", "dix", "dis", "dix")], { variantes: ["disparu", "disparues", "disparus"], famille: ["disparaître", "disparition", "paraître", "apparaître"] }),
   ]),
   e("e-508", "Rivière gelée", "Né des {1} éternelles, il paraît {2} vers la vallée ; ses {3} piègent les alpinistes ; il charrie des {4} ; le climat le fait {5}.", "le glacier", ["glacier"], [
-    m(1, "neiges", [assoc("grêle", "voisin"), assoc("ski")], { variantes: ["neige"], famille: ["neiger", "enneigé"] }),
+    m(1, "neiges", [assoc("grêle", "voisin"), inc("Cyrano", "nez", "nei", "nez")], { variantes: ["neige"], famille: ["neiger", "enneigé"] }),
     m(2, "glisser", [syn("déraper"), assoc("toboggan")], { famille: ["glissade", "glissement", "glissière"] }),
     m(3, "crevasses", [syn("fissures"), assoc("piolet")], { variantes: ["crevasse"], famille: ["crever", "crevaison"] }),
     m(4, "roches", [syn("pierres"), assoc("granit", "exemple")], { variantes: ["roche", "rochers", "rocher"], famille: ["rocheux", "rocaille"] }),
@@ -75,7 +75,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
   ]),
   e("e-509", "Embouchure en éventail", "Le {1} se divise en {2} ; ses {3} y déposent des {4} ; celui du Nil a la forme d'un {5}.", "le delta", ["delta"], [
     m(1, "fleuve", [assoc("Loire", "exemple"), assoc("océan")], { famille: ["fluvial"] }),
-    m(2, "bras", [assoc("jambe", "paire"), assoc("biceps")], { famille: ["brasse", "embrasser", "bracelet"] }),
+    m(2, "bras", [syn("branche"), inc("jambe", "bras", "bras")], { famille: ["brasse", "embrasser", "bracelet"] }),
     m(3, "crues", [syn("débordements"), inc("cuit", "cru", "cru")], { variantes: ["crue"], famille: ["décrue", "croître"] }),
     m(4, "alluvions", [syn("sédiments"), inc("briquet", "allumette", "allu")], { variantes: ["alluvion"], famille: ["alluvial"] }),
     m(5, "triangle", [assoc("isocèle", "voisin")], { famille: ["triangulaire", "angle"] }),
@@ -90,7 +90,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
   e("e-511", "Assiégé", "Ceint de {1} et de {2} remplies d'eau, il se dresse autour de son {3} ; on entre sous la {4} par le pont-levis ; les archers tirent par les {5}.", "le château fort", ["château fort", "château-fort", "chateau fort", "le château-fort", "la forteresse", "forteresse"], [
     m(1, "remparts", [syn("fortifications"), assoc("Carcassonne")], { variantes: ["rempart"], famille: ["remparer"] }),
     m(2, "douves", [syn("fossés"), inc("aigre", "doux", "dou")], { variantes: ["douve"] }),
-    m(3, "donjon", [assoc("tour", "genre"), assoc("Dragons")]),
+    m(3, "donjon", [assoc("tour", "genre"), inc("Quichotte", "Don", "don", "don")]),
     m(4, "herse", [syn("grille"), assoc("labour")], { famille: ["herser"] }),
     m(5, "meurtrières", [syn("tueuses"), inc("vit", "meurt", "meur", "meur")], { variantes: ["meurtrière", "meurtrieres"], famille: ["meurtre", "meurtrier", "meurtrir"] }),
   ]),
@@ -116,7 +116,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(5, "géants", [syn("colosses"), assoc("Gargantua")], { variantes: ["géant", "geants"], famille: ["gigantesque", "gigantisme"] }),
   ]),
   e("e-515", "Le cheval de fer", "Son {1} chauffe l'eau ; à la {2}, on y jette le {3} ; elle tire les {4} sur les {5}.", "la locomotive", ["locomotive", "la locomotive à vapeur"], [
-    m(1, "foyer", [syn("âtre"), assoc("famille")]),
+    m(1, "foyer", [syn("âtre"), inc("gras", "foie", "foy", "foie")]),
     m(2, "pelle", [syn("bêche"), inc("seau", "pelle", "pel")], { famille: ["pelleter", "pelletée", "pelleteuse"] }),
     m(3, "charbon", [syn("houille"), inc("tank", "char", "char")], { famille: ["charbonnier", "carbone", "carboniser"] }),
     m(4, "wagons", [syn("voitures"), assoc("bestiaux")], { variantes: ["wagon"], famille: ["wagonnet"] }),
@@ -154,13 +154,13 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(1, "diligence", [syn("zèle"), inc("neuf", "dix", "di", "dix")], { famille: ["diligent", "diligenter"] }),
     m(2, "shérif", [assoc("marshal", "voisin"), assoc("étoile")], { variantes: ["sherif"] }),
     m(3, "flèches", [assoc("arc", "paire"), assoc("Cupidon")], { variantes: ["flèche", "fleches"], famille: ["fléchette", "fléché"] }),
-    m(4, "duel", [syn("affrontement"), assoc("témoins")], { famille: ["duelliste"] }),
+    m(4, "duel", [syn("affrontement"), inc("Dupont", "Dupond", "du", "du")], { famille: ["duelliste"] }),
     m(5, "revolver", [syn("pistolet"), inc("encore", "re", "re")]),
   ]),
   e("e-521", "Avant le parlant", "Pas de {1} : des {2} s'affichent entre les plans ; un {3} accompagne l'image ; Chaplin y triomphe en {4} ; l'arrivée du son le rendit {5}.", "le film muet", ["film muet", "le cinéma muet", "cinéma muet", "le muet"], [
     m(1, "dialogues", [syn("conversations"), inc("neuf", "dix", "di", "dix")], { variantes: ["dialogue"], famille: ["dialoguer", "dialoguiste"] }),
     m(2, "cartons", [syn("boîtes"), inc("bus", "car", "car")], { variantes: ["carton"], famille: ["cartonner", "cartonnage"] }),
-    m(3, "pianiste", [assoc("musicien", "genre"), assoc("Polanski")], { famille: ["piano"] }),
+    m(3, "pianiste", [assoc("musicien", "genre"), inc("mieux", "pis", "pi", "pis")], { famille: ["piano"] }),
     m(4, "vagabond", [syn("clochard"), inc("vient", "va", "va")], { famille: ["vagabonder", "vagabondage"] }),
     m(5, "obsolète", [syn("dépassé"), assoc("technologie"), inc("entrave", "obstacle", "obs")], { variantes: ["obsolete"], famille: ["obsolescence"] }),
   ]),
