@@ -294,7 +294,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
     m(1, "levures", [assoc("champignons", "genre"), assoc("boulanger")], { variantes: ["levure"], famille: ["lever", "levain"] }),
     m(2, "sucre", [assoc("glucose", "exemple"), inc("connu", "su", "su")], { famille: ["sucrer", "sucrier", "sucré"] }),
     m(3, "alcool", [syn("spiritueux"), assoc("degré")], { famille: ["alcoolique", "alcoolisé"] }),
-    m(4, "gaz", [assoc("butane", "exemple"), assoc("pédale")], { famille: ["gazeux", "gazer"] }),
+    m(4, "gaz", [assoc("argon", "exemple")], { famille: ["gazeux", "gazer"] }),
     m(5, "raisin", [assoc("grappe", "voisin"), inc("tort", "raison", "rai", "rai")], { variantes: ["raisins"], famille: ["raisiné"] }),
   ]),
   difficile("e-464", "Les travaux de Becquerel", "Certains {1}, comme ceux de l'{2}, émettent des {3} ; on mesure leur {4} au compteur Geiger ; le {5} dure des millénaires. Quel est ce phénomène ?", "la radioactivité", ["radioactivité", "radioactivite"], [

@@ -93,7 +93,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(2, "détour", [syn("crochet"), inc("cube", "dé", "dé")], { variantes: ["detour"], famille: ["tour", "tourner", "contourner"] }),
     m(3, "pudique", [syn("réservé"), inc("chandail", "pull", "pu")], { famille: ["pudeur", "impudique", "pudibond", "impudent"] }),
     m(4, "atténuer", [syn("adoucir"), inc("mécréant", "athée", "atté", "athé")], { variantes: ["attenuer"], famille: ["ténu", "ténuité"] }),
-    m(5, "sensibilité", [syn("émotivité"), inc("dollar", "cent", "sen", "cent")], { variantes: ["sensibilite"], famille: ["sens", "sensible", "sentir", "sensation", "insensibilité"] }),
+    m(5, "sensibilité", [syn("émotivité"), inc("hémoglobine", "sang", "sen", "sang")], { variantes: ["sensibilite"], famille: ["sens", "sensible", "sentir", "sensation", "insensibilité"] }),
   ]),
   e("e-312", "Le théâtre qui soigne", "Pour le philosophe de Stagire, la {1} suscite {2} et pitié ; le spectateur en sort {3}, ses {4} ainsi {5}.", "la catharsis", ["catharsis"], [
     m(1, "tragédie", [contraire("comédie"), assoc("Racine")], { variantes: ["tragedie"], famille: ["tragique", "tragédien"] }),

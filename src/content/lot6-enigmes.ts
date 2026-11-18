@@ -91,7 +91,7 @@ export const LOT6_ENIGMES: Enigme[] = [
   ]),
   e("e-361", "Ésope reste ici et se repose", "Le mot {1} se lit dans les deux {2} : on peut le {3} de droite à gauche ; « kayak » en est un autre {4}, d'une parfaite {5}.", "le palindrome", ["palindrome", "un palindrome"], [
     m(1, "radar", [assoc("sonar", "voisin"), assoc("flash")], { famille: ["radariste"] }),
-    m(2, "sens", [syn("direction"), assoc("interdit")], { famille: ["sensé", "sensible", "sentir", "sensation"] }),
+    m(2, "sens", [syn("direction"), inc("hémoglobine", "sang", "sen", "sang")], { famille: ["sensé", "sensible", "sentir", "sensation"] }),
     m(3, "lire", [syn("déchiffrer"), inc("matelas", "lit", "li")], { famille: ["lecture", "lecteur", "lisible", "relire"] }),
     m(4, "exemple", [syn("spécimen"), inc("divorcé", "ex", "ex")], { famille: ["exemplaire", "exemplarité"] }),
     m(5, "symétrie", [syn("équilibre"), inc("la", "si", "sy", "si")], { variantes: ["symetrie"], famille: ["symétrique", "asymétrie", "métrique"] }),
@@ -147,7 +147,7 @@ export const LOT6_ENIGMES: Enigme[] = [
   ]),
   e("e-369", "Le démon de Laplace", "Tout {1} a sa {2} ; une {3} qui connaîtrait l'état présent de l'univers pourrait {4} l'avenir : la {5} n'y serait qu'une illusion.", "le déterminisme", ["déterminisme", "determinisme"], [
     m(1, "effet", [syn("conséquence"), inc("tour", "Eiffel", "ef", "eif")], { famille: ["effectif", "effectuer", "efficace"] }),
-    m(2, "cause", [syn("origine"), assoc("perdue")], { famille: ["causer", "causalité", "causal"] }),
+    m(2, "cause", [syn("origine"), inc("poule", "coq", "co", "coq")], { famille: ["causer", "causalité", "causal"] }),
     m(3, "intelligence", [syn("esprit"), inc("extérieur", "intérieur", "int", "int")], { famille: ["intelligent", "intelligible", "intellectuel"] }),
     m(4, "prédire", [syn("prophétiser"), inc("champs", "prés", "pré")], { variantes: ["predire"], famille: ["dire", "prédiction", "diction"] }),
     m(5, "liberté", [syn("autonomie"), inc("matelas", "lit", "li")], { variantes: ["liberte"], famille: ["libre", "libérer", "libéral", "libération"] }),
@@ -177,7 +177,7 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(1, "veuve", [syn("douairière"), assoc("Clicquot")], { famille: ["veuf", "veuvage"] }),
     m(2, "colossal", [syn("gigantesque"), inc("glue", "colle", "col")], { famille: ["colosse"] }),
     m(3, "colonnes", [syn("piliers"), inc("poule", "coq", "co", "coq")], { variantes: ["colonne"], famille: ["colonnade"] }),
-    m(4, "cendres", [syn("restes"), assoc("urne")], { variantes: ["cendre"], famille: ["cendrier", "Cendrillon", "incinérer"] }),
+    m(4, "cendres", [syn("restes"), inc("hémoglobine", "sang", "cen", "sang")], { variantes: ["cendre"], famille: ["cendrier", "Cendrillon", "incinérer"] }),
     m(5, "merveilles", [syn("prodiges"), inc("père", "mère", "mer", "mèr")], { variantes: ["merveille"], famille: ["merveilleux", "émerveiller"] }),
   ]),
   e("e-374", "Ni entrer ni sortir", "Une {1} encercle le port ; les navires {2} restent à quai ; la {3} gagne la ville ; Napoléon voulut ainsi ruiner le {4} anglais ; Berlin-Ouest tint grâce au pont {5}.", "le blocus", ["blocus"], [

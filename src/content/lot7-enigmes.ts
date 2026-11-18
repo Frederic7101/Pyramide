@@ -246,7 +246,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
   difficile("e-381", "Locke et Hume", "Toute {1} vient de l'{2} : rien n'est dans l'esprit qui ne soit d'abord passé par les {3} ; contre les {4} innées, Locke compare l'esprit à une {5} blanche. Quelle est cette doctrine ?", "l'empirisme", ["empirisme", "l'empiriste", "empiriste"], [
     m(1, "connaissance", [syn("savoir"), assoc("perdre")], { famille: ["connaître", "connaisseur", "reconnaître"] }),
     m(2, "expérience", [syn("vécu"), inc("divorcé", "ex", "ex")], { variantes: ["experience"], famille: ["expérimenter", "expérimental", "expert"] }),
-    m(3, "sens", [assoc("cinq"), assoc("interdit")], { famille: ["sensation", "sensible", "sentir", "sensoriel"] }),
+    m(3, "sens", [assoc("odorat", "exemple"), inc("hémoglobine", "sang", "sen", "sang")], { famille: ["sensation", "sensible", "sentir", "sensoriel"] }),
     m(4, "idées", [syn("pensées"), inc("elle", "il", "i", "il")], { variantes: ["idée", "idees"], famille: ["idéal", "idéologie"] }),
     m(5, "feuille", [syn("page"), inc("eau", "feu", "feu")], { famille: ["feuillage", "feuillet", "effeuiller"] }),
   ]),
@@ -309,7 +309,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
   difficile("e-390", "Les voyelles de Rimbaud", "Pour certains, chaque {1} a sa {2} : le A est noir, le E blanc ; les {3} se mêlent, on {4} les notes et l'on goûte les {5}. Quel est ce phénomène ?", "la synesthésie", ["synesthésie", "synesthesie"], [
     m(1, "lettre", [syn("missive"), assoc("alphabet")], { variantes: ["lettres"], famille: ["lettré", "illettré", "littéral"] }),
     m(2, "couleur", [syn("teinte"), inc("nuque", "cou", "cou")], { famille: ["coloré", "colorier", "coloris", "décolorer"] }),
-    m(3, "sensations", [syn("impressions"), inc("dollar", "cent", "sen", "cent")], { variantes: ["sensation"], famille: ["sens", "sensible", "sensoriel", "sentir"] }),
+    m(3, "sensations", [syn("impressions"), inc("hémoglobine", "sang", "sen", "sang")], { variantes: ["sensation"], famille: ["sens", "sensible", "sensoriel", "sentir"] }),
     m(4, "voit", [syn("aperçoit"), assoc("aveugle")], { famille: ["voir", "vision", "visible", "vue"] }),
     m(5, "formes", [syn("silhouettes"), inc("faible", "fort", "for")], { variantes: ["forme"], famille: ["former", "formel", "déformer"] }),
   ]),

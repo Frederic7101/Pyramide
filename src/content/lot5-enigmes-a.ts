@@ -78,7 +78,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(2, "bras", [assoc("jambe", "paire"), assoc("biceps")], { famille: ["brasse", "embrasser", "bracelet"] }),
     m(3, "crues", [syn("débordements"), inc("cuit", "cru", "cru")], { variantes: ["crue"], famille: ["décrue", "croître"] }),
     m(4, "alluvions", [syn("sédiments"), inc("briquet", "allumette", "allu")], { variantes: ["alluvion"], famille: ["alluvial"] }),
-    m(5, "triangle", [assoc("carré", "voisin"), assoc("Bermudes")], { famille: ["triangulaire", "angle"] }),
+    m(5, "triangle", [assoc("isocèle", "voisin")], { famille: ["triangulaire", "angle"] }),
   ]),
   e("e-510", "Puzzle de Ravenne", "Des milliers de {1} de marbre ou de {2}, fixés dans le {3}, forment un {4} sur le sol des {5} romaines.", "la mosaïque", ["mosaïque", "mosaique"], [
     m(1, "cubes", [assoc("Rubik", "marque"), assoc("glaçons")], { variantes: ["cube"], famille: ["cubique", "cubisme"] }),

@@ -67,7 +67,7 @@ export const LOT2_ENIGMES: Enigme[] = [
       { rang: 3, reponse: "marins", variantes: ["marin"], mise: 2, famille: ["mer", "marine", "maritime", "marée"],
         briques: [syn("matelots"), inc("époux", "mari", "mari")] },
       { rang: 4, reponse: "cap", mise: 2, famille: ["capitaine", "capital", "chef"],
-        briques: [syn("direction"), assoc("Horn")] },
+        briques: [syn("direction"), inc("Canaveral", "cap", "cap")] },
       { rang: 5, reponse: "égarer", variantes: ["egarer", "s'égarer"], mise: 2, famille: ["égarement", "garer", "gare"],
         briques: [syn("perdre"), inc("inégal", "égal", "éga")] },
     ],
