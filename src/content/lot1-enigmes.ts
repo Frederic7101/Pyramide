@@ -31,7 +31,7 @@ export const LOT1_ENIGMES: Enigme[] = [
     "Mes deux {1} ne se rejoignent qu'à midi ; on me remontait grâce à un {2} ; je loge au {3} de mon maître ; la Suisse est mon {4} de prédilection ; sans moi, vous seriez toujours en {5}.",
     "une montre", ["montre", "la montre"], [
     m(1, "aiguilles", [syn("épingles"), assoc("sapin", undefined, "homonyme"), inc("inégal", "égal", "aig", "ég")], { variantes: ["aiguille"], famille: ["aiguillon", "aiguiser", "aigu", "aiguillage"] }),
-    m(2, "ressort", [assoc("spirale", "genre"), assoc("matelas"), inc("argent", "or", "ort", "or", "fin")], { famille: ["ressortir", "sortir", "sortie"] }),
+    m(2, "ressort", [assoc("spirale", "genre"), assoc("matelas"), inc("encore", "re", "re")], { famille: ["ressortir", "sortir", "sortie"] }),
     m(3, "poignet", [assoc("cheville", "paire"), inc("pomme", "poire", "poi")], { famille: ["poing", "poigne", "poignée", "empoigner"] }),
     m(4, "pays", [syn("nation"), inc("guerre", "paix", "pa")], { famille: ["paysan", "paysage", "dépayser"] }),
     m(5, "retard", [contraire("avance"), inc("aller", "retour", "re")], { famille: ["tard", "tardif", "retarder", "attarder"] }),

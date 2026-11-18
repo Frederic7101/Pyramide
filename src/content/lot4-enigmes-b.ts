@@ -54,7 +54,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(5, "sapin", [assoc("conifère", "genre"), assoc("guirlande"), inc("ta", "sa", "sa")], { variantes: ["sapins"], famille: ["sapinière"] }),
   ]),
   e("e-431", "Rentrée des classes", "Sur le dos de l'{1}, il contient la {2}, les {3}, la {4} et le {5} pour la récréation.", "le cartable", ["cartable", "un cartable"], [
-    m(1, "écolier", [syn("élève"), inc("délier", "lier", "lier", undefined, "fin")], { variantes: ["ecolier"], famille: ["école", "scolaire"] }),
+    m(1, "écolier", [syn("élève"), inc("Umberto", "Eco", "éco", "éco")], { variantes: ["ecolier"], famille: ["école", "scolaire"] }),
     m(2, "trousse", [syn("étui"), assoc("crayons"), inc("gruyère", "trous", "trou", "trou")], { famille: ["trousseau", "retrousser"] }),
     m(3, "cahiers", [syn("carnets"), inc("canoë", "kayak", "cahi", "kay")], { variantes: ["cahier"] }),
     m(4, "règle", [assoc("équerre", "voisin"), assoc("graduée"), inc("Marley", "reggae", "règ", "reg")], { variantes: ["regle"], famille: ["régler", "règlement", "régulier"] }),
@@ -72,7 +72,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(2, "bleue", [syn("azurée"), assoc("Schtroumpf")], { variantes: ["bleu", "bleus", "bleues"], famille: ["bleuté", "bleuir"] }),
     m(3, "ouvriers", [syn("travailleurs"), inc("fermer", "ouvrir", "ouvri")], { variantes: ["ouvrier"], famille: ["ouvrage", "œuvre", "ouvrer"] }),
     m(4, "ceinture", [assoc("bretelles", "voisin"), inc("malade", "sain", "cein", "sain")], { famille: ["ceindre", "ceinturer"] }),
-    m(5, "genoux", [assoc("coudes", "voisin"), assoc("rotule"), inc("vous", "nous", "noux", "nous", "fin")], { variantes: ["genou"], famille: ["agenouiller", "genouillère"] }),
+    m(5, "genoux", [assoc("coudes", "voisin"), assoc("rotule"), inc("Uno", "jeu", "ge", "jeu")], { variantes: ["genou"], famille: ["agenouiller", "genouillère"] }),
   ]),
   e("e-434", "Feu de camp", "Le {1} pince ses {2} avec les {3} ; en {4}, on chante autour du feu ; branchée, elle devient {5}.", "la guitare", ["guitare", "une guitare"], [
     m(1, "musicien", [syn("instrumentiste"), inc("Louvre", "musée", "mus")], { variantes: ["musicienne"], famille: ["musique", "musical"] }),
@@ -85,14 +85,14 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(1, "selle", [assoc("étrier", "voisin"), inc("poivre", "sel", "sel")], { famille: ["seller", "sellier"] }),
     m(2, "guidon", [assoc("volant", "voisin"), inc("houx", "gui", "gui")], { famille: ["guider", "guide"] }),
     m(3, "pédales", [assoc("accélérateur", "exemple"), inc("mémé", "pépé", "pé")], { variantes: ["pédale", "pedales"], famille: ["pédaler", "pédalier"] }),
-    m(4, "équilibre", [syn("stabilité"), inc("occupé", "libre", "libre", undefined, "fin")], { variantes: ["equilibre"], famille: ["équilibrer", "déséquilibre", "équilibriste"] }),
+    m(4, "équilibre", [syn("stabilité"), inc("cheval", "équidé", "équi", "équi")], { variantes: ["equilibre"], famille: ["équilibrer", "déséquilibre", "équilibriste"] }),
     m(5, "chambre", [syn("pièce"), assoc("pneu"), inc("Élysées", "champs", "cham")], { famille: ["chambrer", "chambrée"] }),
   ]),
   e("e-436", "Pivot et ses pièges", "Le {1} lit lentement ; chacun écrit sur sa {2} ; l'{3} est mise à rude épreuve ; on oublie des {4} ; trop de fautes, et c'est le {5}.", "la dictée", ["dictée", "dictee", "une dictée"], [
     m(1, "maître", [syn("instituteur"), inc("centimètre", "mètre", "maître", "mètre")], { variantes: ["maitre", "maîtresse"], famille: ["maîtriser", "maîtrise"] }),
     m(2, "copie", [syn("devoir"), inc("copine", "copain", "cop")], { famille: ["copier", "photocopie"] }),
     m(3, "orthographe", [assoc("grammaire", "voisin"), inc("argent", "or", "or")], { famille: ["orthographier", "orthographique"] }),
-    m(4, "accents", [assoc("circonflexe", "exemple"), inc("avec", "sans", "cents", "sans", "fin")], { variantes: ["accent"], famille: ["accentuer"] }),
+    m(4, "accents", [assoc("circonflexe", "exemple")], { variantes: ["accent"], famille: ["accentuer"] }),
     m(5, "zéro", [syn("néant"), assoc("pointé")], { variantes: ["zero"] }),
   ]),
   e("e-437", "Au-dessus des nuages", "Dans l'{1}, on dépose ses {2} ; le {3} attend l'autorisation de quitter la {4} ; à bord, l'{5} sert un plateau-repas.", "l'avion", ["avion", "un avion"], [
@@ -173,7 +173,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(5, "ride", [syn("pli"), inc("pleurer", "rire", "ri")], { variantes: ["rides"], famille: ["rider", "ridé"] }),
   ]),
   e("e-448", "Dix heures, on sort !", "La {1} sonne ; dans la {2}, on saute à la {3} ou l'on joue aux {4} ; quand il pleut, on reste sous le {5}.", "la récréation", ["récréation", "recreation"], [
-    m(1, "cloche", [assoc("carillon", "voisin"), assoc("Pâques"), inc("beau", "moche", "oche", undefined, "fin")], { famille: ["clocher", "clochette"] }),
+    m(1, "cloche", [assoc("carillon", "voisin"), assoc("Pâques"), inc("Nougaro", "Claude", "clo", "Clau")], { famille: ["clocher", "clochette"] }),
     m(2, "cour", [assoc("jardin", "paire"), inc("long", "court", "cour")], { famille: ["courtisan", "courtois"] }),
     m(3, "marelle", [assoc("élastique", "voisin"), assoc("craie"), inc("époux", "mari", "mar")]),
     m(4, "billes", [assoc("osselets", "voisin"), inc("garçon", "fille", "illes", "ille", "fin")], { variantes: ["bille"] }),

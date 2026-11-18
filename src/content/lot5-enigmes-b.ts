@@ -54,7 +54,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
     m(5, "châtiment", [syn("punition"), assoc("crime"), inc("félin", "chat", "chat")], { variantes: ["chatiment"], famille: ["châtier"] }),
   ]),
   e("e-531", "La boîte de Pandore", "Cette {1} passe ses journées à {2} ses voisins, l'œil collé à la {3} ; aucun {4} ne lui résiste : c'est un bien {5} défaut.", "la curiosité", ["curiosité", "curiosite", "le curieux"], [
-    m(1, "commère", [syn("pipelette"), assoc("ragots"), inc("père", "mère", "mère", undefined, "fin")], { variantes: ["commere"] }),
+    m(1, "commère", [syn("pipelette"), inc("ressemble", "comme", "comm", "comme")], { variantes: ["commere"] }),
     m(2, "espionner", [syn("épier"), assoc("voisins"), inc("ouest", "est", "es")], { famille: ["espion", "espionnage"] }),
     m(3, "serrure", [assoc("clé", "paire"), assoc("trou")], { famille: ["serrer", "serrurier"] }),
     m(4, "secret", [syn("mystère"), assoc("défense")], { famille: ["secrète", "secrètement", "secrétaire"] }),
@@ -138,7 +138,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
     m(5, "fabuleux", [syn("mythique"), inc("mi", "fa", "fa")], { famille: ["fable", "fabuliste"] }),
   ]),
   e("e-543", "Piqûre fatale", "Sa roue tourne et le {1} se garnit de {2} ; le pied presse la {3} ; la {4} y passe ses veillées ; la Belle s'y pique et tombe dans un long {5}.", "le rouet", ["rouet"], [
-    m(1, "fuseau", [assoc("bobine", "voisin"), inc("pelle", "seau", "seau", "seau", "fin")]),
+    m(1, "fuseau", [assoc("bobine", "voisin"), inc("Ariane", "fusée", "fuse", "fusée")]),
     m(2, "laine", [syn("toison"), assoc("pelote")], { famille: ["lainage", "laineux"] }),
     m(3, "pédale", [assoc("embrayage", "voisin"), assoc("douce")], { variantes: ["pedale"], famille: ["pédaler", "pédalier", "pédestre"] }),
     m(4, "fileuse", [syn("tisserande"), assoc("quenouille")], { famille: ["filer", "fil", "filature"] }),
@@ -174,7 +174,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
   ]),
   e("e-548", "Avant le stylo-bille", "Logé dans le trou du {1}, il attendait l'{2}, qui venait y {3} sa plume ; un {4} séchait ensuite les {5}.", "l'encrier", ["encrier", "un encrier"], [
     m(1, "pupitre", [syn("bureau"), assoc("partition")]),
-    m(2, "écolier", [syn("élève"), assoc("blouse"), inc("délier", "lier", "lier", undefined, "fin")], { variantes: ["ecolier"], famille: ["école", "scolaire"] }),
+    m(2, "écolier", [syn("élève"), inc("Umberto", "Eco", "éco", "éco")], { variantes: ["ecolier"], famille: ["école", "scolaire"] }),
     m(3, "tremper", [syn("mouiller"), assoc("acier")], { famille: ["trempe", "détremper"] }),
     m(4, "buvard", [assoc("papier", "genre"), assoc("absorbant")], { famille: ["boire", "buveur"] }),
     m(5, "taches", [syn("salissures"), assoc("léopard")], { variantes: ["tache"], famille: ["tacher", "entacher"] }),

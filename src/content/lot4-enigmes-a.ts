@@ -55,7 +55,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
     m(5, "ail", [assoc("oignon", "voisin"), assoc("vampire")], { famille: ["aïoli", "ailloli"] }),
   ]),
   e("e-406", "Carré de légumes", "On y vient {1} des graines, arroser les jeunes {2}, arracher les mauvaises {3}, chasser les {4} et cueillir les {5} bien mûres.", "le potager", ["potager", "le jardin potager", "jardin potager"], [
-    m(1, "semer", [syn("cultiver"), assoc("graine"), inc("haïr", "aimer", "mer", undefined, "fin")], { famille: ["semis", "semence", "semeur", "ensemencer", "parsemer"] }),
+    m(1, "semer", [syn("cultiver"), inc("te", "se", "se")], { famille: ["semis", "semence", "semeur", "ensemencer", "parsemer"] }),
     m(2, "plants", [syn("pousses"), inc("plafond", "plancher", "plan")], { variantes: ["plant"], famille: ["planter", "plantation", "plante"] }),
     m(3, "herbes", [syn("gazon"), inc("atmosphère", "air", "her", "air")], { variantes: ["herbe"], famille: ["herbier", "herbivore", "désherber"] }),
     m(4, "limaces", [assoc("escargot", "voisin"), inc("écrire", "lire", "li")], { variantes: ["limace"], famille: ["limaçon"] }),
@@ -101,7 +101,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
     m(2, "écailles", [assoc("plumes", "voisin"), assoc("serpent"), inc("pierre", "caillou", "cailles", "caill", "fin")], { variantes: ["écaille", "ecailles"], famille: ["écailler", "écaillé"] }),
     m(3, "cent", [assoc("quatre-vingt-dix-neuf", "voisin"), inc("avec", "sans", "cent", "sans")], { famille: ["centaine", "centenaire", "centième", "centime", "pourcentage"] }),
     m(4, "feuilles", [assoc("branches", "voisin"), assoc("automne")], { variantes: ["feuille"], famille: ["feuillage", "feuillu", "effeuiller"] }),
-    m(5, "lièvre", [assoc("lapin", "voisin"), inc("Seguin", "chèvre", "èvre", undefined, "fin")], { variantes: ["lievre"], famille: ["levraut"] }),
+    m(5, "lièvre", [assoc("lapin", "voisin"), inc("attacher", "lier", "liè", "lier")], { variantes: ["lievre"], famille: ["levraut"] }),
   ]),
   e("e-413", "Chandeleur", "On mélange la {1}, les œufs et le {2}, on verse la {3} dans la {4} bien chaude, puis on la fait {5} en l'air.", "la crêpe", ["crêpe", "crepe", "une crêpe", "les crêpes"], [
     m(1, "farine", [assoc("semoule", "voisin"), inc("blague", "farce", "far")], { famille: ["fariner", "enfariné", "farineux"] }),
@@ -127,9 +127,9 @@ export const LOT4A_ENIGMES: Enigme[] = [
   e("e-416", "Sauteur des antipodes", "En Australie, il avance par {1} ; la femelle porte son {2} dans sa {3} ; appuyé sur sa {4}, il se bat comme un {5}.", "le kangourou", ["kangourou", "un kangourou"], [
     m(1, "bonds", [syn("sauts"), inc("mauvais", "bon", "bon")], { variantes: ["bond"], famille: ["bondir", "rebondir", "rebond"] }),
     m(2, "petit", [syn("rejeton"), assoc("Poucet"), inc("grand", "petit", "petit")], { famille: ["petitesse", "rapetisser"] }),
-    m(3, "poche", [assoc("sac", "voisin"), assoc("pantalon"), inc("loin", "proche", "oche", undefined, "fin")], { famille: ["pochette", "empocher", "pocher"] }),
+    m(3, "poche", [assoc("sac", "voisin"), assoc("pantalon"), inc("derme", "peau", "po", "peau")], { famille: ["pochette", "empocher", "pocher"] }),
     m(4, "queue", [assoc("tête", "paire"), assoc("comète")], { famille: ["caudal"] }),
-    m(5, "boxeur", [assoc("Tyson", "exemple"), inc("frère", "sœur", "eur", "œur", "fin")], { famille: ["boxe", "boxer"] }),
+    m(5, "boxeur", [assoc("Tyson", "exemple"), inc("moche", "beau", "bo", "beau")], { famille: ["boxe", "boxer"] }),
   ]),
   e("e-417", "Pluie sur commande", "Le {1} le remplit au {2}, le porte par son {3} et, grâce à sa {4} percée de trous, arrose ses {5}.", "l'arrosoir", ["arrosoir", "un arrosoir"], [
     m(1, "jardinier", [syn("horticulteur"), inc("oie", "jars", "jar", "jars")], { famille: ["jardin", "jardinage", "jardiner"] }),
@@ -185,7 +185,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
     m(2, "duvet", [assoc("plumes", "voisin"), assoc("doudoune"), inc("mou", "dur", "du")]),
     m(3, "tête", [syn("crâne"), inc("queue", "tête", "tête")], { variantes: ["tete"], famille: ["têtu", "entêté", "têtard"] }),
     m(4, "bataille", [syn("combat"), inc("avion", "bateau", "bat")], { famille: ["battre", "batailler", "bataillon"] }),
-    m(5, "rêves", [syn("songes"), inc("professeur", "élève", "êves", "ève", "fin")], { variantes: ["rêve", "reves", "reve"], famille: ["rêver", "rêveur", "rêverie"] }),
+    m(5, "rêves", [syn("songes")], { variantes: ["rêve", "reves", "reve"], famille: ["rêver", "rêveur", "rêverie"] }),
   ]),
   e("e-425", "Babar et les siens", "Ce {1} d'Afrique a de larges {2}, une longue {3} et des {4} d'ivoire ; sa {5} est légendaire.", "l'éléphant", ["éléphant", "elephant", "un éléphant"], [
     m(1, "colosse", [syn("géant"), assoc("Rhodes"), inc("glue", "colle", "col")], { famille: ["colossal"] }),

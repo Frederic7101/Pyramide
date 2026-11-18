@@ -90,7 +90,7 @@ export const LOT3_ENIGMES: Enigme[] = [
   ]),
   e("e-311", "Mots de velours", "Dire « il nous a quittés » pour « il est {1} » : voilà un {2} {3} ; on cherche à {4} la réalité pour ménager la {5} d'autrui.", "un euphémisme", ["euphémisme", "l'euphémisme", "euphemisme"], [
     m(1, "mort", [syn("décédé"), inc("vie", "mort", "mort")], { variantes: ["morte", "morts"], famille: ["mourir", "mortel", "mortalité", "mortuaire"] }),
-    m(2, "détour", [syn("crochet"), inc("aller", "retour", "tour", "tour", "fin")], { variantes: ["detour"], famille: ["tour", "tourner", "contourner"] }),
+    m(2, "détour", [syn("crochet"), inc("cube", "dé", "dé")], { variantes: ["detour"], famille: ["tour", "tourner", "contourner"] }),
     m(3, "pudique", [syn("réservé"), inc("chandail", "pull", "pu")], { famille: ["pudeur", "impudique", "pudibond", "impudent"] }),
     m(4, "atténuer", [syn("adoucir"), inc("mécréant", "athée", "atté", "athé")], { variantes: ["attenuer"], famille: ["ténu", "ténuité"] }),
     m(5, "sensibilité", [syn("émotivité"), assoc("épiderme")], { variantes: ["sensibilite"], famille: ["sens", "sensible", "sentir", "sensation", "insensibilité"] }),
@@ -142,7 +142,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(2, "fausseté", [syn("duplicité"), inc("tombe", "fosse", "fau", "fo")], { variantes: ["faussete"], famille: ["faux", "fausser", "falsifier"] }),
     m(3, "retraite", [syn("refuge"), assoc("ermitage")], { famille: ["retirer", "retraité"] }),
     m(4, "solitude", [syn("isolement"), inc("fa", "sol", "sol")], { famille: ["seul", "solitaire", "solo"] }),
-    m(5, "rancune", [syn("ressentiment"), inc("soleil", "lune", "une", "une", "fin")], { famille: ["rancunier"] }),
+    m(5, "rancune", [syn("ressentiment"), inc("vomit", "rend", "ran", "ren")], { famille: ["rancunier"] }),
   ]),
   e("e-319", "Carpe diem", "Cueille le jour : le {1} est le souverain bien ; fuis la {2}, savoure chaque {3} ; Épicure prônait pourtant la {4} plus que l'{5}.", "l'hédonisme", ["hédonisme", "hedonisme"], [
     m(1, "plaisir", [syn("jouissance"), inc("blessure", "plaie", "plai")], { famille: ["plaire", "plaisant", "complaire", "déplaisir"] }),

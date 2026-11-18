@@ -217,7 +217,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
     m(1, "nom", [syn("appellation"), inc("oui", "non", "nom", "non")], { famille: ["nommer", "nominal", "prénom", "surnom"] }),
     m(2, "groupe", [syn("ensemble"), assoc("rock")], { famille: ["grouper", "regrouper", "groupement"] }),
     m(3, "soleil", [assoc("lune", "paire"), inc("fa", "sol", "sol")], { famille: ["solaire", "ensoleillé"] }),
-    m(4, "détour", [syn("crochet"), inc("aller", "retour", "tour", "tour", "fin")], { variantes: ["detour"], famille: ["détourner", "tour", "tourner"] }),
+    m(4, "détour", [syn("crochet"), inc("cube", "dé", "dé")], { variantes: ["detour"], famille: ["détourner", "tour", "tourner"] }),
     m(5, "banalité", [syn("platitude"), inc("haut", "bas", "ba")], { variantes: ["banalite"], famille: ["banal", "banaliser"] }),
   ]),
   difficile("e-453", "Le mal du siècle", "Contre la {1} classique, il exalte la {2} ; il chante la {3}, l'{4} et la {5} des ruines. Quel est ce mouvement ?", "le romantisme", ["romantisme", "les romantiques", "romantique"], [

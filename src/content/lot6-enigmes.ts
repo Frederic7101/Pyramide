@@ -70,7 +70,7 @@ export const LOT6_ENIGMES: Enigme[] = [
   ]),
   e("e-358", "La manière de Rembrandt", "Chez Caravage, un {1} de lumière perce la {2} ; ce {3} saisissant fait surgir les {4} et donne à la scène une intensité {5}.", "le clair-obscur", ["clair-obscur", "clair obscur"], [
     m(1, "rayon", [syn("faisceau"), inc("do", "ré", "ra", "ré")], { famille: ["rayonner", "rayonnement", "rai", "radieux"] }),
-    m(2, "pénombre", [syn("demi-jour"), inc("chiffre", "nombre", "nombre", undefined, "fin")], { variantes: ["penombre"], famille: ["ombre", "ombrage", "sombre"] }),
+    m(2, "pénombre", [syn("demi-jour"), inc("guerre", "paix", "pé", "paix")], { variantes: ["penombre"], famille: ["ombre", "ombrage", "sombre"] }),
     m(3, "contraste", [syn("opposition"), inc("pour", "contre", "contr", "contre")], { famille: ["contraster", "contrastant"] }),
     m(4, "visages", [syn("figures"), inc("mort", "vie", "vi", "vie")], { variantes: ["visage"], famille: ["vis-à-vis", "visagiste", "viser", "vision"] }),
     m(5, "dramatique", [syn("théâtral"), precise(contraire("comique"), "théâtral amène aussi emphatique, affecté ; comique fixe le registre")], { famille: ["drame", "dramaturge", "dramatiser"] }),
@@ -128,7 +128,7 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(1, "sacré", [syn("divin"), precise(contraire("profane"), "divin amène aussi délicieux, sublime ; profane fixe le sens religieux")], { variantes: ["sacre"], famille: ["sacrer", "sacrifice", "consacrer", "sacrement"] }),
     m(2, "pourpre", [syn("écarlate"), inc("contre", "pour", "pour")], { famille: ["pourpré"] }),
     m(3, "bûcher", [syn("brasier"), assoc("Jeanne")], { variantes: ["bucher"], famille: ["bûche", "bûcheron"] }),
-    m(4, "emblème", [syn("symbole"), inc("pâle", "blême", "blème", "blême", "fin")], { variantes: ["embleme"], famille: ["emblématique"] }),
+    m(4, "emblème", [syn("symbole"), inc("bissextile", "an", "em", "an")], { variantes: ["embleme"], famille: ["emblématique"] }),
     m(5, "immortalité", [syn("éternité"), inc("out", "in", "im", "in")], { variantes: ["immortalite"], famille: ["mort", "mortel", "immortel", "mourir", "mortalité"] }),
   ]),
   e("e-367", "Le berger de Sicile", "Ce {1} n'a qu'un {2} au milieu du front ; il enferme Ulysse dans sa {3} ; enivré, il est aveuglé par un {4} brûlant ; « Personne ! », hurle-t-il à ses {5}.", "le cyclope", ["cyclope", "un cyclope"], [
@@ -139,7 +139,7 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(5, "frères", [syn("frangins"), inc("sœurs", "frères", "frèr")], { variantes: ["frère", "freres"], famille: ["fraternel", "fraternité", "confrère"] }),
   ]),
   e("e-368", "Valmont et Merteuil", "Souvent {1}, le roué méprise les {2} ; Valmont, séducteur {3}, enchaîne les {4} jusqu'à sa {5}.", "le libertinage", ["libertinage", "le libertin", "libertin"], [
-    m(1, "athée", [syn("mécréant"), inc("café", "thé", "thée", "thé", "fin")], { variantes: ["athee", "athées"], famille: ["athéisme", "théisme", "théologie"] }),
+    m(1, "athée", [syn("mécréant"), inc("arobase", "at", "ath", "at")], { variantes: ["athee", "athées"], famille: ["athéisme", "théisme", "théologie"] }),
     m(2, "dogmes", [syn("credo"), inc("molosse", "dogue", "dog")], { variantes: ["dogme"], famille: ["dogmatique", "dogmatisme"] }),
     m(3, "impénitent", [syn("incorrigible"), inc("pair", "impair", "imp")], { variantes: ["impenitent"], famille: ["pénitent", "pénitence", "repentir"] }),
     m(4, "conquêtes", [syn("victoires"), inc("pour", "contre", "con")], { variantes: ["conquête", "conquetes"], famille: ["conquérir", "conquérant", "quête"] }),
@@ -153,7 +153,7 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(5, "liberté", [syn("autonomie"), inc("matelas", "lit", "li")], { variantes: ["liberte"], famille: ["libre", "libérer", "libéral", "libération"] }),
   ]),
   e("e-370", "Tic-tac au conservatoire", "Cet {1} bat la {2} grâce à son {3} ; le musicien y règle son {4}, de l'adagio au {5}.", "le métronome", ["métronome", "metronome"], [
-    m(1, "appareil", [syn("dispositif"), inc("différent", "pareil", "pareil", "pareil", "fin")], { famille: ["appareiller", "pareil"] }),
+    m(1, "appareil", [syn("dispositif"), inc("hèche", "appât", "appa", "appât")], { famille: ["appareiller", "pareil"] }),
     m(2, "mesure", [syn("cadence"), inc("sous", "sur", "sure", "sur", "fin")], { famille: ["mesurer", "démesure", "mètre"] }),
     m(3, "balancier", [syn("pendule"), assoc("funambule")], { famille: ["balance", "balancer", "balançoire"] }),
     m(4, "tempo", [syn("vitesse"), assoc("andante")], { famille: ["temps", "temporel", "tempérer"] }),

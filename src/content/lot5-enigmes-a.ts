@@ -55,7 +55,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
   e("e-506", "Peindre dans le frais", "Les {1} sont posés sur un {2} encore {3} ; juché sur un {4}, Michel-Ange couvrit ainsi le {5} de la Sixtine.", "la fresque", ["fresque", "une fresque"], [
     m(1, "pigments", [syn("colorants"), assoc("ocre", "exemple")], { variantes: ["pigment"], famille: ["pigmentation"] }),
     m(2, "enduit", [syn("crépi"), assoc("plâtrier")], { famille: ["enduire"] }),
-    m(3, "humide", [syn("moite"), assoc("éponge"), inc("audacieux", "timide", "mide", undefined, "fin")], { famille: ["humidité", "humidifier"] }),
+    m(3, "humide", [syn("moite"), inc("renifle", "hume", "hum", "hum")], { famille: ["humidité", "humidifier"] }),
     m(4, "échafaudage", [assoc("grue", "voisin"), assoc("façade"), inc("foulard", "écharpe", "écha")], { variantes: ["echafaudage"], famille: ["échafaud", "échafauder"] }),
     m(5, "plafond", [contraire("plancher"), inc("assiette", "plat", "pla", "plat")], { famille: ["plafonner", "plafonnier"] }),
   ]),
