@@ -76,7 +76,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
   e("e-509", "Embouchure en éventail", "Le {1} se divise en {2} ; ses {3} y déposent des {4} ; celui du Nil a la forme d'un {5}.", "le delta", ["delta"], [
     m(1, "fleuve", [assoc("Loire", "exemple"), assoc("océan")], { famille: ["fluvial"] }),
     m(2, "bras", [assoc("jambe", "paire"), assoc("biceps")], { famille: ["brasse", "embrasser", "bracelet"] }),
-    m(3, "crues", [syn("débordements"), assoc("Nil")], { variantes: ["crue"], famille: ["décrue", "croître"] }),
+    m(3, "crues", [syn("débordements"), inc("cuit", "cru", "cru")], { variantes: ["crue"], famille: ["décrue", "croître"] }),
     m(4, "alluvions", [syn("sédiments"), inc("briquet", "allumette", "allu")], { variantes: ["alluvion"], famille: ["alluvial"] }),
     m(5, "triangle", [assoc("carré", "voisin"), assoc("Bermudes")], { famille: ["triangulaire", "angle"] }),
   ]),
@@ -84,7 +84,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(1, "cubes", [assoc("Rubik", "marque"), assoc("glaçons")], { variantes: ["cube"], famille: ["cubique", "cubisme"] }),
     m(2, "verre", [syn("cristal"), inc("rouge", "vert", "ver")], { famille: ["verrerie", "verrier", "verrière"] }),
     m(3, "mortier", [syn("ciment"), inc("vie", "mort", "mort")]),
-    m(4, "motif", [syn("dessin"), assoc("tapisserie")], { famille: ["motiver", "motivation"] }),
+    m(4, "motif", [syn("dessin"), inc("auto", "moto", "mo", "mo")], { famille: ["motiver", "motivation"] }),
     m(5, "villas", [syn("demeures"), inc("mort", "vie", "vi", "vie")], { variantes: ["villa"], famille: ["village", "villégiature"] }),
   ]),
   e("e-511", "Assiégé", "Ceint de {1} et de {2} remplies d'eau, il se dresse autour de son {3} ; on entre sous la {4} par le pont-levis ; les archers tirent par les {5}.", "le château fort", ["château fort", "château-fort", "chateau fort", "le château-fort", "la forteresse", "forteresse"], [
@@ -92,7 +92,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(2, "douves", [syn("fossés"), inc("aigre", "doux", "dou")], { variantes: ["douve"] }),
     m(3, "donjon", [assoc("tour", "genre"), assoc("Dragons")]),
     m(4, "herse", [syn("grille"), assoc("labour")], { famille: ["herser"] }),
-    m(5, "meurtrières", [syn("tueuses"), assoc("fente")], { variantes: ["meurtrière", "meurtrieres"], famille: ["meurtre", "meurtrier", "meurtrir"] }),
+    m(5, "meurtrières", [syn("tueuses"), inc("vit", "meurt", "meur", "meur")], { variantes: ["meurtrière", "meurtrieres"], famille: ["meurtre", "meurtrier", "meurtrir"] }),
   ]),
   e("e-512", "Le rasoir national", "Pendant la {1}, le {2} attache le {3} à la planche ; le {4} s'abat ; la foule assiste au {5}.", "la guillotine", ["guillotine"], [
     m(1, "terreur", [syn("épouvante"), inc("ciel", "terre", "ter", "terre")], { famille: ["terrible", "terrifier", "terroriste", "terrorisme"] }),
@@ -103,7 +103,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
   ]),
   e("e-513", "L'œil du mont Palomar", "Son {1} concave capte la lumière des {2} ; l'{3} y observe des {4} lointaines ; Hubble en a placé un en {5}.", "le télescope", ["télescope", "telescope"], [
     m(1, "miroir", [syn("glace"), inc("ré", "mi", "mi")], { famille: ["miroiter", "mirer", "admirer"] }),
-    m(2, "étoiles", [syn("astres"), inc("ou", "et", "é", "et")], { variantes: ["étoile", "etoiles"], famille: ["étoilé"] }),
+    m(2, "étoiles", [syn("astres"), inc("hiver", "été", "ét", "ét")], { variantes: ["étoile", "etoiles"], famille: ["étoilé"] }),
     m(3, "astronome", [assoc("savant", "genre"), inc("étoile", "astre", "astr", "astre")], { famille: ["astronomie", "astre", "astral"] }),
     m(4, "galaxies", [assoc("Andromède", "exemple"), inc("courtois", "galant", "ga", "ga")], { variantes: ["galaxie"], famille: ["galactique"] }),
     m(5, "orbite", [syn("trajectoire"), inc("argent", "or", "or")], { famille: ["orbital", "orbe"] }),
@@ -137,7 +137,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(5, "grossissement", [syn("agrandissement"), inc("caverne", "grotte", "gro")], { famille: ["gros", "grossir", "grosseur"] }),
   ]),
   e("e-518", "Colère des profondeurs", "Deux {1} glissent l'une contre l'autre ; des {2} se propagent depuis l'{3} ; l'échelle de Richter mesure la {4} ; puis viennent les {5}.", "le séisme", ["séisme", "seisme", "le tremblement de terre", "tremblement de terre"], [
-    m(1, "plaques", [syn("dalles"), assoc("tectonique")], { variantes: ["plaque"], famille: ["plaquer", "placage"] }),
+    m(1, "plaques", [syn("dalles"), inc("assiette", "plat", "pla", "plat")], { variantes: ["plaque"], famille: ["plaquer", "placage"] }),
     m(2, "ondes", [syn("vibrations"), assoc("radio"), decl("court")], { variantes: ["onde"], famille: ["ondulation", "onduler", "inonder"] }),
     m(3, "épicentre", [syn("foyer"), inc("blé", "épi", "épi")], { variantes: ["epicentre"], famille: ["centre", "central"] }),
     m(4, "magnitude", [syn("ampleur"), inc("nabab", "magnat", "magn")]),
@@ -146,7 +146,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
   e("e-519", "Au bout des doigts", "Caché derrière le {1}, l'artiste tire les {2} ; la poupée de {3} s'anime ; les enfants crient quand surgit le {4} armé de son {5}.", "la marionnette", ["marionnette", "les marionnettes", "le guignol", "guignol"], [
     m(1, "rideau", [syn("tenture"), inc("pleurer", "rire", "ri")], { variantes: ["rideaux"] }),
     m(2, "ficelles", [syn("cordelettes"), inc("fille", "fils", "fi", "fi")], { variantes: ["ficelle"], famille: ["ficeler"] }),
-    m(3, "bois", [assoc("chêne", "exemple"), assoc("menuisier")], { famille: ["boisé", "boiserie", "bûche"] }),
+    m(3, "bois", [assoc("chêne", "exemple"), inc("mange", "boit", "bois", "boit")], { famille: ["boisé", "boiserie", "bûche"] }),
     m(4, "gendarme", [syn("pandore"), assoc("Saint-Tropez")], { famille: ["gendarmerie"] }),
     m(5, "bâton", [syn("gourdin"), inc("haut", "bas", "ba")], { variantes: ["baton"], famille: ["bâtonnet", "bastonnade"] }),
   ]),
@@ -174,9 +174,9 @@ export const LOT5A_ENIGMES: Enigme[] = [
   e("e-523", "Ouvrage d'art romain", "Les {1} romains bâtirent ces {2} superposées ; une légère {3} permet à l'eau de {4} jusqu'aux {5} de la cité.", "l'aqueduc", ["aqueduc", "un aqueduc"], [
     m(1, "ingénieurs", [syn("techniciens"), inc("out", "in", "in")], { variantes: ["ingénieur", "ingenieurs"], famille: ["ingénieux", "génie", "ingénierie"] }),
     m(2, "arches", [syn("voûtes"), inc("septième", "art", "ar", "art")], { variantes: ["arche"], famille: ["arc", "arcade"] }),
-    m(3, "pente", [syn("déclivité"), assoc("savonneuse")], { famille: ["pentu"] }),
+    m(3, "pente", [syn("déclivité"), inc("Peter", "Pan", "pen", "pan")], { famille: ["pentu"] }),
     m(4, "couler", [syn("ruisseler"), inc("nuque", "cou", "cou")], { famille: ["coulée", "écouler", "coulant"] }),
-    m(5, "thermes", [syn("bains"), assoc("Caracalla")], { famille: ["thermal", "thermique"] }),
+    m(5, "thermes", [syn("bains"), inc("ciel", "terre", "ther", "terre")], { famille: ["thermal", "thermique"] }),
   ]),
   e("e-524", "Le dernier voyage du pharaon", "Vidé de ses {1}, le corps est séché dans le {2}, enduit de {3}, puis enveloppé de bandes de {4} ; il repose enfin dans un {5}.", "la momie", ["momie", "la momification", "momification"], [
     m(1, "entrailles", [syn("viscères"), inc("sortie", "entrée", "entr")], {}),

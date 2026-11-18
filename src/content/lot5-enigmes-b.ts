@@ -126,7 +126,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
   e("e-541", "Le comte des Carpates", "Il plante ses {1} dans les cous, dort le jour dans un {2}, fuit l'{3} et redoute l'{4} ; un {5} dans le cœur l'achève.", "le vampire", ["vampire"], [
     m(1, "crocs", [syn("canines"), assoc("loup")], { variantes: ["croc"] }),
     m(2, "cercueil", [syn("sarcophage"), assoc("croque-mort")]),
-    m(3, "ail", [assoc("échalote", "voisin"), assoc("gousse")]),
+    m(3, "ail", [assoc("échalote", "voisin"), inc("ouille", "aïe", "ai", "aï")]),
     m(4, "aube", [syn("aurore"), inc("bas", "haut", "au", "au")], { famille: ["aubade"] }),
     m(5, "pieu", [syn("piquet"), assoc("lit", "autre")]),
   ]),
@@ -153,7 +153,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
   ]),
   e("e-545", "Corps et biens", "Pris dans la {1}, le navire heurte un récif ; sa {2} se brise ; il va {3} ; on met les {4} à la mer ; les {5} sont rares.", "le naufrage", ["naufrage", "un naufrage"], [
     m(1, "tempête", [syn("tourmente"), assoc("Shakespeare")], { variantes: ["tempete"], famille: ["tempêter", "temps"] }),
-    m(2, "coque", [assoc("carène", "voisin"), assoc("œuf")]),
+    m(2, "coque", [assoc("carène", "voisin"), inc("poule", "coq", "co", "coq")]),
     m(3, "sombrer", [syn("couler"), inc("lumière", "son", "som", "son")], { famille: ["sombre"] }),
     m(4, "canots", [syn("chaloupes"), assoc("sauvetage"), inc("thé", "café", "ca")], { variantes: ["canot"] }),
     m(5, "rescapés", [syn("survivants"), inc("partir", "rester", "res")], { variantes: ["rescapé", "rescapes"] }),

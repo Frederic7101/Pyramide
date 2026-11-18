@@ -82,7 +82,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(5, "brièveté", [syn("fugacité"), precise(syn("concision"), "fugacité ne dit que la durée ; concision ajoute le sens de la forme brève et écarte éphémère"), inc("Bardot", "Brigitte", "bri")], { variantes: ["brievete"], famille: ["bref", "brièvement", "abréger", "abréviation"] }),
   ]),
   e("e-310", "Obscure clarté", "Cette lueur qui tombe des {1} unit deux termes {2} ; cette figure de {3} cultive le {4} et ravit les amateurs de {5}.", "l'oxymore", ["oxymore", "un oxymore", "oxymoron"], [
-    m(1, "étoiles", [syn("astres"), inc("ou", "et", "é", "et")], { variantes: ["étoile", "etoiles"], famille: ["étoilé", "stellaire", "constellation"] }),
+    m(1, "étoiles", [syn("astres"), inc("hiver", "été", "ét", "ét")], { variantes: ["étoile", "etoiles"], famille: ["étoilé", "stellaire", "constellation"] }),
     m(2, "contradictoires", [syn("opposés"), inc("pour", "contre", "contr", "contre")], { variantes: ["contradictoire"], famille: ["contredire", "dire", "diction", "contradiction"] }),
     m(3, "style", [syn("manière"), assoc("Flaubert")], { famille: ["styliste", "stylo", "stylet"] }),
     m(4, "paradoxe", [syn("antinomie"), assoc("Zénon"), inc("ombrelle", "parasol", "para")], { famille: ["doxa", "orthodoxe", "hétérodoxe"] }),
@@ -93,11 +93,11 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(2, "détour", [syn("crochet"), inc("cube", "dé", "dé")], { variantes: ["detour"], famille: ["tour", "tourner", "contourner"] }),
     m(3, "pudique", [syn("réservé"), inc("chandail", "pull", "pu")], { famille: ["pudeur", "impudique", "pudibond", "impudent"] }),
     m(4, "atténuer", [syn("adoucir"), inc("mécréant", "athée", "atté", "athé")], { variantes: ["attenuer"], famille: ["ténu", "ténuité"] }),
-    m(5, "sensibilité", [syn("émotivité"), assoc("épiderme")], { variantes: ["sensibilite"], famille: ["sens", "sensible", "sentir", "sensation", "insensibilité"] }),
+    m(5, "sensibilité", [syn("émotivité"), inc("dollar", "cent", "sen", "cent")], { variantes: ["sensibilite"], famille: ["sens", "sensible", "sentir", "sensation", "insensibilité"] }),
   ]),
   e("e-312", "Le théâtre qui soigne", "Pour le philosophe de Stagire, la {1} suscite {2} et pitié ; le spectateur en sort {3}, ses {4} ainsi {5}.", "la catharsis", ["catharsis"], [
     m(1, "tragédie", [contraire("comédie"), assoc("Racine")], { variantes: ["tragedie"], famille: ["tragique", "tragédien"] }),
-    m(2, "crainte", [syn("peur"), assoc("Dieu")], { variantes: ["terreur"], famille: ["craindre", "craintif"] }),
+    m(2, "crainte", [syn("peur"), inc("redoute", "craint", "crain", "crain")], { variantes: ["terreur"], famille: ["craindre", "craintif"] }),
     m(3, "apaisé", [syn("rasséréné"), inc("disciple", "apôtre", "ap")], { variantes: ["apaisée", "apaisés", "apaise"], famille: ["paix", "paisible", "apaiser", "pacifique"] }),
     m(4, "passions", [syn("émotions"), inc("maman", "papa", "pa")], { variantes: ["passion"], famille: ["passionner", "passionnel", "pâtir", "patient"] }),
     m(5, "purgées", [syn("libérées"), inc("voulu", "pu", "pu")], { variantes: ["purgée", "purgés", "purgé", "purgees"], famille: ["purger", "purge", "pur", "pureté"] }),
@@ -131,7 +131,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(5, "abstraite", [syn("théorique"), inc("curé", "abbé", "ab")], { variantes: ["abstrait"], famille: ["abstraire", "abstraction", "traction"] }),
   ]),
   e("e-317", "Élégance insolente", "Brummell en fut le {1} : une {2} étudiée, un {3} impeccable, une {4} affectée et un mépris souverain pour la {5}.", "le dandysme", ["dandysme"], [
-    m(1, "modèle", [syn("parangon"), assoc("défilé")], { variantes: ["modele"], famille: ["modeler", "modélisme", "mode"] }),
+    m(1, "modèle", [syn("parangon"), inc("auto", "moto", "mo", "mo")], { variantes: ["modele"], famille: ["modeler", "modélisme", "mode"] }),
     m(2, "nonchalance", [syn("indolence"), inc("oui", "non", "non")], { famille: ["chaloir", "nonchalant"] }),
     m(3, "costume", [syn("complet"), inc("poule", "coq", "co", "coq")], { famille: ["coutume", "costumier"] }),
     m(4, "impertinence", [syn("insolence"), inc("ciré", "imper", "imper")], { famille: ["pertinence", "pertinent", "appartenir"] }),
@@ -156,10 +156,10 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(2, "certitude", [syn("conviction"), inc("biche", "cerf", "cer")], { famille: ["certain", "certifier", "certes", "incertitude"] }),
     m(3, "illusoire", [syn("chimérique"), inc("atoll", "île", "il")], { famille: ["illusion", "illusionniste"] }),
     m(4, "ignorance", [contraire("connaissance"), inc("elle", "il", "i", "il")], { famille: ["ignorer", "ignare"] }),
-    m(5, "crédulité", [syn("naïveté"), assoc("charlatan")], { variantes: ["credulite"], famille: ["croire", "crédule", "crédit", "croyance"] }),
+    m(5, "crédulité", [syn("naïveté"), inc("invente", "crée", "cré", "cré")], { variantes: ["credulite"], famille: ["croire", "crédule", "crédit", "croyance"] }),
   ]),
   e("e-321", "Toujours demain", "Remettre sans cesse l'{1}, chercher des {2}, multiplier les {3} et les {4} : voilà qui exaspère les {5}.", "l'atermoiement", ["atermoiement", "atermoiements"], [
-    m(1, "ouvrage", [syn("travail"), assoc("métier")], { famille: ["œuvre", "ouvrier", "ouvrer", "opéra"] }),
+    m(1, "ouvrage", [syn("travail"), inc("ferme", "ouvre", "ouvr", "ouvr")], { famille: ["œuvre", "ouvrier", "ouvrer", "opéra"] }),
     m(2, "subterfuges", [syn("échappatoires"), assoc("ruse"), inc("endurer", "subir", "sub")], { variantes: ["subterfuge"], famille: ["fuir", "fugitif", "refuge"] }),
     m(3, "délais", [syn("sursis"), inc("cube", "dé", "dé")], { variantes: ["délai", "delais"] }),
     m(4, "tergiversations", [syn("hésitations"), inc("planète", "terre", "ter")], { variantes: ["tergiversation"], famille: ["tergiverser"] }),
@@ -302,7 +302,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(1, "destin", [syn("sort"), inc("cube", "dé", "dé")], { famille: ["destinée", "destiner", "destination"] }),
     m(2, "chance", [syn("veine"), assoc("trèfle")]),
     m(3, "fortune", [syn("aubaine"), inc("faible", "fort", "for")], { famille: ["fortuné", "infortune"] }),
-    m(4, "étoile", [syn("astre"), inc("ou", "et", "é", "et")], { variantes: ["etoile"], famille: ["étoilé", "stellaire"] }),
+    m(4, "étoile", [syn("astre"), inc("hiver", "été", "ét", "ét")], { variantes: ["etoile"], famille: ["étoilé", "stellaire"] }),
     m(5, "poisse", [syn("malchance"), inc("sardine", "poisson", "poiss")], { famille: ["poisseux", "poix"] }),
   ]),
   e("e-342", "Seul au désert", "Retiré dans sa {1}, il vit de {2} et de prière ; sa {3} n'est troublée que par le {4} des {5}.", "un ermite", ["ermite", "l'ermite", "anachorète"], [

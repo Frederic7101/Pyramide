@@ -34,7 +34,7 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(5, "fragilité", [syn("faiblesse"), inc("hiver", "été", "té", "été", "fin")], { variantes: ["fragilite"], famille: ["fragile", "fragiliser"] }),
   ]),
   e("e-353", "L'art de se fondre", "Le {1} se fait brindille, le {2} change de couleur ; ce {3} naturel trompe le {4} ; inoffensif, le syrphe se déguise en guêpe {5}.", "le mimétisme", ["mimétisme", "mimetisme"], [
-    m(1, "phasme", [assoc("insecte", "genre"), assoc("brindille")], { variantes: ["phasmes"] }),
+    m(1, "phasme", [assoc("insecte", "genre"), inc("mi", "fa", "pha", "fa")], { variantes: ["phasmes"] }),
     m(2, "caméléon", [assoc("lézard", "genre"), assoc("couleur")], { variantes: ["cameleon"] }),
     m(3, "camouflage", [syn("dissimulation"), assoc("kaki")], { famille: ["camoufler"] }),
     m(4, "prédateur", [syn("chasseur"), inc("champs", "prés", "pré")], { variantes: ["predateur"], famille: ["prédation", "prédatrice"] }),
@@ -62,7 +62,7 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(5, "force", [syn("contrainte"), inc("faible", "fort", "for")], { famille: ["forcer", "fort", "effort", "renforcer"] }),
   ]),
   e("e-357", "Peindre en plein air", "Monet peignait sur le {1}, en plein air ; il saisissait la {2} changeante d'une {3} rapide ; la critique moqua ces simples {4} ; Renoir et Pissarro furent ses {5}.", "l'impressionnisme", ["impressionnisme", "les impressionnistes", "impressionniste"], [
-    m(1, "motif", [syn("sujet"), assoc("tapisserie")], { famille: ["motiver", "motivation"] }),
+    m(1, "motif", [syn("sujet"), inc("auto", "moto", "mo", "mo")], { famille: ["motiver", "motivation"] }),
     m(2, "lumière", [syn("clarté"), inc("soleil", "lune", "lu")], { variantes: ["lumiere"], famille: ["lumineux", "luminosité", "illuminer", "lueur"] }),
     m(3, "touche", [syn("bouton"), inc("rien", "tout", "tou")], { famille: ["toucher", "touchant"] }),
     m(4, "esquisses", [syn("ébauches"), inc("ouest", "est", "es")], { variantes: ["esquisse"], famille: ["esquisser"] }),

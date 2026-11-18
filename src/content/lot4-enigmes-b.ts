@@ -99,7 +99,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(1, "aéroport", [assoc("Roissy", "exemple"), inc("cochon", "porc", "port", "porc", "fin")], { variantes: ["aeroport"], famille: ["port", "aérien"] }),
     m(2, "valises", [syn("bagages"), inc("vient", "va", "va")], { variantes: ["valise"] }),
     m(3, "pilote", [syn("commandant"), inc("face", "pile", "pil")], { famille: ["piloter", "copilote", "pilotage"] }),
-    m(4, "piste", [syn("trace"), assoc("atterrissage")], { famille: ["pister"] }),
+    m(4, "piste", [syn("trace"), inc("mieux", "pis", "pis")], { famille: ["pister"] }),
     m(5, "hôtesse", [assoc("steward", "paire"), inc("bas", "haut", "hô", "hau")], { variantes: ["hotesse"], famille: ["hôte"] }),
   ]),
   e("e-438", "Le grand bain", "On plonge dans le {1} ; on enchaîne les {2} en {3} ou en brasse ; les {4} protègent les yeux, le {5} la tête.", "la natation", ["natation", "la nage", "nage"], [

@@ -45,7 +45,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
     m(5, "tours", [syn("clochers"), inc("Eiffel", "tour", "tour")], { variantes: ["tour"], famille: ["tourelle"] }),
   ]),
   moyen("e-553", "Quarante-deux kilomètres", "Au coup de {1}, des milliers de {2} s'élancent ; il faut de l'{3} pour tenir la {4} jusqu'à la {5} finale.", "le marathon", ["marathon", "un marathon"], [
-    m(1, "pistolet", [syn("revolver"), assoc("départ")], { famille: ["pistole"] }),
+    m(1, "pistolet", [syn("revolver"), inc("mieux", "pis", "pis")], { famille: ["pistole"] }),
     m(2, "coureurs", [syn("athlètes"), inc("long", "court", "cour", "court")], { variantes: ["coureur"], famille: ["courir", "course", "courant"] }),
     m(3, "endurance", [syn("résistance"), inc("bissextile", "an", "en", "an")], { famille: ["endurer", "endurant", "durer"] }),
     m(4, "distance", [syn("éloignement"), inc("neuf", "dix", "di")], { famille: ["distant", "distancer"] }),
@@ -61,7 +61,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
   moyen("e-555", "Vingt mille lieues", "Le {1} perce la surface ; on arme les {2} ; dans sa {3} d'acier, l'{4} vit des semaines en {5}.", "le sous-marin", ["sous-marin", "sous marin", "un sous-marin"], [
     m(1, "périscope", [assoc("lunette", "genre"), inc("mère", "père", "pér", "pèr")], { variantes: ["periscope"], famille: ["télescope", "microscope"] }),
     m(2, "torpilles", [assoc("obus"), inc("raison", "tort", "tor")], { variantes: ["torpille"], famille: ["torpiller", "torpilleur"] }),
-    m(3, "coque", [syn("carène"), assoc("œuf")], { famille: ["coquille", "coquillage"] }),
+    m(3, "coque", [syn("carène"), inc("poule", "coq", "co", "coq")], { famille: ["coquille", "coquillage"] }),
     m(4, "équipage", [syn("matelots"), inc("cheval", "équidé", "équi", "équi")], { variantes: ["equipage"], famille: ["équipe", "équiper", "équipement"] }),
     m(5, "plongée", [syn("immersion"), assoc("palmes")], { variantes: ["plongee"], famille: ["plonger", "plongeur", "plongeon"] }),
   ]),
@@ -81,8 +81,8 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
   ]),
   moyen("e-558", "Le danger des cimes", "Une {1} trop lourde sur une {2} raide : une {3} se détache et emporte des {4} ; les {5} sondent le manteau blanc.", "l'avalanche", ["avalanche", "une avalanche"], [
     m(1, "neige", [syn("poudreuse"), assoc("flocons")], { famille: ["neiger", "enneigé", "enneigement"] }),
-    m(2, "pente", [syn("inclinaison"), assoc("versant")], { famille: ["pentu", "pendre"] }),
-    m(3, "plaque", [syn("dalle"), assoc("immatriculation")], { famille: ["plaquer", "plaquette", "placage"] }),
+    m(2, "pente", [syn("inclinaison"), inc("Peter", "Pan", "pen", "pan")], { famille: ["pentu", "pendre"] }),
+    m(3, "plaque", [syn("dalle"), inc("assiette", "plat", "pla", "plat")], { famille: ["plaquer", "plaquette", "placage"] }),
     m(4, "skieurs", [assoc("slalom"), assoc("bâtons")], { variantes: ["skieur"], famille: ["ski", "skier"] }),
     m(5, "secouristes", [syn("sauveteurs"), inc("te", "se", "se")], { variantes: ["secouriste"], famille: ["secours", "secourir", "secourisme"] }),
   ]),
@@ -96,7 +96,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
   moyen("e-560", "Pâte molle, croûte fleurie", "Le {1} tourne grâce à la {2} ; on égoutte le {3} dans des moules ; le {4} fait son œuvre dans la {5} fraîche.", "le fromage", ["fromage", "un fromage"], [
     m(1, "lait", [assoc("vache", "voisin"), assoc("biberon")], { famille: ["laitier", "laitage", "allaiter", "lacté"] }),
     m(2, "présure", [assoc("enzyme", "genre"), inc("champs", "prés", "pré")], { variantes: ["presure"] }),
-    m(3, "caillé", [syn("coagulé"), assoc("sang")], { variantes: ["caille"], famille: ["cailler", "caillot"] }),
+    m(3, "caillé", [syn("coagulé"), inc("perdrix", "caille", "cail", "caille")], { variantes: ["caille"], famille: ["cailler", "caillot"] }),
     m(4, "temps", [syn("durée"), assoc("horloge")], { famille: ["temporel", "temporaire"] }),
     m(5, "cave", [syn("cellier"), assoc("vin")], { famille: ["caveau", "caverne"] }),
   ]),
@@ -131,7 +131,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
   moyen("e-565", "La fête foraine", "Sur le {1} qui tourne, les {2} de bois montent et descendent ; la {3} joue ; l'enfant tente d'attraper le {4} pour gagner un {5} gratuit.", "le carrousel", ["carrousel", "le manège", "manège", "manege"], [
     m(1, "plateau", [syn("estrade"), inc("assiette", "plat", "pla", "plat")], { famille: ["plat", "plateaux"] }),
     m(2, "chevaux", [syn("montures"), assoc("vapeur")], { variantes: ["cheval"], famille: ["chevalin", "chevalier", "chevaucher"] }),
-    m(3, "musique", [syn("mélodie"), assoc("solfège")], { famille: ["musical", "musicien"] }),
+    m(3, "musique", [syn("mélodie"), inc("sourd", "muet", "mu", "mu")], { famille: ["musical", "musicien"] }),
     m(4, "pompon", [assoc("bonnet"), assoc("marin")], { famille: ["pomponner"] }),
     m(5, "tour", [syn("rotation"), inc("Eiffel", "tour", "tour")], { famille: ["tourner", "tournée", "tourelle"] }),
   ]),
@@ -165,7 +165,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
   ]),
   moyen("e-570", "Silence, on lit", "Sur les {1}, des milliers d'{2} attendent leurs {3} ; avec sa {4}, chacun emprunte pour un mois ; gare à l'{5} si on rend en retard !", "la bibliothèque", ["bibliothèque", "bibliotheque"], [
     m(1, "rayonnages", [syn("étagères"), inc("do", "ré", "ra", "ré")], { variantes: ["rayonnage"], famille: ["rayon"] }),
-    m(2, "ouvrages", [syn("livres"), assoc("chantier")], { variantes: ["ouvrage"], famille: ["ouvrier", "œuvre", "ouvrer"] }),
+    m(2, "ouvrages", [syn("livres"), inc("ferme", "ouvre", "ouvr", "ouvr")], { variantes: ["ouvrage"], famille: ["ouvrier", "œuvre", "ouvrer"] }),
     m(3, "lecteurs", [syn("liseurs"), assoc("DVD")], { variantes: ["lecteur"], famille: ["lire", "lecture"] }),
     m(4, "carte", [assoc("menu", "voisin"), inc("bus", "car", "car")], { famille: ["carton", "cartable"] }),
     m(5, "amende", [syn("contravention")]),
@@ -173,7 +173,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
   moyen("e-571", "Le savetier", "Il remplace les {1} et les {2} usés, coud le {3}, étale la {4} ; il reproduit même vos {5}. Quel est son métier ?", "le cordonnier", ["cordonnier", "un cordonnier"], [
     m(1, "semelles", [assoc("chaussures", "voisin"), inc("te", "se", "se")], { variantes: ["semelle"], famille: ["ressemeler"] }),
     m(2, "talons", [assoc("aiguilles", "paire"), inc("ma", "ta", "ta")], { variantes: ["talon"], famille: ["talonner", "talonnette"] }),
-    m(3, "cuir", [syn("peau"), assoc("chevelu")], { famille: ["cuirasse", "cuirassé", "cuirassier"] }),
+    m(3, "cuir", [syn("peau"), inc("cru", "cuit", "cui", "cui")], { famille: ["cuirasse", "cuirassé", "cuirassier"] }),
     m(4, "colle", [syn("glu"), inc("poule", "coq", "co", "coq")], { famille: ["coller", "décoller", "collage"] }),
     m(5, "clés", [assoc("serrure", "paire"), assoc("trousseau")], { variantes: ["clefs", "clé", "clef", "cles"] }),
   ]),
@@ -200,7 +200,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
   ]),
   moyen("e-575", "Cité de cire", "La {1} pond ; les {2} butinent ; dans les {3}, elles stockent le nectar et la {4} ; au printemps, un {5} s'envole.", "la ruche", ["ruche", "une ruche"], [
     m(1, "reine", [syn("souveraine"), inc("roi", "reine", "reine")], { famille: ["règne", "régner", "royal"] }),
-    m(2, "ouvrières", [syn("travailleuses"), assoc("usine")], { variantes: ["ouvrière", "ouvrieres"], famille: ["ouvrier", "ouvrage", "œuvre"] }),
+    m(2, "ouvrières", [syn("travailleuses"), inc("ferme", "ouvre", "ouvr", "ouvr")], { variantes: ["ouvrière", "ouvrieres"], famille: ["ouvrier", "ouvrage", "œuvre"] }),
     m(3, "alvéoles", [assoc("hexagones", "voisin"), assoc("poumons")], { variantes: ["alvéole", "alveoles"], famille: ["alvéolaire"] }),
     m(4, "gelée", [syn("givre"), assoc("royale")], { variantes: ["gelee"], famille: ["geler", "gel", "congeler"] }),
     m(5, "essaim", [syn("nuée"), inc("ouest", "est", "es", "est")], { famille: ["essaimer"] }),
@@ -233,7 +233,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(1, "mauvais", [contraire("bon"), assoc("garçon")], { famille: ["mal", "mauvaise"] }),
     m(2, "moins", [assoc("soustraction"), contraire("davantage")], { famille: ["moindre", "minus"] }),
     m(3, "plus", [contraire("moins"), assoc("addition")], { famille: ["plusieurs", "surplus"] }),
-    m(4, "modestie", [syn("humilité"), contraire("vanité")], { famille: ["modeste", "modestement", "mode"] }),
+    m(4, "modestie", [syn("humilité"), inc("auto", "moto", "mo", "mo")], { famille: ["modeste", "modestement", "mode"] }),
     m(5, "pudeur", [syn("retenue"), inc("voulu", "pu", "pu")], { famille: ["pudique", "pudibond", "impudeur"] }),
   ]),
   difficile("e-380", "Pour qui sont ces serpents", "Chez Racine, les {1} {2} reviennent sans cesse : cette {3} de {4} produit une {5} imitative. Quelle est cette figure ?", "l'allitération", ["allitération", "alliteration"], [
@@ -248,7 +248,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(2, "expérience", [syn("vécu"), inc("divorcé", "ex", "ex")], { variantes: ["experience"], famille: ["expérimenter", "expérimental", "expert"] }),
     m(3, "sens", [assoc("cinq"), assoc("interdit")], { famille: ["sensation", "sensible", "sentir", "sensoriel"] }),
     m(4, "idées", [syn("pensées"), inc("elle", "il", "i", "il")], { variantes: ["idée", "idees"], famille: ["idéal", "idéologie"] }),
-    m(5, "feuille", [syn("page"), assoc("arbre")], { famille: ["feuillage", "feuillet", "effeuiller"] }),
+    m(5, "feuille", [syn("page"), inc("eau", "feu", "feu")], { famille: ["feuillage", "feuillet", "effeuiller"] }),
   ]),
   difficile("e-382", "Tout blanc ou tout noir", "Le monde partagé entre le {1} et le {2}, la {3} et les {4} : une vision bien {5}. Quelle est-elle ?", "le manichéisme", ["manichéisme", "manicheisme", "manichéen", "le manichéen"], [
     m(1, "bien", [syn("correctement"), assoc("être")], { famille: ["bienfait", "bienveillant", "bénéfique"] }),
@@ -309,7 +309,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
   difficile("e-390", "Les voyelles de Rimbaud", "Pour certains, chaque {1} a sa {2} : le A est noir, le E blanc ; les {3} se mêlent, on {4} les notes et l'on goûte les {5}. Quel est ce phénomène ?", "la synesthésie", ["synesthésie", "synesthesie"], [
     m(1, "lettre", [syn("missive"), assoc("alphabet")], { variantes: ["lettres"], famille: ["lettré", "illettré", "littéral"] }),
     m(2, "couleur", [syn("teinte"), inc("nuque", "cou", "cou")], { famille: ["coloré", "colorier", "coloris", "décolorer"] }),
-    m(3, "sensations", [syn("impressions"), assoc("fortes")], { variantes: ["sensation"], famille: ["sens", "sensible", "sensoriel", "sentir"] }),
+    m(3, "sensations", [syn("impressions"), inc("dollar", "cent", "sen", "cent")], { variantes: ["sensation"], famille: ["sens", "sensible", "sensoriel", "sentir"] }),
     m(4, "voit", [syn("aperçoit"), assoc("aveugle")], { famille: ["voir", "vision", "visible", "vue"] }),
     m(5, "formes", [syn("silhouettes"), inc("faible", "fort", "for")], { variantes: ["forme"], famille: ["former", "formel", "déformer"] }),
   ]),
@@ -324,7 +324,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(1, "âme", [syn("esprit"), inc("corps", "âme", "âme")], { variantes: ["ame"], famille: ["animer", "animal", "unanime"] }),
     m(2, "trouble", [syn("émoi"), contraire("limpide")], { famille: ["troubler", "troublant", "trouble-fête"] }),
     m(3, "passions", [syn("ardeurs"), inc("maman", "papa", "pa")], { variantes: ["passion"], famille: ["passionner", "passionné", "pâtir", "passif"] }),
-    m(4, "crainte", [syn("peur"), assoc("Dieu")], { famille: ["craindre", "craintif"] }),
+    m(4, "crainte", [syn("peur"), inc("redoute", "craint", "crain", "crain")], { famille: ["craindre", "craintif"] }),
     m(5, "quiétude", [syn("calme"), assoc("sérénité")], { variantes: ["quietude"], famille: ["inquiétude", "quiet", "inquiet", "tranquille"] }),
   ]),
   difficile("e-393", "Sous l'arbre de la Bodhi", "Pour le bouddhiste, éteindre le {1}, c'est mettre fin à la {2} et au cycle des {3} ; cette {4} totale mène à l'{5} suprême. Quel est cet état ?", "le nirvana", ["nirvana"], [

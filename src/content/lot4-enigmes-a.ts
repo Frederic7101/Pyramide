@@ -52,7 +52,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
     m(2, "bave", [syn("salive"), inc("haut", "bas", "ba")], { famille: ["baver", "baveux", "bavoir", "bavard"] }),
     m(3, "cornes", [syn("antennes"), assoc("taureau"), inc("âme", "corps", "cor")], { variantes: ["corne"], famille: ["cornu", "licorne", "corner"] }),
     m(4, "salade", [syn("laitue"), inc("propre", "sale", "sal")], { famille: ["saladier", "sel", "salé"] }),
-    m(5, "ail", [assoc("oignon", "voisin"), assoc("vampire")], { famille: ["aïoli", "ailloli"] }),
+    m(5, "ail", [assoc("oignon", "voisin"), inc("ouille", "aïe", "ai", "aï")], { famille: ["aïoli", "ailloli"] }),
   ]),
   e("e-406", "Carré de légumes", "On y vient {1} des graines, arroser les jeunes {2}, arracher les mauvaises {3}, chasser les {4} et cueillir les {5} bien mûres.", "le potager", ["potager", "le jardin potager", "jardin potager"], [
     m(1, "semer", [syn("cultiver"), inc("te", "se", "se")], { famille: ["semis", "semence", "semeur", "ensemencer", "parsemer"] }),
@@ -100,7 +100,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
     m(1, "carapace", [syn("cuirasse"), inc("rond", "carré", "car")]),
     m(2, "écailles", [assoc("plumes", "voisin"), assoc("serpent"), inc("ou", "et", "é", "et")], { variantes: ["écaille", "ecailles"], famille: ["écailler", "écaillé"] }),
     m(3, "cent", [assoc("quatre-vingt-dix-neuf", "voisin"), inc("avec", "sans", "cent", "sans")], { famille: ["centaine", "centenaire", "centième", "centime", "pourcentage"] }),
-    m(4, "feuilles", [assoc("branches", "voisin"), assoc("automne")], { variantes: ["feuille"], famille: ["feuillage", "feuillu", "effeuiller"] }),
+    m(4, "feuilles", [assoc("branches", "voisin"), inc("eau", "feu", "feu")], { variantes: ["feuille"], famille: ["feuillage", "feuillu", "effeuiller"] }),
     m(5, "lièvre", [assoc("lapin", "voisin"), inc("attacher", "lier", "liè", "lier")], { variantes: ["lievre"], famille: ["levraut"] }),
   ]),
   e("e-413", "Chandeleur", "On mélange la {1}, les œufs et le {2}, on verse la {3} dans la {4} bien chaude, puis on la fait {5} en l'air.", "la crêpe", ["crêpe", "crepe", "une crêpe", "les crêpes"], [

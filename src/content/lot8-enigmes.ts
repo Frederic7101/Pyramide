@@ -123,7 +123,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(1, "ring", [assoc("cordes", "voisin"), assoc("catch")]),
     m(2, "gants", [syn("mitaines"), assoc("velours")], { variantes: ["gant"], famille: ["ganter", "gantier"] }),
     m(3, "coups", [syn("frappes"), inc("nuque", "cou", "cou")], { variantes: ["coup"] }),
-    m(4, "crochet", [assoc("uppercut", "voisin"), assoc("tricot")], { famille: ["crocheter", "croc", "accrocher"] }),
+    m(4, "crochet", [assoc("uppercut", "voisin"), inc("canine", "croc", "cro", "croc")], { famille: ["crocheter", "croc", "accrocher"] }),
     m(5, "tapis", [syn("moquette"), inc("ma", "ta", "ta")], { famille: ["tapisser", "tapisserie", "tapissier"] }),
   ]),
   moyen("e-590", "Géante des mers", "Ce {1} rejette un {2} d'eau ; ses {3} retiennent le {4} ; jadis, la vigie la guettait du haut du {5}.", "la baleine", ["baleine", "une baleine"], [
@@ -169,7 +169,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(5, "bassin", [syn("réservoir"), inc("haut", "bas", "ba")], { famille: ["bassine"] }),
   ]),
   moyen("e-596", "Promenade sous les arbres", "Sous les {1}, la {2} tapisse le sol ; les {3} poussent au pied des {4} ; un {5} détale.", "la forêt", ["forêt", "foret", "les bois", "bois"], [
-    m(1, "feuillages", [syn("frondaisons"), assoc("automne")], { variantes: ["feuillage"], famille: ["feuille", "feuillu"] }),
+    m(1, "feuillages", [syn("frondaisons"), inc("eau", "feu", "feu")], { variantes: ["feuillage"], famille: ["feuille", "feuillu"] }),
     m(2, "mousse", [syn("écume"), inc("dur", "mou", "mou")], { famille: ["mousser", "mousseux"] }),
     m(3, "champignons", [assoc("cèpes", "exemple"), assoc("vénéneux")], { variantes: ["champignon"] }),
     m(4, "chênes", [assoc("glands", "voisin"), assoc("hêtres")], { variantes: ["chêne", "chenes"], famille: ["chênaie"] }),
@@ -197,7 +197,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(5, "cerises", [assoc("griottes", "exemple"), assoc("noyaux")], { variantes: ["cerise"], famille: ["cerisier"] }),
   ]),
   moyen("e-600", "Balles en l'air", "Sur la {1} du cirque, il lance ses {2} ; il tient en {3} une {4} sur son nez ; le public lui fait une {5}.", "le jongleur", ["jongleur", "l'équilibriste", "équilibriste"], [
-    m(1, "piste", [syn("trace"), assoc("danse")], { famille: ["pister"] }),
+    m(1, "piste", [syn("trace"), inc("mieux", "pis", "pis")], { famille: ["pister"] }),
     m(2, "quilles", [assoc("bowling", "voisin"), assoc("navire")], { variantes: ["quille"] }),
     m(3, "équilibre", [syn("aplomb"), inc("cheval", "équidé", "équi", "équi")], { variantes: ["equilibre"], famille: ["équilibrer", "équilibriste", "déséquilibre"] }),
     m(4, "assiette", [syn("plat"), assoc("anglaise")]),
@@ -287,7 +287,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
     m(1, "sélection", [syn("tri"), inc("te", "se", "se")], { variantes: ["selection"], famille: ["sélectionner", "sélectif"] }),
     m(2, "individus", [syn("spécimens"), inc("out", "in", "in")], { variantes: ["individu"], famille: ["individuel", "individualisme"] }),
     m(3, "aptes", [syn("capables"), assoc("service")], { variantes: ["apte"], famille: ["aptitude", "inapte"] }),
-    m(4, "mutations", [syn("transformations"), assoc("génétiques")], { variantes: ["mutation"], famille: ["muter", "mutant"] }),
+    m(4, "mutations", [syn("transformations"), inc("sourd", "muet", "mu", "mu")], { variantes: ["mutation"], famille: ["muter", "mutant"] }),
     m(5, "singe", [assoc("primate", "genre"), assoc("banane")], { famille: ["singer", "singerie"] }),
   ]),
   difficile("e-463", "Le vin, la bière et le pain", "Des {1} transforment le {2} en {3} et en {4} carbonique ; ainsi le jus de {5} devient vin. Quel est ce processus ?", "la fermentation", ["fermentation"], [
@@ -319,7 +319,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
     m(5, "longues", [syn("interminables"), inc("court", "long", "lon", "long")], { variantes: ["longue", "long", "longs"], famille: ["longueur", "allonger", "rallonger"] }),
   ]),
   difficile("e-467", "Vos paupières sont lourdes", "Le sujet fixe un {1} qui oscille ; il plonge dans une {2} ; sensible à la {3}, il peut soulager sa {4} ; il ne garde aucun {5} de la séance. Quelle est cette pratique ?", "l'hypnose", ["hypnose", "l'hypnotiseur", "hypnotiseur"], [
-    m(1, "pendule", [syn("balancier"), assoc("Foucault")], { famille: ["pendulaire", "pendre"] }),
+    m(1, "pendule", [syn("balancier"), inc("Peter", "Pan", "pen", "pan")], { famille: ["pendulaire", "pendre"] }),
     m(2, "transe", [syn("extase"), assoc("chamane")]),
     m(3, "suggestion", [syn("conseil"), inc("connu", "su", "su")], { famille: ["suggérer", "suggestif"] }),
     m(4, "douleur", [syn("souffrance"), inc("aigre", "doux", "dou")], { famille: ["douloureux", "endolori"] }),
