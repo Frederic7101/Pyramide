@@ -55,18 +55,18 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(5, "infection", [syn("contamination"), assoc("nosocomiale")], { famille: ["infecter", "infectieux", "désinfecter"] }),
   ]),
   e("e-356", "Rester sur sa lancée", "Tout {1} persévère dans son {2} de repos ou de mouvement {3} et {4}, tant qu'aucune {5} ne vient l'en détourner.", "l'inertie", ["inertie", "le principe d'inertie"], [
-    m(1, "corps", [syn("objet"), assoc("âme", "paire")], { famille: ["corporel", "corpulent", "corpuscule"] }),
+    m(1, "corps", [syn("objet"), inc("âme", "corps", "corps")], { famille: ["corporel", "corpulent", "corpuscule"] }),
     m(2, "état", [syn("situation"), inc("hiver", "été", "ét")], { variantes: ["etat"], famille: ["étatique", "statut", "station"] }),
     m(3, "rectiligne", [syn("droit"), precise(contraire("courbe"), "droit amène aussi le droit, la loi ; courbe fixe le sens de la trajectoire")], { famille: ["ligne", "linéaire", "rectifier", "rectangle"] }),
     m(4, "uniforme", [syn("constant"), assoc("soldat")], { famille: ["uniformité", "forme", "uniformiser"] }),
-    m(5, "force", [syn("contrainte"), assoc("Newton")], { famille: ["forcer", "fort", "effort", "renforcer"] }),
+    m(5, "force", [syn("contrainte"), inc("faible", "fort", "for")], { famille: ["forcer", "fort", "effort", "renforcer"] }),
   ]),
   e("e-357", "Peindre en plein air", "Monet peignait sur le {1}, en plein air ; il saisissait la {2} changeante d'une {3} rapide ; la critique moqua ces simples {4} ; Renoir et Pissarro furent ses {5}.", "l'impressionnisme", ["impressionnisme", "les impressionnistes", "impressionniste"], [
     m(1, "motif", [syn("sujet"), assoc("tapisserie")], { famille: ["motiver", "motivation"] }),
     m(2, "lumière", [syn("clarté"), inc("soleil", "lune", "lu")], { variantes: ["lumiere"], famille: ["lumineux", "luminosité", "illuminer", "lueur"] }),
     m(3, "touche", [syn("bouton"), inc("rien", "tout", "tou")], { famille: ["toucher", "touchant"] }),
     m(4, "esquisses", [syn("ébauches"), inc("ouest", "est", "es")], { variantes: ["esquisse"], famille: ["esquisser"] }),
-    m(5, "compagnons", [syn("camarades"), assoc("Emmaüs")], { variantes: ["compagnon"], famille: ["compagnie", "compagne", "accompagner", "pain"] }),
+    m(5, "compagnons", [syn("camarades"), inc("pour", "contre", "com", "con")], { variantes: ["compagnon"], famille: ["compagnie", "compagne", "accompagner", "pain"] }),
   ]),
   e("e-358", "La manière de Rembrandt", "Chez Caravage, un {1} de lumière perce la {2} ; ce {3} saisissant fait surgir les {4} et donne à la scène une intensité {5}.", "le clair-obscur", ["clair-obscur", "clair obscur"], [
     m(1, "rayon", [syn("faisceau"), assoc("laser")], { famille: ["rayonner", "rayonnement", "rai", "radieux"] }),
@@ -76,7 +76,7 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(5, "dramatique", [syn("théâtral"), precise(contraire("comique"), "théâtral amène aussi emphatique, affecté ; comique fixe le registre")], { famille: ["drame", "dramaturge", "dramatiser"] }),
   ]),
   e("e-359", "Foi et hommage", "Le {1} jure fidélité à son {2}, qui lui doit {3} ; le {4}, attaché à la glèbe, doit la {5}.", "la féodalité", ["féodalité", "feodalite", "le féodalisme", "féodalisme"], [
-    m(1, "vassal", [syn("sujet"), assoc("lige")], { variantes: ["vassaux"], famille: ["vassalité", "vassaliser"] }),
+    m(1, "vassal", [syn("sujet"), inc("vient", "va", "va")], { variantes: ["vassaux"], famille: ["vassalité", "vassaliser"] }),
     m(2, "suzerain", [syn("seigneur"), inc("nord", "sud", "su")], { famille: ["suzeraineté"] }),
     m(3, "protection", [syn("sauvegarde"), inc("amateur", "pro", "pro")], { famille: ["protéger", "protecteur", "protégé"] }),
     m(4, "serf", [syn("manant"), assoc("glèbe")], { famille: ["servage", "servir", "serviteur", "servile"] }),
@@ -136,13 +136,13 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(2, "œil", [syn("mirette"), assoc("monocle")], { variantes: ["oeil", "yeux"], famille: ["œillade", "œillère", "œillet"] }),
     m(3, "caverne", [syn("grotte"), assoc("Platon")], { famille: ["cave", "caverneux", "cavité"] }),
     m(4, "pieu", [syn("piquet"), assoc("vampire")], { variantes: ["pieux"] }),
-    m(5, "frères", [syn("frangins")], { variantes: ["frère", "freres"], famille: ["fraternel", "fraternité", "confrère"] }),
+    m(5, "frères", [syn("frangins"), inc("sœurs", "frères", "frèr")], { variantes: ["frère", "freres"], famille: ["fraternel", "fraternité", "confrère"] }),
   ]),
   e("e-368", "Valmont et Merteuil", "Souvent {1}, le roué méprise les {2} ; Valmont, séducteur {3}, enchaîne les {4} jusqu'à sa {5}.", "le libertinage", ["libertinage", "le libertin", "libertin"], [
     m(1, "athée", [syn("mécréant"), inc("café", "thé", "thée", "thé", "fin")], { variantes: ["athee", "athées"], famille: ["athéisme", "théisme", "théologie"] }),
     m(2, "dogmes", [syn("credo"), inc("molosse", "dogue", "dog")], { variantes: ["dogme"], famille: ["dogmatique", "dogmatisme"] }),
     m(3, "impénitent", [syn("incorrigible"), inc("pair", "impair", "imp")], { variantes: ["impenitent"], famille: ["pénitent", "pénitence", "repentir"] }),
-    m(4, "conquêtes", [syn("victoires"), assoc("amoureuses")], { variantes: ["conquête", "conquetes"], famille: ["conquérir", "conquérant", "quête"] }),
+    m(4, "conquêtes", [syn("victoires"), inc("pour", "contre", "con")], { variantes: ["conquête", "conquetes"], famille: ["conquérir", "conquérant", "quête"] }),
     m(5, "chute", [syn("déchéance"), assoc("Camus")], { famille: ["chuter"] }),
   ]),
   e("e-369", "Le démon de Laplace", "Tout {1} a sa {2} ; une {3} qui connaîtrait l'état présent de l'univers pourrait {4} l'avenir : la {5} n'y serait qu'une illusion.", "le déterminisme", ["déterminisme", "determinisme"], [
@@ -164,14 +164,14 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(2, "ellipse", [syn("ovale"), assoc("Kepler")], { famille: ["elliptique"] }),
     m(3, "queue", [syn("traîne"), assoc("billard")], { famille: ["queuter"] }),
     m(4, "apparition", [syn("manifestation"), assoc("fantôme")], { famille: ["apparaître", "paraître", "apparent", "disparition"] }),
-    m(5, "présage", [syn("augure"), assoc("funeste")], { variantes: ["presage"], famille: ["présager", "sage"] }),
+    m(5, "présage", [syn("augure"), inc("champs", "prés", "pré")], { variantes: ["presage"], famille: ["présager", "sage"] }),
   ]),
   e("e-372", "Le Clavier bien tempéré", "Un {1} passe d'une {2} à l'autre par {3} ; tout l'édifice repose sur le {4} ; Bach en reste le {5} incontesté.", "la fugue", ["fugue", "une fugue"], [
     m(1, "thème", [syn("sujet"), assoc("variations")], { variantes: ["theme"], famille: ["thématique"] }),
     m(2, "voix", [assoc("soprano", "exemple"), assoc("chorale")], { famille: ["vocal", "vocaliser", "voyelle"] }),
     m(3, "imitation", [syn("reproduction"), assoc("pastiche")], { famille: ["imiter", "imitateur", "inimitable"] }),
     m(4, "contrepoint", [assoc("polyphonie", "voisin"), inc("virgule", "point", "point", undefined, "fin")], { famille: ["point", "pointer", "contre", "ponctuer"] }),
-    m(5, "maître", [syn("virtuose"), precise(contraire("élève"), "virtuose amène aussi soliste, prodige ; élève appelle son pendant, maître")], { variantes: ["maitre"], famille: ["maîtrise", "maîtresse", "maîtriser"] }),
+    m(5, "maître", [syn("virtuose"), inc("tes", "mes", "maî", "mè")], { variantes: ["maitre"], famille: ["maîtrise", "maîtresse", "maîtriser"] }),
   ]),
   e("e-373", "La reine de Carie", "Artémise, {1} inconsolable, fit bâtir pour son époux un tombeau {2} ; orné de {3} et de frises, il abritait ses {4} ; il compte parmi les sept {5} du monde.", "le mausolée", ["mausolée", "mausolee"], [
     m(1, "veuve", [syn("douairière"), assoc("Clicquot")], { famille: ["veuf", "veuvage"] }),
@@ -192,6 +192,6 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(2, "contradiction", [syn("antinomie"), inc("pour", "contre", "contr")], { famille: ["contredire", "contradictoire", "dire"] }),
     m(3, "intuition", [syn("instinct"), assoc("féminine")], { famille: ["intuitif"] }),
     m(4, "arguments", [syn("raisonnements"), assoc("massue")], { variantes: ["argument"], famille: ["argumenter", "argumentation"] }),
-    m(5, "condition", [syn("situation"), assoc("Malraux")], { famille: ["conditionnel", "conditionner"] }),
+    m(5, "condition", [syn("situation"), inc("pour", "contre", "con")], { famille: ["conditionnel", "conditionner"] }),
   ]),
 ];

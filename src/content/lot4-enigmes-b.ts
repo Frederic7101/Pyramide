@@ -128,7 +128,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(2, "casque", [assoc("képi", "voisin"), assoc("moto")], { famille: ["casquette", "casqué"] }),
     m(3, "camion", [syn("fourgon"), assoc("échelle")], { famille: ["camionnette", "camionneur"] }),
     m(4, "tuyau", [syn("conduit"), assoc("arrosage")], { variantes: ["tuyaux"], famille: ["tuyauterie"] }),
-    m(5, "chats", [syn("matous"), assoc("souris")], { variantes: ["chat"], famille: ["chaton", "chatte"] }),
+    m(5, "chats", [syn("matous"), inc("souris", "chat", "cha")], { variantes: ["chat"], famille: ["chaton", "chatte"] }),
   ]),
   e("e-442", "Noires et blanches", "Ses {1} cachent des {2} qui frappent les cordes ; on s'assoit sur un {3} pour jouer ses {4} ; Chopin en était un {5}.", "le piano", ["piano", "un piano"], [
     m(1, "touches", [syn("boutons"), assoc("clavier"), inc("rien", "tout", "tou")], { variantes: ["touche"], famille: ["toucher", "attouchement"] }),
@@ -152,7 +152,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(5, "verre", [syn("cristal"), inc("rouge", "vert", "ver")], { famille: ["verrerie", "vitre", "verrier"] }),
   ]),
   e("e-445", "Sous les trottoirs", "On descend sous {1} ; on valide son {2} ; la {3} entre dans la {4} ; aux heures de {5}, on voyage serrés.", "le métro", ["métro", "metro", "le metro", "le métropolitain"], [
-    m(1, "terre", [assoc("ciel", "paire"), assoc("planète")], { famille: ["terrain", "terrestre", "enterrer", "territoire"] }),
+    m(1, "terre", [syn("sol"), inc("ciel", "terre", "ter", "terre")], { famille: ["terrain", "terrestre", "enterrer", "territoire"] }),
     m(2, "ticket", [syn("billet"), inc("tac", "tic", "tic")], { variantes: ["tickets"] }),
     m(3, "rame", [assoc("aviron", "voisin"), assoc("galère")], { famille: ["ramer", "rameur"] }),
     m(4, "station", [syn("arrêt"), inc("Liberté", "statue", "sta")], { famille: ["stationner", "stationnement", "stationnaire"] }),
@@ -169,7 +169,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(1, "bougies", [syn("chandelles"), assoc("cire")], { variantes: ["bougie"] }),
     m(2, "gâteau", [syn("pâtisserie"), inc("tard", "tôt", "teau", "tôt", "fin")], { variantes: ["gateau", "gâteaux"] }),
     m(3, "chœur", [syn("chorale"), assoc("enfants"), inc("pique", "cœur", "chœur", "cœur")], { variantes: ["choeur", "chœurs"], famille: ["choral", "choriste"] }),
-    m(4, "paquets", [syn("colis"), assoc("cadeaux")], { variantes: ["paquet"], famille: ["empaqueter"] }),
+    m(4, "paquets", [syn("colis"), inc("maman", "papa", "pa")], { variantes: ["paquet"], famille: ["empaqueter"] }),
     m(5, "ride", [syn("pli"), assoc("front")], { variantes: ["rides"], famille: ["rider", "ridé"] }),
   ]),
   e("e-448", "Dix heures, on sort !", "La {1} sonne ; dans la {2}, on saute à la {3} ou l'on joue aux {4} ; quand il pleut, on reste sous le {5}.", "la récréation", ["récréation", "recreation"], [

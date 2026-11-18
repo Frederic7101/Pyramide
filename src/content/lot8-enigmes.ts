@@ -44,7 +44,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
   ]),
   moyen("e-578", "Patience au bord de l'eau", "Assis dans sa {1}, il accroche un {2} à l'{3} ; il lance sa {4} et guette le {5} qui s'enfonce.", "la pêche", ["pêche", "peche", "la peche"], [
     m(1, "barque", [syn("canot"), inc("bistrot", "bar", "bar")], { famille: ["embarquer", "barge"] }),
-    m(2, "ver", [syn("asticot"), assoc("terre")], { famille: ["vermine", "vermisseau"] }),
+    m(2, "ver", [syn("asticot"), inc("rouge", "vert", "ver")], { famille: ["vermine", "vermisseau"] }),
     m(3, "hameçon", [assoc("crochet", "genre"), inc("corps", "âme", "ham", "âme")], { variantes: ["hamecon"] }),
     m(4, "ligne", [syn("trait"), inc("matelas", "lit", "li")], { famille: ["aligner", "souligner", "linéaire"] }),
     m(5, "bouchon", [syn("flotteur"), assoc("liège")], { famille: ["boucher", "déboucher"] }),
@@ -54,7 +54,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(2, "aiguilles", [assoc("couture", "voisin"), assoc("trotteuse")], { variantes: ["aiguille"], famille: ["aiguiller", "aiguillon", "aiguillage"] }),
     m(3, "cadran", [assoc("solaire", "paire"), assoc("chiffres")], { famille: ["encadrer"] }),
     m(4, "cloche", [syn("carillon"), assoc("Pâques")], { famille: ["clocher", "clochette"] }),
-    m(5, "coucou", [syn("salut"), assoc("Suisse")]),
+    m(5, "coucou", [syn("salut"), inc("nuque", "cou", "cou")]),
   ]),
   moyen("e-580", "Escale", "Les {1} s'amarrent au {2} ; la {3} brise la houle ; les {4} déchargent les cargaisons ; le {5} guide les navires vers le bassin.", "le port", ["port", "un port"], [
     m(1, "bateaux", [syn("embarcations"), inc("haut", "bas", "ba")], { variantes: ["bateau"], famille: ["batelier", "batellerie"] }),
@@ -74,7 +74,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(1, "baudrier", [syn("harnais"), inc("moche", "beau", "bau", "beau")]),
     m(2, "prises", [syn("appuis"), inc("coût", "prix", "pri", "prix")], { variantes: ["prise"] }),
     m(3, "paroi", [syn("cloison"), inc("reine", "roi", "roi", "roi", "fin")], { variantes: ["parois"] }),
-    m(4, "magnésie", [assoc("talc", "voisin"), assoc("lait")], { variantes: ["magnesie"] }),
+    m(4, "magnésie", [assoc("talc", "voisin"), inc("papa", "maman", "ma")], { variantes: ["magnesie"] }),
     m(5, "hisser", [syn("soulever"), assoc("drapeau")], { famille: ["hissage"] }),
   ]),
   moyen("e-583", "Petit noir", "Les {1} torréfiés passent au {2} ; on obtient une fine {3} ; on boit la {4} brûlante, et son {5} embaume la cuisine.", "le café", ["café", "cafe", "un café"], [
@@ -88,7 +88,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(1, "châssis", [syn("cadres"), inc("souris", "chat", "châ", "chat")], { variantes: ["chassis"] }),
     m(2, "température", [assoc("thermomètre", "voisin"), assoc("fièvre")], { variantes: ["temperature"], famille: ["tempérer", "tempéré"] }),
     m(3, "semis", [assoc("graines", "voisin"), inc("ré", "mi", "mis", "mi", "fin")], { famille: ["semer", "semence"] }),
-    m(4, "orchidées", [assoc("fleurs", "genre"), assoc("vanille")], { variantes: ["orchidée", "orchidees"] }),
+    m(4, "orchidées", [assoc("fleurs", "genre"), inc("argent", "or", "or")], { variantes: ["orchidée", "orchidees"] }),
     m(5, "aération", [syn("ventilation"), assoc("fenêtre")], { variantes: ["aeration"], famille: ["aérer", "air", "aérien"] }),
   ]),
   moyen("e-585", "Croûte dorée, mie tendre", "On pétrit la {1} avec la {2} ; on laisse la pâte au {3} sous un torchon ; on enfourne et l'on obtient une {4} croustillante, qu'on coupe en {5}.", "le pain", ["pain", "du pain"], [
@@ -99,7 +99,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(5, "tranches", [syn("rondelles"), assoc("jambon")], { variantes: ["tranche"], famille: ["trancher", "tranchant", "tranchée"] }),
   ]),
   moyen("e-586", "Cocorico au lever du jour", "Le {1} chante ; on trait les {2} dans l'{3} ; on ramasse les {4} au poulailler ; le {5} retourne la terre.", "la ferme", ["ferme", "une ferme"], [
-    m(1, "coq", [assoc("poule", "paire"), assoc("vin")], { famille: ["coquelet"] }),
+    m(1, "coq", [syn("gallinacé"), inc("poule", "coq", "coq")], { famille: ["coquelet"] }),
     m(2, "vaches", [assoc("taureaux", "paire"), inc("vient", "va", "va")], { variantes: ["vache"], famille: ["vacher", "vacherie"] }),
     m(3, "étable", [syn("écurie"), inc("chaise", "table", "table", "table", "fin")], { variantes: ["etable"] }),
     m(4, "œufs", [assoc("omelette", "voisin"), assoc("Pâques")], { variantes: ["oeufs", "œuf", "oeuf"] }),
@@ -110,7 +110,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(2, "angle", [syn("coin"), assoc("grand")], { famille: ["angulaire", "triangle", "rectangle"] }),
     m(3, "déclencheur", [syn("détonateur"), assoc("bouton")], { variantes: ["declencheur"], famille: ["déclencher", "déclenchement"] }),
     m(4, "pellicule", [syn("film"), inc("seau", "pelle", "pel", "pell")], { variantes: ["pellicules"] }),
-    m(5, "noire", [syn("obscure"), assoc("marée")], { variantes: ["noir"], famille: ["noircir", "noirceur"] }),
+    m(5, "noire", [syn("obscure"), inc("blanche", "noire", "noire")], { variantes: ["noir"], famille: ["noircir", "noirceur"] }),
   ]),
   moyen("e-588", "L'adresse de Robin des Bois", "Il tend la {1}, encoche la {2} tirée de son {3} ; il vise la {4} et touche le {5}.", "le tir à l'arc", ["tir à l'arc", "tir a l'arc", "l'archer", "archer", "l'archerie"], [
     m(1, "corde", [syn("ficelle"), inc("âme", "corps", "cor", "cor")], { famille: ["cordage", "cordon", "cordelette", "corder"] }),
@@ -127,18 +127,18 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(5, "tapis", [syn("moquette"), assoc("volant")], { famille: ["tapisser", "tapisserie", "tapissier"] }),
   ]),
   moyen("e-590", "Géante des mers", "Ce {1} rejette un {2} d'eau ; ses {3} retiennent le {4} ; jadis, la vigie la guettait du haut du {5}.", "la baleine", ["baleine", "une baleine"], [
-    m(1, "mammifère", [assoc("vertébré", "genre"), assoc("allaiter")], { variantes: ["mammifere"], famille: ["mammaire", "mamelle"] }),
+    m(1, "mammifère", [assoc("vache", "exemple"), inc("papa", "maman", "ma")], { variantes: ["mammifere"], famille: ["mammaire", "mamelle"] }),
     m(2, "jet", [syn("giclée"), assoc("privé")], { famille: ["jeter", "jetée", "projet"] }),
     m(3, "fanons", [assoc("lamelles", "voisin"), assoc("bœuf"), inc("mi", "fa", "fa")], { variantes: ["fanon"] }),
     m(4, "plancton", [assoc("krill", "exemple"), assoc("microscopique")]),
-    m(5, "mât", [assoc("voile", "voisin"), assoc("cocagne")], { variantes: ["mat"], famille: ["mâture"] }),
+    m(5, "mât", [syn("poteau"), inc("papa", "maman", "ma")], { variantes: ["mat"], famille: ["mâture"] }),
   ]),
   moyen("e-591", "L'oiseau de Minerve", "Ce {1} chasse la {2} ; ses {3} perçants voient dans le noir ; il hulule perché sur une {4} ; on dit qu'il symbolise la {5}.", "le hibou", ["hibou", "la chouette", "chouette"], [
     m(1, "rapace", [assoc("aigle", "exemple"), assoc("serres")], { famille: ["rapacité"] }),
     m(2, "nuit", [contraire("jour"), assoc("blanche")], { famille: ["nuitée", "nocturne", "minuit"] }),
     m(3, "yeux", [syn("prunelles"), assoc("bleus")], { variantes: ["œil", "oeil"], famille: ["oculaire", "œillade"] }),
     m(4, "branche", [syn("rameau"), assoc("arbre")], { famille: ["branchage", "brancher", "embranchement"] }),
-    m(5, "sagesse", [syn("raison"), assoc("dent")], { famille: ["sage", "sagement"] }),
+    m(5, "sagesse", [syn("raison"), inc("ta", "sa", "sa")], { famille: ["sage", "sagement"] }),
   ]),
   moyen("e-592", "Le silence des moines", "Dans le {1}, les moines chantent les {2} ; ils prient à la {3} ; ils font vœu de {4} ; la {5} de saint Benoît ordonne leur vie.", "l'abbaye", ["abbaye", "le monastère", "monastère", "monastere"], [
     m(1, "cloître", [assoc("couvent", "voisin"), assoc("arcades")], { variantes: ["cloitre"], famille: ["cloîtrer", "cloîtré"] }),
@@ -164,7 +164,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
   moyen("e-595", "Marches d'eau", "Sur le {1}, la {2} attend ; le gardien ferme les {3} ; le {4} de l'eau monte, et le bateau passe d'un {5} à l'autre.", "l'écluse", ["écluse", "ecluse", "une écluse"], [
     m(1, "canal", [syn("chenal"), assoc("Midi")], { variantes: ["canaux"], famille: ["canaliser", "canalisation"] }),
     m(2, "péniche", [syn("chaland"), assoc("Seine")], { variantes: ["peniche"] }),
-    m(3, "portes", [syn("battants"), assoc("ouvertes")], { variantes: ["porte"], famille: ["portail", "portier", "portière"] }),
+    m(3, "portes", [syn("battants"), inc("cochon", "porc", "por")], { variantes: ["porte"], famille: ["portail", "portier", "portière"] }),
     m(4, "niveau", [syn("hauteur"), assoc("bulle")], { famille: ["niveler", "nivellement"] }),
     m(5, "bassin", [syn("réservoir"), inc("haut", "bas", "ba")], { famille: ["bassine"] }),
   ]),
@@ -177,8 +177,8 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
   ]),
   moyen("e-597", "Le Voile de la Mariée", "Le {1} dévale la pente ; il franchit une {2} et tombe en {3} ; l'eau écume au fond du {4} ; une fine {5} s'élève dans la lumière.", "la cascade", ["cascade", "la chute d'eau", "chute d'eau"], [
     m(1, "torrent", [syn("flot"), inc("raison", "tort", "tor")], { famille: ["torrentiel"] }),
-    m(2, "falaise", [syn("escarpement"), assoc("Étretat")]),
-    m(3, "rideau", [syn("voile"), assoc("théâtre")], { variantes: ["rideaux"] }),
+    m(2, "falaise", [syn("escarpement"), inc("mi", "fa", "fa")]),
+    m(3, "rideau", [syn("voile"), inc("pleurer", "rire", "ri")], { variantes: ["rideaux"] }),
     m(4, "gouffre", [syn("abîme"), assoc("Padirac")], { famille: ["engouffrer"] }),
     m(5, "brume", [syn("brouillard"), assoc("matinale")], { famille: ["brumeux", "brumisateur"] }),
   ]),
@@ -190,7 +190,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(5, "vernis", [syn("laque"), inc("rouge", "vert", "ver")], { famille: ["vernir", "vernissage"] }),
   ]),
   moyen("e-599", "Douceur du dimanche", "On bat les {1} en neige ; on ajoute le {2} et le {3} fondu ; on verse la pâte dans le {4} ; on décore de {5} confites.", "le gâteau", ["gâteau", "gateau", "la pâtisserie", "pâtisserie"], [
-    m(1, "blancs", [assoc("jaunes", "paire"), assoc("meringue")], { variantes: ["blanc"], famille: ["blanchir", "blancheur"] }),
+    m(1, "blancs", [assoc("jaunes", "paire"), inc("noirs", "blancs", "blan")], { variantes: ["blanc"], famille: ["blanchir", "blancheur"] }),
     m(2, "sucre", [assoc("sel", "paire"), assoc("canne")], { famille: ["sucrer", "sucrier", "sucré"] }),
     m(3, "beurre", [assoc("crème", "voisin"), assoc("doux")], { famille: ["beurrer", "beurrier"] }),
     m(4, "moule", [syn("forme"), inc("dur", "mou", "mou")], { famille: ["mouler", "moulage"] }),
@@ -218,14 +218,14 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
     m(2, "groupe", [syn("ensemble"), assoc("rock")], { famille: ["grouper", "regrouper", "groupement"] }),
     m(3, "soleil", [assoc("lune", "paire"), inc("fa", "sol", "sol")], { famille: ["solaire", "ensoleillé"] }),
     m(4, "détour", [syn("crochet"), inc("aller", "retour", "tour", "tour", "fin")], { variantes: ["detour"], famille: ["détourner", "tour", "tourner"] }),
-    m(5, "banalité", [syn("platitude"), assoc("quotidien")], { variantes: ["banalite"], famille: ["banal", "banaliser"] }),
+    m(5, "banalité", [syn("platitude"), inc("haut", "bas", "ba")], { variantes: ["banalite"], famille: ["banal", "banaliser"] }),
   ]),
   difficile("e-453", "Le mal du siècle", "Contre la {1} classique, il exalte la {2} ; il chante la {3}, l'{4} et la {5} des ruines. Quel est ce mouvement ?", "le romantisme", ["romantisme", "les romantiques", "romantique"], [
-    m(1, "raison", [syn("logique"), assoc("tort")], { famille: ["raisonner", "raisonnable", "déraison"] }),
+    m(1, "raison", [syn("logique"), inc("tort", "raison", "raison")], { famille: ["raisonner", "raisonnable", "déraison"] }),
     m(2, "passion", [syn("ardeur"), inc("maman", "papa", "pa")], { famille: ["passionner", "passionnel", "passionné"] }),
     m(3, "nature", [syn("environnement"), assoc("morte")], { famille: ["naturel", "naturaliste", "naturisme"] }),
     m(4, "amour", [syn("tendresse"), assoc("Cupidon")], { famille: ["amoureux", "amourette", "amant"] }),
-    m(5, "mélancolie", [syn("spleen"), assoc("Dürer")], { variantes: ["melancolie"], famille: ["mélancolique"] }),
+    m(5, "mélancolie", [syn("spleen"), inc("tes", "mes", "mé")], { variantes: ["melancolie"], famille: ["mélancolique"] }),
   ]),
   difficile("e-454", "André Breton et ses amis", "Il plonge dans l'{1}, pratique l'écriture {2}, s'inspire du {3}, se fie au {4} et cultive l'{5} noir. Quel est ce mouvement ?", "le surréalisme", ["surréalisme", "surrealisme", "les surréalistes", "surréaliste"], [
     m(1, "inconscient", [assoc("psychanalyse", "voisin"), assoc("téméraire")], { famille: ["conscience", "conscient", "inconscience"] }),
@@ -243,7 +243,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
   ]),
   difficile("e-456", "Les ténèbres contre les Lumières", "Il combat la {1}, brûle les {2}, entretient l'{3} et la {4} ; il redoute l'{5} du peuple. Quelle est cette attitude ?", "l'obscurantisme", ["obscurantisme", "obscurantiste"], [
     m(1, "science", [syn("savoir"), assoc("fiction")], { famille: ["scientifique", "scientisme"] }),
-    m(2, "livres", [syn("bouquins"), assoc("sterling")], { variantes: ["livre"], famille: ["livresque", "librairie", "livret"] }),
+    m(2, "livres", [syn("bouquins"), inc("matelas", "lit", "li")], { variantes: ["livre"], famille: ["livresque", "librairie", "livret"] }),
     m(3, "ignorance", [syn("inculture"), assoc("crasse")], { famille: ["ignorer", "ignorant"] }),
     m(4, "superstition", [syn("croyance"), inc("hyper", "super", "super")], { famille: ["superstitieux"] }),
     m(5, "instruction", [syn("éducation"), assoc("juge")], { famille: ["instruire", "instruit", "instructeur"] }),
@@ -264,7 +264,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
   ]),
   difficile("e-459", "La planche à billets", "Quand la {1} circule trop, les {2} grimpent, le {3} d'achat s'effrite, l'{4} fond et la {5} centrale relève ses taux. Quel est ce phénomène ?", "l'inflation", ["inflation"], [
     m(1, "monnaie", [syn("argent"), inc("ton", "mon", "mon")], { famille: ["monétaire", "monnayer"] }),
-    m(2, "prix", [syn("tarifs"), assoc("Nobel")]),
+    m(2, "prix", [syn("tarifs"), inc("coût", "prix", "prix")]),
     m(3, "pouvoir", [syn("puissance"), inc("contre", "pour", "pou")], { famille: ["pouvoirs"] }),
     m(4, "épargne", [syn("économies"), assoc("livret")], { variantes: ["epargne"], famille: ["épargner", "épargnant"] }),
     m(5, "banque", [assoc("caisse", "voisin"), assoc("guichet")], { famille: ["banquier", "bancaire"] }),
@@ -281,7 +281,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
     m(2, "entreprise", [syn("société"), assoc("PME")], { famille: ["entreprendre", "entrepreneur"] }),
     m(3, "tarifs", [syn("barèmes"), inc("tôt", "tard", "tar")], { variantes: ["tarif"], famille: ["tarifer", "tarification"] }),
     m(4, "propriétaire", [syn("possesseur"), inc("amateur", "pro", "pro")], { variantes: ["proprietaire"], famille: ["propriété", "approprier"] }),
-    m(5, "consommateurs", [syn("clients"), assoc("association")], { variantes: ["consommateur"], famille: ["consommer", "consommation"] }),
+    m(5, "consommateurs", [syn("clients"), inc("pour", "contre", "con")], { variantes: ["consommateur"], famille: ["consommer", "consommation"] }),
   ]),
   difficile("e-462", "De l'origine des espèces", "Par la {1} naturelle, seuls les {2} les plus {3} survivent ; les {4} s'accumulent, et l'homme partage un ancêtre avec le {5}. Quelle est cette théorie ?", "l'évolution", ["évolution", "evolution", "l'évolutionnisme", "évolutionnisme", "le darwinisme", "darwinisme"], [
     m(1, "sélection", [syn("tri"), assoc("équipe")], { variantes: ["selection"], famille: ["sélectionner", "sélectif"] }),
@@ -308,12 +308,12 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
     m(1, "aimant", [syn("affectueux"), assoc("réfrigérateur")], { famille: ["aimanter", "aimantation", "aimer"] }),
     m(2, "fer", [assoc("acier", "voisin"), assoc("cheval")], { famille: ["ferreux", "ferraille", "ferrer"] }),
     m(3, "aiguille", [assoc("couture", "voisin"), assoc("cadran")], { famille: ["aiguiller", "aiguillon"] }),
-    m(4, "nord", [assoc("sud", "paire"), assoc("étoile")], { famille: ["nordique", "nordiste"] }),
+    m(4, "nord", [syn("septentrion"), inc("sud", "nord", "nord")], { famille: ["nordique", "nordiste"] }),
     m(5, "pôles", [assoc("Arctique", "exemple"), assoc("emploi")], { variantes: ["pôle", "poles"], famille: ["polaire", "polariser"] }),
   ]),
   difficile("e-466", "Fête de la musique", "Le {1} culmine ; le {2} est le plus long de l'année ; l'{3} commence ; on danse autour des {4} de la Saint-Jean ; puis les nuits se font plus {5}. Quel est ce moment ?", "le solstice", ["solstice", "le solstice d'été", "solstice d'été"], [
     m(1, "soleil", [assoc("lune", "paire"), inc("fa", "sol", "sol")], { famille: ["solaire", "ensoleillé"] }),
-    m(2, "jour", [contraire("nuit"), assoc("férié")], { famille: ["journée", "journal", "toujours"] }),
+    m(2, "jour", [syn("lumière"), inc("nuit", "jour", "jour")], { famille: ["journée", "journal", "toujours"] }),
     m(3, "été", [assoc("hiver", "paire"), assoc("indien")], { variantes: ["ete"], famille: ["estival"] }),
     m(4, "feux", [syn("flammes"), assoc("artifice")], { variantes: ["feu"] }),
     m(5, "longues", [syn("interminables"), assoc("vue")], { variantes: ["longue", "long", "longs"], famille: ["longueur", "allonger", "rallonger"] }),
@@ -335,23 +335,23 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
   difficile("e-469", "Mère Teresa", "Elle fait le {1} de soi, se met au {2} des autres, accepte les {3} sans se {4} ; sa {5} force l'admiration. Quelle est cette vertu ?", "l'abnégation", ["abnégation", "abnegation", "le dévouement", "dévouement"], [
     m(1, "sacrifice", [syn("offrande"), assoc("autel")], { famille: ["sacrifier", "sacrificiel"] }),
     m(2, "service", [syn("assistance"), inc("biche", "cerf", "ser", "cer")], { famille: ["servir", "serviteur", "servante"] }),
-    m(3, "privations", [syn("manques"), assoc("rationnement")], { variantes: ["privation"], famille: ["priver", "privé"] }),
+    m(3, "privations", [syn("manques"), inc("coût", "prix", "pri")], { variantes: ["privation"], famille: ["priver", "privé"] }),
     m(4, "plaindre", [syn("geindre"), inc("vide", "plein", "plain", "plein")], { famille: ["plainte", "plaintif"] }),
     m(5, "générosité", [syn("largesse"), assoc("cœur")], { variantes: ["generosite"], famille: ["généreux", "généreusement"] }),
   ]),
   difficile("e-470", "Je ne suis rien", "Sans {1} ni {2}, il connaît ses {3} et reste {4} jusque dans le {5}. Quelle est cette vertu ?", "l'humilité", ["humilité", "humilite", "la modestie"], [
-    m(1, "orgueil", [syn("fierté"), assoc("préjugés")], { famille: ["orgueilleux"] }),
+    m(1, "orgueil", [syn("fierté"), inc("argent", "or", "or")], { famille: ["orgueilleux"] }),
     m(2, "arrogance", [syn("morgue"), assoc("hautain")], { famille: ["arrogant"] }),
     m(3, "limites", [syn("bornes"), assoc("vitesse")], { variantes: ["limite"], famille: ["limiter", "illimité", "limitation"] }),
     m(4, "modeste", [syn("effacé"), assoc("Moussorgski")], { famille: ["modestie", "modestement"] }),
     m(5, "succès", [syn("réussite"), assoc("fou")], { variantes: ["succes"] }),
   ]),
   difficile("e-471", "Picsou et Harpagon", "Il amasse l'{1}, convoite les {2} d'autrui ; son {3} n'a pas de {4} ; il vendrait son {5} pour un sou. Quel est ce vice ?", "la cupidité", ["cupidité", "cupidite", "le cupide", "cupide"], [
-    m(1, "or", [assoc("argent", "paire"), assoc("lingot")], { famille: ["doré", "dorure", "dorer"] }),
+    m(1, "or", [syn("métal"), inc("argent", "or", "or")], { famille: ["doré", "dorure", "dorer"] }),
     m(2, "biens", [syn("possessions"), assoc("immobiliers")], { variantes: ["bien"] }),
     m(3, "appétit", [syn("faim"), assoc("ogre")], { variantes: ["appetit"], famille: ["appétissant"] }),
     m(4, "fin", [syn("terme"), assoc("mot")], { famille: ["final", "finir", "finale"] }),
-    m(5, "âme", [syn("esprit"), assoc("sœur")], { variantes: ["ame"] }),
+    m(5, "âme", [syn("esprit"), inc("corps", "âme", "âme")], { variantes: ["ame"] }),
   ]),
   difficile("e-472", "Le corbeau et le renard", "Il multiplie les {1} et les {2} ; ce {3} vit aux dépens de celui qui l'{4} ; il n'attend qu'une {5}. Quel est ce travers ?", "la flagornerie", ["flagornerie", "la flatterie", "flatterie", "le flagorneur", "flagorneur"], [
     m(1, "compliments", [syn("éloges"), inc("pour", "contre", "com", "con")], { variantes: ["compliment"], famille: ["complimenter"] }),

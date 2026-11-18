@@ -37,7 +37,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
     m(2, "magot", [syn("trésor"), inc("papa", "maman", "ma")]),
     m(3, "lésiner", [syn("chipoter"), assoc("dépense"), inc("Candia", "lait", "lé", "lait")], { variantes: ["lesiner"], famille: ["lésine"] }),
     m(4, "rapacité", [syn("cupidité"), inc("slam", "rap", "rap")], { variantes: ["rapacite"], famille: ["rapace"] }),
-    m(5, "sou", [syn("centime"), assoc("neuf")]),
+    m(5, "sou", [syn("centime"), inc("chat", "souris", "sou")]),
   ]),
   e("e-529", "Voir rouge", "Pris d'une {1} noire, il se met à {2}, devient {3} ; ses {4} effraient tout le monde ; il lui faudra du temps pour se {5}. Quel sentiment le domine ?", "la colère", ["colère", "colere", "la fureur", "colérique", "le colérique", "colerique"], [
     m(1, "rage", [syn("furie"), assoc("dents")], { famille: ["rager", "enragé", "rageur"] }),
@@ -70,7 +70,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
   e("e-533", "Salle des pas perdus", "Le {1} comparaît ; le {2} consigne les débats ; le procureur prononce son {3} ; les {4} se retirent avant le {5}.", "le tribunal", ["tribunal", "le palais de justice", "la cour d'assises", "le procès"], [
     m(1, "prévenu", [syn("accusé"), inc("prairie", "pré", "pré")], { variantes: ["prevenu"], famille: ["prévenir", "prévention", "venir"] }),
     m(2, "greffier", [assoc("clerc", "voisin"), assoc("audience"), inc("Athènes", "Grèce", "gre", "grè")], { famille: ["greffe"] }),
-    m(3, "réquisitoire", [contraire("plaidoirie"), assoc("procureur")], { variantes: ["requisitoire"], famille: ["requérir", "réquisition"] }),
+    m(3, "réquisitoire", [contraire("plaidoirie"), inc("do", "ré", "ré")], { variantes: ["requisitoire"], famille: ["requérir", "réquisition"] }),
     m(4, "jurés", [assoc("assesseurs", "voisin"), assoc("délibération")], { variantes: ["juré", "jures"], famille: ["jurer", "jury"] }),
     m(5, "verdict", [syn("sentence"), inc("rouge", "vert", "ver")]),
   ]),
@@ -134,7 +134,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
     m(1, "tapisserie", [syn("tenture"), assoc("Bayeux")], { famille: ["tapis", "tapissier", "tapisser"] }),
     m(2, "pureté", [syn("innocence"), assoc("cristal")], { variantes: ["purete"], famille: ["pur", "purifier", "purification"] }),
     m(3, "vierge", [syn("pucelle"), assoc("Marie")], { famille: ["virginité", "virginal"] }),
-    m(4, "blanc", [syn("immaculé"), assoc("neige")], { variantes: ["blanche"], famille: ["blancheur", "blanchir"] }),
+    m(4, "blanc", [syn("immaculé"), inc("noir", "blanc", "blanc")], { variantes: ["blanche"], famille: ["blancheur", "blanchir"] }),
     m(5, "fabuleux", [syn("mythique"), inc("mi", "fa", "fa")], { famille: ["fable", "fabuliste"] }),
   ]),
   e("e-543", "Piqûre fatale", "Sa roue tourne et le {1} se garnit de {2} ; le pied presse la {3} ; la {4} y passe ses veillées ; la Belle s'y pique et tombe dans un long {5}.", "le rouet", ["rouet"], [
@@ -145,7 +145,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
     m(5, "sommeil", [syn("léthargie"), assoc("Morphée")], { famille: ["sommeiller", "somme", "somnoler", "somnifère"] }),
   ]),
   e("e-544", "La voix de son maître", "Un grand {1} de cuivre, une {2} à tourner, une {3} qui court sur le {4} ; le son grésille quand il est {5}.", "le gramophone", ["gramophone", "le phonographe", "phonographe"], [
-    m(1, "pavillon", [syn("drapeau"), assoc("oreille")]),
+    m(1, "pavillon", [syn("drapeau"), inc("maman", "papa", "pa")]),
     m(2, "manivelle", [syn("poignée"), inc("papa", "maman", "ma")]),
     m(3, "aiguille", [assoc("fil", "paire"), assoc("montre")], { famille: ["aiguillon", "aiguiser"] }),
     m(4, "disque", [syn("vinyle"), assoc("platine")], { famille: ["discothèque"] }),
@@ -160,14 +160,14 @@ export const LOT5B_ENIGMES: Enigme[] = [
   ]),
   e("e-546", "Jambe de bois", "Un {1} sur l'œil, un {2} au poing, il se lance à l'{3} ; il enterre son {4} sur une île ; un {5} sur l'épaule répète ses jurons.", "le pirate", ["pirate", "le flibustier", "le boucanier", "le corsaire"], [
     m(1, "bandeau", [syn("serre-tête"), assoc("borgne")], { famille: ["bande", "bander"] }),
-    m(2, "sabre", [assoc("épée", "voisin"), assoc("laser")], { famille: ["sabrer"] }),
+    m(2, "sabre", [assoc("épée"), inc("ta", "sa", "sa")], { famille: ["sabrer"] }),
     m(3, "abordage", [syn("assaut"), assoc("grappin")], { famille: ["bord", "aborder", "abord", "border"] }),
     m(4, "butin", [syn("magot"), assoc("pillage")]),
     m(5, "perroquet", [assoc("ara", "exemple"), assoc("répéter")]),
   ]),
   e("e-547", "Le bal de Cendrillon", "D'un coup de baguette, elle change une {1} en {2} ; avant {3}, sa filleule doit fuir le bal et y perd sa {4} : que de {5} !", "la fée", ["fée", "fee", "la bonne fée", "la fée marraine"], [
     m(1, "citrouille", [syn("potiron"), assoc("Halloween")]),
-    m(2, "carrosse", [syn("calèche"), assoc("Cendrillon")]),
+    m(2, "carrosse", [syn("calèche"), inc("bus", "car", "car")]),
     m(3, "minuit", [assoc("midi", "paire"), assoc("messe")], { famille: ["nuit"] }),
     m(4, "pantoufle", [syn("chausson"), assoc("vair")]),
     m(5, "sortilèges", [syn("enchantements"), inc("entrée", "sortie", "sort")], { variantes: ["sortilège", "sortileges"], famille: ["sort", "sorcier", "sorcière"] }),
@@ -189,7 +189,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
   e("e-550", "L'œil de la vigie", "Ses {1} rapprochent le {2} ; le capitaine y guette le {3} qui pointe à l'{4} ; il faut la {5} avant de la porter à son œil.", "la longue-vue", ["longue-vue", "longue vue", "la lunette", "lunette", "la lunette d'approche"], [
     m(1, "lentilles", [syn("verres"), assoc("saucisse")], { variantes: ["lentille"] }),
     m(2, "lointain", [syn("distant"), assoc("passé")], { famille: ["loin", "éloigner"] }),
-    m(3, "corsaire", [syn("flibustier"), assoc("Surcouf")]),
+    m(3, "corsaire", [syn("flibustier"), inc("âme", "corps", "cor")]),
     m(4, "horizon", [syn("perspective"), assoc("marin"), inc("argent", "or", "hor", "or")], { famille: ["horizontal"] }),
     m(5, "déployer", [syn("étendre"), assoc("ailes")], { variantes: ["deployer"], famille: ["ployer", "déploiement", "plier"] }),
   ]),

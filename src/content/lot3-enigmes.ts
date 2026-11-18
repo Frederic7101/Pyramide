@@ -141,7 +141,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(1, "semblables", [syn("congénères"), assoc("prochain"), inc("avec", "sans", "sem", "san")], { variantes: ["semblable"], famille: ["sembler", "ressembler", "similaire"] }),
     m(2, "fausseté", [syn("duplicité"), inc("tombe", "fosse", "fau", "fo")], { variantes: ["faussete"], famille: ["faux", "fausser", "falsifier"] }),
     m(3, "retraite", [syn("refuge"), assoc("ermitage")], { famille: ["retirer", "retraité"] }),
-    m(4, "solitude", [syn("isolement"), assoc("Robinson")], { famille: ["seul", "solitaire", "solo"] }),
+    m(4, "solitude", [syn("isolement"), inc("fa", "sol", "sol")], { famille: ["seul", "solitaire", "solo"] }),
     m(5, "rancune", [syn("ressentiment"), inc("soleil", "lune", "une", "une", "fin")], { famille: ["rancunier"] }),
   ]),
   e("e-319", "Carpe diem", "Cueille le jour : le {1} est le souverain bien ; fuis la {2}, savoure chaque {3} ; Épicure prônait pourtant la {4} plus que l'{5}.", "l'hédonisme", ["hédonisme", "hedonisme"], [
@@ -169,21 +169,21 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(1, "fulgurant", [syn("foudroyant"), assoc("ascension")], { famille: ["fulgurer", "fulguration"] }),
     m(2, "illumination", [syn("inspiration"), assoc("Noël")], { famille: ["lumière", "lumineux", "illuminer"] }),
     m(3, "limpide", [syn("clair"), assoc("source")], { famille: ["limpidité"] }),
-    m(4, "manifestation", [syn("apparition"), assoc("pancarte")], { famille: ["manifeste", "manifester"] }),
+    m(4, "manifestation", [syn("apparition"), inc("papa", "maman", "ma")], { famille: ["manifeste", "manifester"] }),
     m(5, "galette", [assoc("gâteau", "genre"), assoc("fève"), inc("courtois", "galant", "gal")], { famille: ["galet"] }),
   ]),
   e("e-323", "Bienfaiteur des arts", "Les {1} de la Renaissance protégeaient les {2} ; leur {3} finançait fresques et {4} ; aujourd'hui, une {5} fiscale encourage ce soutien.", "le mécénat", ["mécénat", "mecenat"], [
     m(1, "princes", [syn("monarques"), assoc("Machiavel")], { variantes: ["prince"], famille: ["principauté", "principal"] }),
     m(2, "artistes", [syn("créateurs"), assoc("bohème")], { variantes: ["artiste"], famille: ["art", "artisan"] }),
-    m(3, "fortune", [syn("richesse"), assoc("Forbes")], { famille: ["fortuné", "infortune"] }),
+    m(3, "fortune", [syn("richesse"), inc("faible", "fort", "for")], { famille: ["fortuné", "infortune"] }),
     m(4, "statues", [syn("sculptures"), assoc("piédestal")], { variantes: ["statue"], famille: ["statuaire", "stature"] }),
     m(5, "déduction", [syn("abattement"), inc("challenge", "défi", "dé")], { variantes: ["deduction"], famille: ["déduire", "conduire", "réduire", "induire"] }),
   ]),
   e("e-324", "Comparaison sans comme", "Dire « l'{1} de la vie » pour la vieillesse : voilà une image {2} ; elle repose sur une {3} implicite ; les {4} en font un {5} du discours.", "une métaphore", ["métaphore", "metaphore", "la métaphore"], [
-    m(1, "automne", [assoc("été"), assoc("feuilles")], { famille: ["automnal"] }),
+    m(1, "automne", [syn("saison"), inc("bas", "haut", "au", "au")], { famille: ["automnal"] }),
     m(2, "poétique", [syn("lyrique"), assoc("licence")], { variantes: ["poetique"], famille: ["poète", "poésie", "poème"] }),
     m(3, "analogie", [syn("similitude"), inc("rectal", "anal", "ana")], { famille: ["analogue", "logique"] }),
-    m(4, "orateurs", [syn("tribuns"), assoc("Démosthène")], { variantes: ["orateur"], famille: ["oraison", "oral", "oracle"] }),
+    m(4, "orateurs", [syn("tribuns"), inc("argent", "or", "or")], { variantes: ["orateur"], famille: ["oraison", "oral", "oracle"] }),
     m(5, "ornement", [syn("parure"), inc("argent", "or", "or"), decl("court")], { famille: ["orner", "ornemental"] }),
   ]),
   e("e-325", "Le désert intérieur", "L'{1} se prive de tout : {2}, {3} et veilles ; par cette {4}, il cherche la {5} de l'âme.", "l'ascèse", ["ascèse", "ascese", "ascétisme"], [
@@ -198,7 +198,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(2, "conventions", [syn("usages"), assoc("Genève"), inc("invité", "convive", "conv")], { variantes: ["convention"], famille: ["convenir", "venir", "conventionnel"] }),
     m(3, "argent", [syn("fric"), assoc("Harpagon")], { famille: ["argenté", "argenterie", "argentin"] }),
     m(4, "impudence", [syn("effronterie"), inc("taxe", "impôt", "imp")], { famille: ["pudeur", "pudique", "impudique", "impudent"] }),
-    m(5, "notables", [syn("dignitaires"), assoc("bourgeois")], { variantes: ["notable"], famille: ["noter", "note", "notoire", "notabilité"] }),
+    m(5, "notables", [syn("dignitaires"), inc("vos", "nos", "no", "nos")], { variantes: ["notable"], famille: ["noter", "note", "notoire", "notabilité"] }),
   ]),
   e("e-327", "Le temps qui coule", "Avant l'{1}, on mesurait les {2} grâce à l'{3} qui s'écoulait d'un {4} percé ; les {5} grecs la consultaient.", "la clepsydre", ["clepsydre"], [
     m(1, "horloge", [syn("pendule"), assoc("coucou")], { famille: ["horaire", "heure", "horlogerie"] }),
@@ -210,7 +210,7 @@ export const LOT3_ENIGMES: Enigme[] = [
   e("e-328", "Disque des astres", "Ce disque de {1} servait à mesurer la {2} des étoiles ; les {3} arabes le perfectionnèrent ; les {4} l'emportaient pour faire le {5}.", "l'astrolabe", ["astrolabe", "un astrolabe"], [
     m(1, "laiton", [assoc("cuivre", "voisin"), assoc("zinc"), inc("beau", "laid", "lai")]),
     m(2, "hauteur", [syn("altitude"), inc("bas", "haut", "hau")], { famille: ["haut", "hausser", "exhausser"] }),
-    m(3, "savants", [syn("érudits"), assoc("Nobel")], { variantes: ["savant"], famille: ["savoir"] }),
+    m(3, "savants", [syn("érudits"), inc("ta", "sa", "sa")], { variantes: ["savant"], famille: ["savoir"] }),
     m(4, "pilotes", [syn("timoniers"), inc("face", "pile", "pil")], { variantes: ["pilote"], famille: ["piloter", "pilotage"] }),
     m(5, "point", [syn("position"), assoc("virgule")], { famille: ["pointe", "pointu", "ponctuel", "ponctuation"] }),
   ]),
@@ -236,7 +236,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(5, "bûcher", [syn("autodafé"), assoc("fagots")], { variantes: ["bucher"], famille: ["bûche", "bûcheron"] }),
   ]),
   e("e-332", "Le vote des potiers", "À Athènes, on gravait un nom sur un {1} pour {2} un citoyen trop {3} ; cet {4} durait dix ans : une {5} légale.", "l'ostracisme", ["ostracisme"], [
-    m(1, "tesson", [syn("débris"), assoc("poterie")], { variantes: ["tessons"] }),
+    m(1, "tesson", [syn("débris"), inc("mes", "tes", "tes")], { variantes: ["tessons"] }),
     m(2, "bannir", [syn("exclure"), inc("haut", "bas", "ba")], { famille: ["bannissement", "ban", "banlieue"] }),
     m(3, "influent", [syn("puissant"), assoc("lobbyiste"), inc("supérieur", "inférieur", "inf")], { variantes: ["influente"], famille: ["influence", "fluide", "influer"] }),
     m(4, "éloignement", [syn("distance"), precise(syn("exil"), "distance peut se tenir ou se prendre ; exil oriente vers l'éloignement imposé"), inc("professeur", "élève", "él")], { variantes: ["eloignement"], famille: ["loin", "lointain", "éloigner"] }),
@@ -266,7 +266,7 @@ export const LOT3_ENIGMES: Enigme[] = [
   e("e-336", "Moi seul", "Pour lui, seul existe son propre {1} ; le monde n'est qu'une {2} de sa {3} ; autrui ? un {4}, peut-être un {5}.", "le solipsisme", ["solipsisme", "le solipsiste", "solipsiste"], [
     m(1, "esprit", [syn("âme"), assoc("Saint")], { famille: ["spirituel", "inspirer", "respirer"] }),
     m(2, "projection", [syn("reflet"), assoc("cinéma"), inc("amateur", "pro", "pro")], { famille: ["projeter", "jeter", "projet"] }),
-    m(3, "conscience", [syn("lucidité"), assoc("remords")], { famille: ["science", "conscient"] }),
+    m(3, "conscience", [syn("lucidité"), inc("pour", "contre", "con")], { famille: ["science", "conscient"] }),
     m(4, "fantôme", [syn("spectre"), assoc("Opéra")], { variantes: ["fantome"], famille: ["fantasme", "fantastique"] }),
     m(5, "songe", [syn("rêve"), assoc("Shakespeare")], { famille: ["songer", "songeur"] }),
   ]),
@@ -285,7 +285,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(5, "catastrophe", [syn("désastre"), assoc("naturelle")], { famille: ["catastrophique", "strophe"] }),
   ]),
   e("e-339", "Héraclès au marais", "Ce {1} aux têtes {2} renaissait à chaque {3} ; Héraclès dut {4} les plaies pour en venir à {5}.", "l'hydre", ["hydre", "l'hydre de Lerne", "hydre de Lerne"], [
-    m(1, "monstre", [syn("créature"), assoc("Godzilla")], { famille: ["monstrueux", "montrer"] }),
+    m(1, "monstre", [syn("créature"), inc("ton", "mon", "mon")], { famille: ["monstrueux", "montrer"] }),
     m(2, "multiples", [syn("nombreuses"), assoc("choix")], { variantes: ["multiple"], famille: ["multiplier", "multitude"] }),
     m(3, "décapitation", [syn("décollation"), assoc("guillotine")], { variantes: ["decapitation"], famille: ["capital", "cap", "chef", "capitaine"] }),
     m(4, "cautériser", [assoc("cicatriser"), syn("brûler"), inc("littoral", "côte", "cau", "cô")], { variantes: ["cauteriser"], famille: ["cautère"] }),
@@ -293,15 +293,15 @@ export const LOT3_ENIGMES: Enigme[] = [
   ]),
   e("e-340", "Ailes de cire", "Icare, ivre d'{1}, s'approcha trop du {2} ; sa {3} le perdit : la chute punit toujours la {4} et la {5}. Quel est ce trait de caractère ?", "l'orgueil", ["orgueil", "hubris"], [
     m(1, "ambition", [syn("aspiration"), assoc("Rastignac")], { famille: ["ambitieux", "ambitionner"] }),
-    m(2, "soleil", [syn("astre"), assoc("Icare")], { famille: ["solaire", "ensoleillé"] }),
+    m(2, "soleil", [syn("astre"), inc("lune", "soleil", "soleil")], { famille: ["solaire", "ensoleillé"] }),
     m(3, "présomption", [syn("arrogance"), inc("Élysée", "président", "prés")], { variantes: ["presomption"], famille: ["présumer", "présomptueux"] }),
     m(4, "démesure", [syn("excès"), assoc("Icare")], { variantes: ["demesure"], famille: ["mesure", "mesurer", "démesuré"] }),
-    m(5, "vanité", [syn("fatuité"), assoc("paon")], { variantes: ["vanite"], famille: ["vain", "vainement", "évanouir"] }),
+    m(5, "vanité", [syn("fatuité"), inc("vient", "va", "va")], { variantes: ["vanite"], famille: ["vain", "vainement", "évanouir"] }),
   ]),
   e("e-341", "Coup de dés", "Ni {1} ni calcul : seule la {2} décide ; la {3} sourit aux audacieux ; le joueur invoque sa bonne {4} et redoute la {5}.", "le hasard", ["hasard"], [
     m(1, "destin", [syn("sort"), assoc("Parques")], { famille: ["destinée", "destiner", "destination"] }),
     m(2, "chance", [syn("veine"), assoc("trèfle")]),
-    m(3, "fortune", [syn("aubaine"), assoc("roue")], { famille: ["fortuné", "infortune"] }),
+    m(3, "fortune", [syn("aubaine"), inc("faible", "fort", "for")], { famille: ["fortuné", "infortune"] }),
     m(4, "étoile", [syn("astre"), assoc("berger")], { variantes: ["etoile"], famille: ["étoilé", "stellaire"] }),
     m(5, "poisse", [syn("malchance"), inc("sardine", "poisson", "poiss")], { famille: ["poisseux", "poix"] }),
   ]),
@@ -310,7 +310,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(2, "racines", [syn("tubercules"), assoc("arbre")], { variantes: ["racine"], famille: ["radical", "enraciner", "déraciner"] }),
     m(3, "sérénité", [syn("tranquillité"), inc("aubade", "sérénade", "séré")], { variantes: ["serenite"], famille: ["serein", "sereinement"] }),
     m(4, "cri", [syn("hurlement"), assoc("Munch")], { famille: ["crier", "crieur", "criard"] }),
-    m(5, "corbeaux", [assoc("corneilles", "voisin"), assoc("fromage")], { variantes: ["corbeau"] }),
+    m(5, "corbeaux", [assoc("corneilles"), inc("âme", "corps", "cor")], { variantes: ["corbeau"] }),
   ]),
   e("e-343", "Oasis trompeuse", "Sous la chaleur, l'air se met à {1} ; une {2} d'eau semble {3} au loin ; le voyageur court vers cette {4} {5}.", "le mirage", ["mirage", "un mirage"], [
     m(1, "trembler", [syn("vibrer"), inc("vingt-neuf", "trente", "trem", "tren")], { famille: ["tremblement", "trémolo"] }),
@@ -321,9 +321,9 @@ export const LOT3_ENIGMES: Enigme[] = [
   ]),
   e("e-344", "Rive des Enfers", "Boire au {1} des Enfers effaçait la {2} ; l'{3} y perdait ses {4} ; on dit que le temps finit par {5} toutes les blessures.", "l'oubli", ["oubli"], [
     m(1, "fleuve", [assoc("rivière", "voisin"), assoc("Amazone")], { famille: ["fluvial", "fluide", "affluent"] }),
-    m(2, "mémoire", [assoc("RAM"), assoc("éléphant")], { variantes: ["memoire"], famille: ["mémorable", "mémorial", "remémorer"] }),
-    m(3, "âme", [syn("esprit"), assoc("sœur")], { variantes: ["ame"], famille: ["animer", "animal"] }),
-    m(4, "souvenirs", [syn("réminiscences"), assoc("album")], { variantes: ["souvenir"], famille: ["venir", "revenir", "subvenir"] }),
+    m(2, "mémoire", [assoc("éléphant"), inc("pépé", "mémé", "mém", "mém")], { variantes: ["memoire"], famille: ["mémorable", "mémorial", "remémorer"] }),
+    m(3, "âme", [syn("esprit"), inc("corps", "âme", "âme")], { variantes: ["ame"], famille: ["animer", "animal"] }),
+    m(4, "souvenirs", [syn("réminiscences"), inc("chat", "souris", "sou")], { variantes: ["souvenir"], famille: ["venir", "revenir", "subvenir"] }),
     m(5, "cicatriser", [syn("refermer"), assoc("plaie"), inc("fourmi", "cigale", "ci")], { famille: ["cicatrice"] }),
   ]),
   e("e-345", "Énigme de Thèbes", "Ce {1} à tête de femme posait une {2} aux voyageurs ; quiconque échouait était {3} ; le fils de Laïos en trouva la {4}, et le monstre se jeta dans un {5}.", "le sphinx", ["sphinx", "la sphinge"], [
@@ -336,21 +336,21 @@ export const LOT3_ENIGMES: Enigme[] = [
   e("e-346", "Ce qui était écrit", "Les {1} jouent des mortels ; nul n'échappe à son {2} ; l'oracle l'avait {3} ; la {4} s'acharne, et le héros {5} n'y peut rien.", "la fatalité", ["fatalité", "fatalite"], [
     m(1, "dieux", [contraire("hommes"), assoc("Olympe")], { variantes: ["dieu"], famille: ["divin", "divinité", "déesse"] }),
     m(2, "destin", [syn("sort"), assoc("Parques")], { famille: ["destinée", "destiner"] }),
-    m(3, "prédit", [syn("annoncé"), assoc("Nostradamus")], { variantes: ["prédite", "predit"], famille: ["prédire", "dire", "prédiction"] }),
+    m(3, "prédit", [syn("annoncé"), inc("champs", "prés", "pré")], { variantes: ["prédite", "predit"], famille: ["prédire", "dire", "prédiction"] }),
     m(4, "malédiction", [syn("imprécation"), assoc("Toutankhamon"), inc("valise", "malle", "mal")], { variantes: ["malediction"], famille: ["maudire", "dire", "diction", "bénédiction"] }),
     m(5, "tragique", [contraire("comique"), assoc("Sophocle")], { famille: ["tragédie", "tragédien"] }),
   ]),
   e("e-347", "Antichambre du paradis", "Ni {1} ni damnée, l'âme vient y {2} ses fautes ; Dante en gravit la {3} ; les prières des {4} abrègent ce séjour d'{5}.", "le purgatoire", ["purgatoire"], [
     m(1, "sauvée", [syn("rachetée"), assoc("gong")], { variantes: ["sauvé", "sauvee"], famille: ["sauver", "salut", "sauveur", "sauvetage"] }),
     m(2, "expier", [syn("payer"), assoc("pénitence"), inc("spécialiste", "expert", "exp")], { famille: ["pieux", "piété", "pitié"] }),
-    m(3, "montagne", [syn("massif"), assoc("Everest")], { famille: ["mont", "monter", "montagnard", "amont"] }),
+    m(3, "montagne", [syn("massif"), inc("ton", "mon", "mon")], { famille: ["mont", "monter", "montagnard", "amont"] }),
     m(4, "vivants", [contraire("morts"), assoc("êtres")], { variantes: ["vivant"], famille: ["vivre", "vie", "vital", "survivre", "vivace"] }),
     m(5, "attente", [syn("expectative"), assoc("salle")], { famille: ["attendre", "tendre"] }),
   ]),
   e("e-348", "Le bègue d'Athènes", "Démosthène mettait des {1} dans sa bouche ; à force d'{2}, il devint l'{3} le plus {4} ; sa {5} subjuguait l'assemblée.", "l'éloquence", ["éloquence", "eloquence"], [
     m(1, "cailloux", [syn("galets"), assoc("Poucet")], { variantes: ["caillou"], famille: ["caillasse"] }),
     m(2, "entraînement", [syn("répétition"), assoc("coach")], { variantes: ["entrainement"], famille: ["traîner", "entraîner", "train"] }),
-    m(3, "orateur", [syn("tribun"), assoc("Cicéron")], { famille: ["oral", "oraison", "oracle"] }),
+    m(3, "orateur", [syn("tribun"), inc("argent", "or", "or")], { famille: ["oral", "oraison", "oracle"] }),
     m(4, "persuasif", [syn("convaincant"), assoc("argument"), inc("Iran", "Perse", "pers")], { famille: ["persuader", "persuasion"] }),
     m(5, "verve", [syn("faconde"), assoc("intarissable"), inc("lombric", "ver", "ver")]),
   ]),
@@ -366,6 +366,6 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(2, "manque", [syn("absence"), inc("vérité", "mensonge", "man", "men")], { famille: ["manquer", "manquement"] }),
     m(3, "poèmes", [assoc("vers"), contraire("prose"), inc("poire", "pomme", "po")], { variantes: ["poème", "poemes", "poésies", "poesies"], famille: ["poète", "poésie", "poétique"] }),
     m(4, "usurpateur", [syn("imposteur"), assoc("trône"), inc("érosion", "usure", "usur")], { famille: ["usurper", "usurpation"] }),
-    m(5, "mer", [syn("océan"), assoc("Méditerranée")], { famille: ["marin", "maritime", "marée"] }),
+    m(5, "mer", [syn("océan"), inc("père", "mère", "mer", "mèr")], { famille: ["marin", "maritime", "marée"] }),
   ]),
 ];
