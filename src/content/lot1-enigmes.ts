@@ -88,7 +88,7 @@ export const LOT1_ENIGMES: Enigme[] = [
     "le miel", ["miel", "du miel"], [
     m(1, "ruche", [assoc("nid", "voisin"), assoc("alvéoles"), inc("lisse", "rugueux", "ru")], { famille: ["rucher"] }),
     m(2, "abeilles", [assoc("bourdons", "voisin"), inc("curé", "abbé", "abe", "abbé")], { variantes: ["abeille"], famille: ["abeillage", "apiculture", "apiculteur", "apidé"] }),
-    m(3, "nectar", [assoc("ambroisie", "paire"), inc("tôt", "tard", "tar", "tar", "fin")], { famille: ["nectarine"] }),
+    m(3, "nectar", [assoc("ambroisie", "paire"), inc("ultra", "nec", "nec")], { famille: ["nectarine"] }),
     m(4, "sucré", [syn("doux"), inc("nord", "sud", "su")], { variantes: ["sucrée", "sucrés"], famille: ["sucre", "sucrer", "sucrerie", "sucrier"] }),
     m(5, "tranche", [syn("rondelle"), inc("vingt-neuf", "trente", "tran", "tren")], { famille: ["trancher", "tranchant", "tranchée", "retrancher"] }),
   ]),

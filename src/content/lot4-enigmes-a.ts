@@ -21,7 +21,7 @@ function e(id: string, titre: string, texte: string, solution: string, solutionV
 export const LOT4A_ENIGMES: Enigme[] = [
   e("e-401", "Neuf vies", "Il aime {1} sur le canapé, guetter la {2}, faire ses {3} sur le fauteuil et grignoter ses {4} ; il retombe toujours sur ses {5}.", "le chat", ["chat", "matou", "le matou", "chatte", "la chatte"], [
     m(1, "ronronner", [syn("vrombir"), inc("carré", "rond", "ron")], { famille: ["ronron", "ronronnement"] }),
-    m(2, "souris", [assoc("mulot", "voisin"), inc("pleurer", "rire", "ris", "rire", "fin")], { famille: ["souriceau", "souricière"] }),
+    m(2, "souris", [assoc("mulot", "voisin"), inc("sur", "sous", "sou", "sous")], { famille: ["souriceau", "souricière"] }),
     m(3, "griffes", [syn("ongles"), inc("barbecue", "gril", "gri")], { variantes: ["griffe"], famille: ["griffer", "griffure"] }),
     m(4, "croquettes", [assoc("gamelle"), inc("alligator", "crocodile", "cro")], { variantes: ["croquette"], famille: ["croquer", "croquant"] }),
     m(5, "pattes", [syn("jambes"), inc("maman", "papa", "pa")], { variantes: ["patte"], famille: ["patte-d'oie"] }),
@@ -63,7 +63,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
   ]),
   e("e-407", "Ciel en colère", "Le {1} gronde, un {2} zèbre le ciel, la {3} tombe à verse ; le chien se cache sous le {4} et l'on éteint l'{5}.", "l'orage", ["orage", "un orage"], [
     m(1, "tonnerre", [assoc("grondement", "voisin"), inc("barrique", "tonneau", "ton")], { famille: ["tonner", "détoner", "détonation"] }),
-    m(2, "éclair", [assoc("foudre", "voisin"), inc("obscur", "clair", "clair", "clair", "fin")], { variantes: ["eclair"], famille: ["éclairer", "clair", "éclairage"] }),
+    m(2, "éclair", [assoc("foudre", "voisin"), inc("ou", "et", "é", "et")], { variantes: ["eclair"], famille: ["éclairer", "clair", "éclairage"] }),
     m(3, "pluie", [syn("averse"), inc("moins", "plus", "plu")], { famille: ["pleuvoir", "pluvieux", "parapluie", "pluvial"] }),
     m(4, "lit", [syn("couche"), assoc("matelas"), inc("bouquin", "livre", "li")], { famille: ["literie", "alité", "s'aliter"] }),
     m(5, "ordinateur", [assoc("souris", "voisin"), assoc("clavier"), inc("argent", "or", "or")], { famille: ["ordonner", "ordre"] }),
@@ -93,12 +93,12 @@ export const LOT4A_ENIGMES: Enigme[] = [
     m(1, "appareil", [syn("machine"), assoc("photo"), inc("disparaître", "apparaître", "appar")], { famille: ["appareiller", "pareil"] }),
     m(2, "poussière", [assoc("cendre", "voisin"), assoc("plumeau"), inc("index", "pouce", "pous", "pouc")], { variantes: ["poussiere"], famille: ["poussiéreux", "dépoussiérer", "poudre"] }),
     m(3, "poils", [syn("duvet"), assoc("rasoir"), inc("casserole", "poêle", "poil", "poêl")], { variantes: ["poil"], famille: ["poilu", "épiler"] }),
-    m(4, "bruit", [syn("vacarme"), inc("jour", "nuit", "uit", undefined, "fin")], { famille: ["bruyant", "bruitage", "ébruiter"] }),
+    m(4, "bruit", [syn("vacarme"), inc("gendre", "bru", "bru")], { famille: ["bruyant", "bruitage", "ébruiter"] }),
     m(5, "sac", [syn("besace"), inc("ta", "sa", "sa")], { famille: ["sacoche", "sachet"] }),
   ]),
   e("e-412", "Rien ne sert de courir", "Sous sa {1} couverte d'{2}, elle peut vivre {3} ans, broute les {4} tombées et, chez La Fontaine, bat le {5} à la course.", "la tortue", ["tortue", "une tortue"], [
     m(1, "carapace", [syn("cuirasse"), inc("rond", "carré", "car")]),
-    m(2, "écailles", [assoc("plumes", "voisin"), assoc("serpent"), inc("pierre", "caillou", "cailles", "caill", "fin")], { variantes: ["écaille", "ecailles"], famille: ["écailler", "écaillé"] }),
+    m(2, "écailles", [assoc("plumes", "voisin"), assoc("serpent"), inc("ou", "et", "é", "et")], { variantes: ["écaille", "ecailles"], famille: ["écailler", "écaillé"] }),
     m(3, "cent", [assoc("quatre-vingt-dix-neuf", "voisin"), inc("avec", "sans", "cent", "sans")], { famille: ["centaine", "centenaire", "centième", "centime", "pourcentage"] }),
     m(4, "feuilles", [assoc("branches", "voisin"), assoc("automne")], { variantes: ["feuille"], famille: ["feuillage", "feuillu", "effeuiller"] }),
     m(5, "lièvre", [assoc("lapin", "voisin"), inc("attacher", "lier", "liè", "lier")], { variantes: ["lievre"], famille: ["levraut"] }),
@@ -134,7 +134,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
   e("e-417", "Pluie sur commande", "Le {1} le remplit au {2}, le porte par son {3} et, grâce à sa {4} percée de trous, arrose ses {5}.", "l'arrosoir", ["arrosoir", "un arrosoir"], [
     m(1, "jardinier", [syn("horticulteur"), inc("oie", "jars", "jar", "jars")], { famille: ["jardin", "jardinage", "jardiner"] }),
     m(2, "robinet", [assoc("mitigeur", "exemple"), assoc("lavabo"), inc("jupe", "robe", "rob")], { famille: ["robinetterie"] }),
-    m(3, "anse", [syn("poignée"), assoc("panier")]),
+    m(3, "anse", [syn("poignée"), inc("bissextile", "an", "an", "an")]),
     m(4, "pomme", [assoc("compote", "voisin"), inc("poire", "pomme", "pomme")], { famille: ["pommier", "pommade", "pommeau"] }),
     m(5, "fleurs", [assoc("rose", "exemple"), assoc("bouquet"), inc("rivière", "fleuve", "fleu")], { variantes: ["fleur"], famille: ["fleurir", "fleuriste", "floral", "floraison"] }),
   ]),
@@ -149,7 +149,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
     m(1, "arbre", [assoc("sapin", "exemple"), inc("sifflet", "arbitre", "arb")], { famille: ["arbuste", "arboré", "arboriculture"] }),
     m(2, "solides", [syn("robustes"), inc("plafond", "sol", "sol")], { variantes: ["solide"], famille: ["solidité", "solidaire", "consolider"] }),
     m(3, "glands", [assoc("châtaignes", "voisin"), assoc("sanglier")], { variantes: ["gland"], famille: ["glandée"] }),
-    m(4, "écureuils", [assoc("rongeur", "genre"), assoc("noisette")], { variantes: ["écureuil", "ecureuils", "ecureuil"] }),
+    m(4, "écureuils", [assoc("rongeur", "genre"), inc("Umberto", "Eco", "éc", "éco")], { variantes: ["écureuil", "ecureuils", "ecureuil"] }),
     m(5, "bois", [assoc("métal", "voisin"), assoc("menuisier"), inc("manger", "boire", "boi")], { famille: ["boisé", "boiserie", "sous-bois"] }),
   ]),
   e("e-420", "Prince charmant ?", "Ancien {1}, elle vit près de la {2}, attrape les {3} avec sa {4} et se met à {5} le soir venu.", "la grenouille", ["grenouille", "une grenouille"], [
@@ -162,7 +162,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
   e("e-421", "Debout là-dedans !", "Posé sur la {1} de nuit, sa {2} retentit à six {3} ; on tape dessus pour {4} encore un peu sous la {5}.", "le réveil", ["réveil", "reveil", "le réveille-matin", "réveille-matin"], [
     m(1, "table", [assoc("bureau", "voisin"), inc("chaise", "table", "table")], { famille: ["tablette", "tableau", "attabler"] }),
     m(2, "sonnerie", [syn("carillon"), inc("lumière", "son", "son")], { famille: ["sonner", "son", "sonore"] }),
-    m(3, "heures", [assoc("minutes", "voisin"), assoc("cadran"), inc("courage", "peur", "eures", "eur", "fin")], { variantes: ["heure"], famille: ["horaire", "horloge"] }),
+    m(3, "heures", [assoc("minutes", "voisin"), inc("avoir", "eu", "heu", "eu")], { variantes: ["heure"], famille: ["horaire", "horloge"] }),
     m(4, "dormir", [syn("sommeiller"), inc("argenté", "doré", "dor")], { famille: ["dortoir", "endormir", "dormeur"] }),
     m(5, "couette", [syn("édredon"), inc("nuque", "cou", "cou")]),
   ]),

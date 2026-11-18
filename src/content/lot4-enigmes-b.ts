@@ -30,14 +30,14 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(2, "faute", [syn("infraction"), inc("vrai", "faux", "fau")], { famille: ["fautif", "fauter"] }),
     m(3, "carton", [syn("avertissement"), inc("bus", "car", "car")], { famille: ["carte", "cartonner", "cartonnage"] }),
     m(4, "siffler", [syn("huer"), assoc("bouilloire"), inc("cinq", "six", "si")], { famille: ["sifflet", "sifflement", "siffloter"] }),
-    m(5, "joueurs", [syn("équipiers"), assoc("vestiaire"), inc("minute", "heure", "eurs", "eure", "fin")], { variantes: ["joueur"], famille: ["jouer", "jeu", "jouet"] }),
+    m(5, "joueurs", [syn("équipiers"), inc("pommette", "joue", "jou", "joue")], { variantes: ["joueur"], famille: ["jouer", "jeu", "jouet"] }),
   ]),
   e("e-428", "Tchou-tchou !", "Sur le {1}, on attend en regardant l'horloge ; il arrive sur la {2} ; on monte dans un {3} ; le {4} vérifie les {5}.", "le train", ["train", "un train"], [
     m(1, "quai", [syn("embarcadère"), inc("Montréal", "Québec", "quai", "qué")], { variantes: ["quais"] }),
     m(2, "voie", [syn("chemin"), assoc("ferrée")], { famille: ["voyage", "voirie"] }),
     m(3, "wagon", [syn("voiture"), assoc("compartiment"), inc("taureau", "vache", "wa", "va")]),
     m(4, "contrôleur", [syn("inspecteur"), assoc("amende"), inc("pour", "contre", "contr")], { variantes: ["controleur", "contrôleuse"], famille: ["contrôle", "contrôler"] }),
-    m(5, "billets", [syn("tickets"), assoc("banque")], { variantes: ["billet"], famille: ["billetterie"] }),
+    m(5, "billets", [syn("tickets"), inc("Clinton", "Bill", "bil", "bill")], { variantes: ["billet"], famille: ["billetterie"] }),
   ]),
   e("e-429", "Le jeu des Provençaux", "Sur la place du village, on lance le {1}, puis les {2} ; on choisit de {3} ou de {4} ; la partie se termine à l'heure de l'{5}.", "la pétanque", ["pétanque", "petanque"], [
     m(1, "cochonnet", [syn("bouchon"), inc("poule", "coq", "co")]),
@@ -58,7 +58,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(2, "trousse", [syn("étui"), assoc("crayons"), inc("gruyère", "trous", "trou", "trou")], { famille: ["trousseau", "retrousser"] }),
     m(3, "cahiers", [syn("carnets"), inc("canoë", "kayak", "cahi", "kay")], { variantes: ["cahier"] }),
     m(4, "règle", [assoc("équerre", "voisin"), assoc("graduée"), inc("Marley", "reggae", "règ", "reg")], { variantes: ["regle"], famille: ["régler", "règlement", "régulier"] }),
-    m(5, "goûter", [syn("collation"), inc("café", "thé", "ter", "thé", "fin")], { variantes: ["gouter"], famille: ["goût", "goûteux", "dégoût"] }),
+    m(5, "goûter", [syn("collation"), inc("saveur", "goût", "goû", "goût")], { variantes: ["gouter"], famille: ["goût", "goûteux", "dégoût"] }),
   ]),
   e("e-432", "Battements", "Ce {1} bat dans la {2} ; il envoie le {3} dans les {4} ; on le dit brisé par un {5} d'amour.", "le cœur", ["cœur", "coeur", "le coeur"], [
     m(1, "muscle", [assoc("biceps", "exemple"), inc("Sand", "Musset", "mus")], { famille: ["musclé", "musculaire", "musculation"] }),
@@ -127,7 +127,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(1, "sirène", [assoc("gyrophare", "voisin"), inc("la", "si", "si")], { variantes: ["sirene"] }),
     m(2, "casque", [assoc("képi", "voisin"), assoc("moto")], { famille: ["casquette", "casqué"] }),
     m(3, "camion", [syn("fourgon"), assoc("échelle")], { famille: ["camionnette", "camionneur"] }),
-    m(4, "tuyau", [syn("conduit"), assoc("arrosage")], { variantes: ["tuyaux"], famille: ["tuyauterie"] }),
+    m(4, "tuyau", [syn("conduit"), inc("je", "tu", "tu")], { variantes: ["tuyaux"], famille: ["tuyauterie"] }),
     m(5, "chats", [syn("matous"), inc("souris", "chat", "cha")], { variantes: ["chat"], famille: ["chaton", "chatte"] }),
   ]),
   e("e-442", "Noires et blanches", "Ses {1} cachent des {2} qui frappent les cordes ; on s'assoit sur un {3} pour jouer ses {4} ; Chopin en était un {5}.", "le piano", ["piano", "un piano"], [
@@ -176,7 +176,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(1, "cloche", [assoc("carillon", "voisin"), assoc("Pâques"), inc("Nougaro", "Claude", "clo", "Clau")], { famille: ["clocher", "clochette"] }),
     m(2, "cour", [assoc("jardin", "paire"), inc("long", "court", "cour")], { famille: ["courtisan", "courtois"] }),
     m(3, "marelle", [assoc("élastique", "voisin"), assoc("craie"), inc("époux", "mari", "mar")]),
-    m(4, "billes", [assoc("osselets", "voisin"), inc("garçon", "fille", "illes", "ille", "fin")], { variantes: ["bille"] }),
+    m(4, "billes", [assoc("osselets", "voisin"), inc("Clinton", "Bill", "bill", "bill")], { variantes: ["bille"] }),
     m(5, "préau", [syn("abri"), assoc("école"), inc("prairie", "pré", "pré")], { variantes: ["preau"] }),
   ]),
   e("e-449", "Une coupe, s'il vous plaît", "Après le {1}, il sort ses {2} et son {3} ; il égalise la {4} et dégage la {5}.", "le coiffeur", ["coiffeur", "la coiffeuse", "coiffeuse", "un coiffeur"], [
