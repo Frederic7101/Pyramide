@@ -40,7 +40,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
   moyen("e-552", "Vaisseau de pierre", "Sous la {1} gothique, la {2} s'étire jusqu'au {3} ; les {4} filtrent la lumière ; la façade est flanquée de deux {5}.", "la cathédrale", ["cathédrale", "cathedrale", "une cathédrale"], [
     m(1, "voûte", [syn("coupole"), inc("nous", "vous", "vou", "vous")], { variantes: ["voute"], famille: ["voûté", "voûter"] }),
     m(2, "nef", [assoc("transept", "voisin")]),
-    m(3, "chœur", [assoc("stalles"), assoc("chant")], { variantes: ["choeur"], famille: ["choral", "chorale", "choriste"] }),
+    m(3, "chœur", [assoc("stalles", "voisin"), inc("Sacré", "Cœur", "chœur", "cœur")], { variantes: ["choeur"], famille: ["choral", "chorale", "choriste"] }),
     m(4, "vitraux", [syn("verrières"), inc("mort", "vie", "vi", "vie")], { variantes: ["vitrail"], famille: ["vitre", "vitrier", "vitrine"] }),
     m(5, "tours", [syn("clochers"), inc("Eiffel", "tour", "tour")], { variantes: ["tour"], famille: ["tourelle"] }),
   ]),
@@ -105,7 +105,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
     m(2, "sécateur", [syn("cisailles"), inc("mes", "ses", "sé", "ses")], { variantes: ["secateur"] }),
     m(3, "hotte", [assoc("cheminée", "voisin"), inc("fémur", "os", "ho", "o")]),
     m(4, "pressoir", [assoc("cidre"), inc("loin", "près", "pres", "près")], { famille: ["presser", "presse", "pression"] }),
-    m(5, "cuve", [syn("citerne"), assoc("fioul")], { famille: ["cuvée", "cuvette", "cuver"] }),
+    m(5, "cuve", [syn("citerne"), inc("Havane", "Cuba", "cu", "cu")], { famille: ["cuvée", "cuvette", "cuver"] }),
   ]),
   moyen("e-562", "La lance et l'écu", "Revêtu de son {1}, monté sur son {2}, il brille au {3} ; son {4} l'assiste ; il porte les couleurs de sa {5}.", "le chevalier", ["chevalier", "un chevalier"], [
     m(1, "armure", [syn("cuirasse"), inc("septième", "art", "ar", "art")], { famille: ["arme", "armer", "armée"] }),
@@ -137,7 +137,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
   ]),
   moyen("e-566", "Grasse", "Dans un {1} de cristal, une {2} de rose ; ses {3} de tête s'envolent ; un {4} l'a composé ; il laisse un {5} derrière lui.", "le parfum", ["parfum", "un parfum"], [
     m(1, "flacon", [syn("fiole"), inc("Wallon", "Flamand", "fla", "fla")], { famille: ["flasque"] }),
-    m(2, "essence", [syn("carburant"), assoc("pompe")], { famille: ["essentiel", "essentiellement"] }),
+    m(2, "essence", [syn("carburant"), inc("ou", "et", "e", "et")], { famille: ["essentiel", "essentiellement"] }),
     m(3, "notes", [assoc("partition", "voisin"), inc("sud", "nord", "no", "no")], { variantes: ["note"], famille: ["noter", "notation"] }),
     m(4, "nez", [assoc("bouche", "voisin"), assoc("Pinocchio")], { famille: ["nasal", "naseau"] }),
     m(5, "sillage", [syn("trace"), inc("la", "si", "si")], { famille: ["sillon", "sillonner"] }),
@@ -166,7 +166,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
   moyen("e-570", "Silence, on lit", "Sur les {1}, des milliers d'{2} attendent leurs {3} ; avec sa {4}, chacun emprunte pour un mois ; gare à l'{5} si on rend en retard !", "la bibliothèque", ["bibliothèque", "bibliotheque"], [
     m(1, "rayonnages", [syn("étagères"), inc("manta", "raie", "ray", "raie")], { variantes: ["rayonnage"], famille: ["rayon"] }),
     m(2, "ouvrages", [syn("livres"), inc("ferme", "ouvre", "ouvr", "ouvr")], { variantes: ["ouvrage"], famille: ["ouvrier", "œuvre", "ouvrer"] }),
-    m(3, "lecteurs", [syn("liseurs"), assoc("DVD")], { variantes: ["lecteur"], famille: ["lire", "lecture"] }),
+    m(3, "lecteurs", [syn("liseurs"), inc("beau", "laid", "le", "lai")], { variantes: ["lecteur"], famille: ["lire", "lecture"] }),
     m(4, "carte", [assoc("menu", "voisin"), inc("bus", "car", "car")], { famille: ["carton", "cartable"] }),
     m(5, "amende", [syn("contravention")]),
   ]),
@@ -196,14 +196,14 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
     m(2, "cacao", [assoc("Banania", "marque"), inc("Abel", "Caïn", "ca", "ca")], { famille: ["cacaoyer", "cacaotier"] }),
     m(3, "tablette", [syn("étagère"), inc("chaise", "table", "tabl", "table")], { famille: ["table", "tableau"] }),
     m(4, "carrés", [assoc("losanges"), inc("bus", "car", "car")], { variantes: ["carré", "carres"], famille: ["carrelage", "carreau", "quadrilatère"] }),
-    m(5, "œufs", [assoc("poule", "paire"), assoc("omelette")], { variantes: ["œuf", "oeufs", "oeuf"], famille: ["ovale", "ovule"] }),
+    m(5, "œufs", [assoc("poule", "paire"), inc("elles", "eux", "œufs", "eux")], { variantes: ["œuf", "oeufs", "oeuf"], famille: ["ovale", "ovule"] }),
   ]),
   moyen("e-575", "Cité de cire", "La {1} pond ; les {2} butinent ; dans les {3}, elles stockent le nectar et la {4} ; au printemps, un {5} s'envole.", "la ruche", ["ruche", "une ruche"], [
     m(1, "reine", [syn("souveraine"), inc("roi", "reine", "reine")], { famille: ["règne", "régner", "royal"] }),
     m(2, "ouvrières", [syn("travailleuses"), inc("ferme", "ouvre", "ouvr", "ouvr")], { variantes: ["ouvrière", "ouvrieres"], famille: ["ouvrier", "ouvrage", "œuvre"] }),
     m(3, "alvéoles", [assoc("hexagones", "voisin"), inc("Capone", "Al", "al", "al")], { variantes: ["alvéole", "alveoles"], famille: ["alvéolaire"] }),
-    m(4, "gelée", [syn("givre"), assoc("royale")], { variantes: ["gelee"], famille: ["geler", "gel", "congeler"] }),
-    m(5, "essaim", [syn("nuée"), assoc("sauterelles")], { famille: ["essaimer"] }),
+    m(4, "gelée", [syn("givre"), inc("tu", "je", "ge", "je")], { variantes: ["gelee"], famille: ["geler", "gel", "congeler"] }),
+    m(5, "essaim", [syn("nuée"), inc("ou", "et", "e", "et")], { famille: ["essaimer"] }),
   ]),
 ];
 
@@ -244,7 +244,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(5, "harmonie", [syn("accord"), inc("septième", "art", "har", "art")], { famille: ["harmonieux", "harmoniser", "harmonique"] }),
   ]),
   difficile("e-381", "Locke et Hume", "Toute {1} vient de l'{2} : rien n'est dans l'esprit qui ne soit d'abord passé par les {3} ; contre les {4} innées, Locke compare l'esprit à une {5} blanche. Quelle est cette doctrine ?", "l'empirisme", ["empirisme", "l'empiriste", "empiriste"], [
-    m(1, "connaissance", [syn("savoir"), assoc("perdre")], { famille: ["connaître", "connaisseur", "reconnaître"] }),
+    m(1, "connaissance", [syn("savoir"), inc("poule", "coq", "co", "coq")], { famille: ["connaître", "connaisseur", "reconnaître"] }),
     m(2, "expérience", [syn("vécu"), inc("divorcé", "ex", "ex")], { variantes: ["experience"], famille: ["expérimenter", "expérimental", "expert"] }),
     m(3, "sens", [assoc("odorat", "exemple"), inc("hémoglobine", "sang", "sen", "sang")], { famille: ["sensation", "sensible", "sentir", "sensoriel"] }),
     m(4, "idées", [syn("pensées"), assoc("noires")], { variantes: ["idée", "idees"], famille: ["idéal", "idéologie"] }),
@@ -269,7 +269,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(2, "Église", [assoc("paroisse", "genre"), inc("inégal", "égal", "ég", "égal")], { variantes: ["église", "eglise"], famille: ["ecclésiastique"] }),
     m(3, "orthodoxes", [syn("conformistes"), inc("argent", "or", "or")], { variantes: ["orthodoxe"], famille: ["orthodoxie", "hétérodoxe", "paradoxe"] }),
     m(4, "pape", [syn("pontife"), inc("maman", "papa", "pa")], { famille: ["papauté", "papal", "papesse"] }),
-    m(5, "anathèmes", [syn("malédictions"), assoc("concile")], { variantes: ["anathème", "anathemes"], famille: ["anathématiser"] }),
+    m(5, "anathèmes", [syn("malédictions"), inc("Karénine", "Anna", "ana", "ana")], { variantes: ["anathème", "anathemes"], famille: ["anathématiser"] }),
   ]),
   difficile("e-385", "Loin de la terre des pères", "La {1} d'un peuple hors de son pays : partout naissent des {2} soudées par la langue, la {3} et la {4} des origines ; chacun garde ses {5}. Quel est ce phénomène ?", "la diaspora", ["diaspora"], [
     m(1, "dispersion", [syn("éparpillement"), contraire("concentration")], { famille: ["disperser", "dispersé"] }),
@@ -286,7 +286,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(5, "rivaux", [syn("concurrents"), inc("pleurer", "rire", "ri")], { variantes: ["rival"], famille: ["rivalité", "rivaliser"] }),
   ]),
   difficile("e-387", "Folie des grandeurs", "Il se croit {1}, accumule les {2}, fait ériger des {3} à sa gloire ; son {4} ne connaît pas de {5}. De quel trouble souffre-t-il ?", "la mégalomanie", ["mégalomanie", "megalomanie", "le mégalomane", "mégalomane"], [
-    m(1, "génial", [syn("surdoué"), assoc("idée")], { variantes: ["genial"], famille: ["génie", "génialement", "ingénieux"] }),
+    m(1, "génial", [syn("surdoué"), inc("Depardieu", "Gérard", "gé", "gé")], { variantes: ["genial"], famille: ["génie", "génialement", "ingénieux"] }),
     m(2, "triomphes", [syn("victoires"), assoc("arc")], { variantes: ["triomphe"], famille: ["triompher", "triomphal", "triomphant"] }),
     m(3, "statues", [syn("sculptures"), assoc("Liberté")], { variantes: ["statue"], famille: ["statuaire", "statuette"] }),
     m(4, "ego", [syn("moi"), inc("ou", "et", "é", "et")], { variantes: ["égo"], famille: ["égoïsme", "égocentrique"] }),

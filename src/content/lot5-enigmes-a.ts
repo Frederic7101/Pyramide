@@ -81,7 +81,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(5, "triangle", [assoc("isocèle", "voisin")], { famille: ["triangulaire", "angle"] }),
   ]),
   e("e-510", "Puzzle de Ravenne", "Des milliers de {1} de marbre ou de {2}, fixés dans le {3}, forment un {4} sur le sol des {5} romaines.", "la mosaïque", ["mosaïque", "mosaique"], [
-    m(1, "cubes", [assoc("Rubik", "marque"), assoc("glaçons")], { variantes: ["cube"], famille: ["cubique", "cubisme"] }),
+    m(1, "cubes", [assoc("Rubik", "marque"), inc("Havane", "Cuba", "cub", "cub")], { variantes: ["cube"], famille: ["cubique", "cubisme"] }),
     m(2, "verre", [syn("cristal"), inc("rouge", "vert", "ver")], { famille: ["verrerie", "verrier", "verrière"] }),
     m(3, "mortier", [syn("ciment"), inc("vie", "mort", "mort")]),
     m(4, "motif", [syn("dessin"), inc("vie", "mort", "mo", "mo")], { famille: ["motiver", "motivation"] }),
@@ -113,7 +113,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(2, "meule", [assoc("foin", "voisin"), inc("vache", "meuh", "meu", "meuh")], { famille: ["meulière", "meuler"] }),
     m(3, "blé", [assoc("céréale", "genre"), assoc("épi")], { variantes: ["ble", "blés"] }),
     m(4, "farine", [assoc("semoule", "voisin"), inc("mi", "fa", "fa")], { famille: ["fariner", "farineux", "enfariner"] }),
-    m(5, "géants", [syn("colosses"), assoc("Gargantua")], { variantes: ["géant", "geants"], famille: ["gigantesque", "gigantisme"] }),
+    m(5, "géants", [syn("colosses"), inc("Depardieu", "Gérard", "gé", "gé")], { variantes: ["géant", "geants"], famille: ["gigantesque", "gigantisme"] }),
   ]),
   e("e-515", "Le cheval de fer", "Son {1} chauffe l'eau ; à la {2}, on y jette le {3} ; elle tire les {4} sur les {5}.", "la locomotive", ["locomotive", "la locomotive à vapeur"], [
     m(1, "foyer", [syn("âtre"), inc("gras", "foie", "foy", "foie")]),

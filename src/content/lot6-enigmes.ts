@@ -132,7 +132,7 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(5, "immortalité", [syn("éternité"), assoc("ambroisie")], { variantes: ["immortalite"], famille: ["mort", "mortel", "immortel", "mourir", "mortalité"] }),
   ]),
   e("e-367", "Le berger de Sicile", "Ce {1} n'a qu'un {2} au milieu du front ; il enferme Ulysse dans sa {3} ; enivré, il est aveuglé par un {4} brûlant ; « Personne ! », hurle-t-il à ses {5}.", "le cyclope", ["cyclope", "un cyclope"], [
-    m(1, "géant", [syn("colosse"), assoc("Gargantua")], { variantes: ["geant"], famille: ["gigantesque", "géante"] }),
+    m(1, "géant", [syn("colosse"), inc("Depardieu", "Gérard", "gé", "gé")], { variantes: ["geant"], famille: ["gigantesque", "géante"] }),
     m(2, "œil", [syn("mirette"), assoc("monocle")], { variantes: ["oeil", "yeux"], famille: ["œillade", "œillère", "œillet"] }),
     m(3, "caverne", [syn("grotte"), inc("Abel", "Caïn", "ca", "ca")], { famille: ["cave", "caverneux", "cavité"] }),
     m(4, "pieu", [syn("piquet"), assoc("vampire")], { variantes: ["pieux"] }),

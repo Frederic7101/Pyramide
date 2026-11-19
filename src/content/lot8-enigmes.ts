@@ -102,7 +102,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(1, "coq", [syn("gallinacé"), inc("poule", "coq", "coq")], { famille: ["coquelet"] }),
     m(2, "vaches", [assoc("taureaux", "paire"), inc("vient", "va", "va")], { variantes: ["vache"], famille: ["vacher", "vacherie"] }),
     m(3, "étable", [syn("écurie"), inc("hiver", "été", "ét", "ét")], { variantes: ["etable"] }),
-    m(4, "œufs", [assoc("omelette", "voisin"), assoc("Pâques")], { variantes: ["oeufs", "œuf", "oeuf"] }),
+    m(4, "œufs", [assoc("omelette", "voisin"), inc("elles", "eux", "œufs", "eux")], { variantes: ["oeufs", "œuf", "oeuf"] }),
     m(5, "tracteur", [assoc("charrue", "voisin"), inc("Nelson", "Trafalgar", "tra", "tra")], { famille: ["traction", "tracter"] }),
   ]),
   moyen("e-587", "Le petit oiseau va sortir", "On règle l'{1}, on choisit l'{2} ; on presse le {3} ; autrefois, il fallait développer la {4} dans la chambre {5}.", "la photographie", ["photographie", "la photo", "photo"], [
@@ -145,7 +145,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(2, "psaumes", [syn("cantiques"), assoc("David")], { variantes: ["psaume"], famille: ["psautier"] }),
     m(3, "chapelle", [syn("oratoire"), inc("souris", "chat", "cha", "chat")], { famille: ["chapelain"] }),
     m(4, "pauvreté", [syn("dénuement"), inc("derme", "peau", "pau", "peau")], { variantes: ["pauvrete"], famille: ["pauvre", "appauvrir"] }),
-    m(5, "règle", [syn("loi"), assoc("équerre")], { variantes: ["regle"], famille: ["régler", "règlement", "régulier"] }),
+    m(5, "règle", [syn("loi"), inc("manta", "raie", "rè", "raie")], { variantes: ["regle"], famille: ["régler", "règlement", "régulier"] }),
   ]),
   moyen("e-593", "Gueules noires", "Il descend au fond du {1} ; sa {2} éclaire la {3} ; il abat le {4} au pic et redoute le {5}.", "le mineur", ["mineur", "la mine", "mine"], [
     m(1, "puits", [assoc("seau", "voisin"), assoc("pétrole")]),
@@ -172,7 +172,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(1, "feuillages", [syn("frondaisons"), assoc("automne")], { variantes: ["feuillage"], famille: ["feuille", "feuillu"] }),
     m(2, "mousse", [syn("écume"), inc("dur", "mou", "mou")], { famille: ["mousser", "mousseux"] }),
     m(3, "champignons", [assoc("cèpes", "exemple"), inc("Élysées", "Champs", "champ", "champ")], { variantes: ["champignon"] }),
-    m(4, "chênes", [assoc("glands", "voisin"), assoc("hêtres")], { variantes: ["chêne", "chenes"], famille: ["chênaie"] }),
+    m(4, "chênes", [assoc("glands", "voisin"), inc("maillon", "chaîne", "chênes", "chaîne")], { variantes: ["chêne", "chenes"], famille: ["chênaie"] }),
     m(5, "chevreuil", [assoc("cervidé", "genre"), inc("jument", "cheval", "chev", "chev")], { famille: ["chevrette"] }),
   ]),
   moyen("e-597", "Le Voile de la Mariée", "Le {1} dévale la pente ; il franchit une {2} et tombe en {3} ; l'eau écume au fond du {4} ; une fine {5} s'élève dans la lumière.", "la cascade", ["cascade", "la chute d'eau", "chute d'eau"], [
@@ -328,7 +328,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
   difficile("e-468", "Huis clos", "Dans un {1} bloqué entre deux étages, il suffoque ; la {2} l'envahit ; son {3} s'emballe ; il redoute l'{4} et les lieux {5}. Quelle est cette phobie ?", "la claustrophobie", ["claustrophobie", "le claustrophobe", "claustrophobe"], [
     m(1, "ascenseur", [syn("élévateur"), inc("frère", "sœur", "seur", "sœur", "fin")], { famille: ["ascension", "ascendant"] }),
     m(2, "panique", [syn("affolement"), inc("maman", "papa", "pa")], { famille: ["paniquer"] }),
-    m(3, "cœur", [syn("palpitant"), assoc("artichaut")], { variantes: ["coeur"], famille: ["cardiaque"] }),
+    m(3, "cœur", [syn("palpitant"), inc("Sacré", "Cœur", "cœur", "cœur")], { variantes: ["coeur"], famille: ["cardiaque"] }),
     m(4, "isolement", [syn("réclusion"), inc("Tristan", "Isolde", "isol", "isol")], { famille: ["isoler", "isolé", "isolant"] }),
     m(5, "étroits", [syn("exigus"), inc("hiver", "été", "ét", "ét")], { variantes: ["étroit", "etroits", "étroites"], famille: ["étroitesse", "rétrécir"] }),
   ]),

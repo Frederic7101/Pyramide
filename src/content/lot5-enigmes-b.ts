@@ -62,7 +62,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
   ]),
   e("e-532", "Les bras croisés", "L'{1} est son seul horizon : une {2} à midi dans un {3}, {4} le soir sur les boulevards ; l'Église y voit un {5} capital.", "la paresse", ["paresse", "le paresseux"], [
     m(1, "oisiveté", [syn("désœuvrement"), inc("jars", "oie", "oi", "oie")], { variantes: ["oisivete"], famille: ["oisif"] }),
-    m(2, "sieste", [syn("roupillon"), assoc("après-midi")]),
+    m(2, "sieste", [syn("roupillon"), inc("terre", "ciel", "sie", "cie")]),
     m(3, "hamac", [assoc("transat", "voisin"), inc("copain", "ami", "ham", "am")]),
     m(4, "flâner", [syn("musarder"), assoc("badaud")], { variantes: ["flaner"], famille: ["flâneur", "flânerie"] }),
     m(5, "péché", [syn("faute"), inc("mémé", "pépé", "pé", "pé")], { variantes: ["peche"], famille: ["pécher", "pécheur"] }),

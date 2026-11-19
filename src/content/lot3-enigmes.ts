@@ -187,7 +187,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(5, "ornement", [syn("parure"), inc("argent", "or", "or"), decl("court")], { famille: ["orner", "ornemental"] }),
   ]),
   e("e-325", "Le désert intérieur", "L'{1} se prive de tout : {2}, {3} et veilles ; par cette {4}, il cherche la {5} de l'âme.", "l'ascèse", ["ascèse", "ascese", "ascétisme"], [
-    m(1, "anachorète", [syn("ermite"), assoc("Thébaïde")], { variantes: ["anachorete"] }),
+    m(1, "anachorète", [syn("ermite"), inc("Karénine", "Anna", "ana", "ana")], { variantes: ["anachorete"] }),
     m(2, "jeûne", [contraire("festin"), inc("vieux", "jeune", "jeû", "jeu")], { variantes: ["jeune"], famille: ["jeûner", "déjeuner"] }),
     m(3, "abstinence", [syn("continence"), inc("manquant", "absent", "abs")], { famille: ["abstenir", "abstention", "tenir"] }),
     m(4, "discipline", [syn("rigueur"), inc("neuf", "dix", "di", "dix")], { famille: ["disciple", "disciplinaire"] }),
