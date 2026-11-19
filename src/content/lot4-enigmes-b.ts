@@ -37,14 +37,14 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(2, "voie", [syn("chemin"), assoc("ferrée")], { famille: ["voyage", "voirie"] }),
     m(3, "wagon", [syn("voiture"), assoc("compartiment"), inc("taureau", "vache", "wa", "va")]),
     m(4, "contrôleur", [syn("inspecteur"), assoc("amende"), inc("pour", "contre", "contr")], { variantes: ["controleur", "contrôleuse"], famille: ["contrôle", "contrôler"] }),
-    m(5, "billets", [syn("tickets"), inc("Clinton", "Bill", "bil", "bill")], { variantes: ["billet"], famille: ["billetterie"] }),
+    m(5, "billets", [syn("tickets"), assoc("banque")], { variantes: ["billet"], famille: ["billetterie"] }),
   ]),
   e("e-429", "Le jeu des Provençaux", "Sur la place du village, on lance le {1}, puis les {2} ; on choisit de {3} ou de {4} ; la partie se termine à l'heure de l'{5}.", "la pétanque", ["pétanque", "petanque"], [
     m(1, "cochonnet", [syn("bouchon"), inc("poule", "coq", "co")]),
     m(2, "boules", [assoc("billes", "voisin"), inc("Bill", "Boule", "boul")], { variantes: ["boule"], famille: ["bouler", "boulet", "bouliste"] }),
     m(3, "pointer", [syn("désigner"), assoc("index")], { famille: ["pointe", "pointeur", "point"] }),
     m(4, "tirer", [contraire("pousser"), assoc("pistolet"), inc("tac", "tic", "ti")], { famille: ["tir", "tireur", "tiroir"] }),
-    m(5, "apéritif", [assoc("pastis", "exemple"), inc("hèche", "appât", "ap", "appât")], { variantes: ["aperitif"], famille: ["apéro"] }),
+    m(5, "apéritif", [assoc("pastis", "exemple"), assoc("olives")], { variantes: ["aperitif"], famille: ["apéro"] }),
   ]),
   e("e-430", "Hotte sur le dos", "Dans son {1} tiré par des {2}, il descend par la {3} et dépose les {4} au pied du {5}.", "le père Noël", ["père Noël", "pere noel", "le pere noel", "papa Noël"], [
     m(1, "traîneau", [assoc("luge", "voisin"), inc("ligne", "trait", "traî", "trait")], { variantes: ["traineau"], famille: ["traîner", "traîne"] }),
@@ -72,7 +72,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(2, "bleue", [syn("azurée"), assoc("Schtroumpf")], { variantes: ["bleu", "bleus", "bleues"], famille: ["bleuté", "bleuir"] }),
     m(3, "ouvriers", [syn("travailleurs"), inc("fermer", "ouvrir", "ouvri")], { variantes: ["ouvrier"], famille: ["ouvrage", "œuvre", "ouvrer"] }),
     m(4, "ceinture", [assoc("bretelles", "voisin"), inc("malade", "sain", "cein", "sain")], { famille: ["ceindre", "ceinturer"] }),
-    m(5, "genoux", [assoc("coudes", "voisin"), assoc("rotule"), inc("Uno", "jeu", "ge", "jeu")], { variantes: ["genou"], famille: ["agenouiller", "genouillère"] }),
+    m(5, "genoux", [assoc("coudes", "voisin"), assoc("rotule"), inc("tu", "je", "ge", "je")], { variantes: ["genou"], famille: ["agenouiller", "genouillère"] }),
   ]),
   e("e-434", "Feu de camp", "Le {1} pince ses {2} avec les {3} ; en {4}, on chante autour du feu ; branchée, elle devient {5}.", "la guitare", ["guitare", "une guitare"], [
     m(1, "musicien", [syn("instrumentiste"), inc("Louvre", "musée", "mus")], { variantes: ["musicienne"], famille: ["musique", "musical"] }),
@@ -105,7 +105,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
   e("e-438", "Le grand bain", "On plonge dans le {1} ; on enchaîne les {2} en {3} ou en brasse ; les {4} protègent les yeux, le {5} la tête.", "la natation", ["natation", "la nage", "nage"], [
     m(1, "bassin", [syn("piscine"), inc("haut", "bas", "bas")]),
     m(2, "longueurs", [assoc("largeurs", "paire"), inc("Tamise", "Londres", "lon")], { variantes: ["longueur"], famille: ["long", "longer", "allonger"] }),
-    m(3, "crawl", [assoc("brasse", "voisin"), inc("grenouille", "crapaud", "cra", "cra")]),
+    m(3, "crawl", [assoc("brasse", "voisin"), assoc("libre")]),
     m(4, "lunettes", [syn("binocles"), inc("soleil", "lune", "lun")], { variantes: ["lunette"] }),
     m(5, "bonnet", [assoc("écharpe", "voisin"), inc("mauvaise", "bonne", "bonn")], { famille: ["bonneterie"] }),
   ]),
@@ -120,7 +120,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(1, "bras", [assoc("biceps", "voisin"), inc("jambe", "bras", "bras")], { famille: ["brassard", "embrasser", "bracelet"] }),
     m(2, "doigts", [assoc("orteils", "paire"), assoc("bague")], { variantes: ["doigt"], famille: ["doigté", "digital"] }),
     m(3, "pouce", [assoc("index", "voisin"), inc("tirer", "pousser", "pouc", "pouss")]),
-    m(4, "paume", [contraire("dos"), inc("poire", "pomme", "paume", "pomme")]),
+    m(4, "paume", [contraire("dos"), inc("Béarn", "Pau", "pau", "pau")]),
     m(5, "gant", [assoc("moufle", "voisin"), inc("Mahatma", "Gandhi", "gan")], { variantes: ["gants"], famille: ["ganter", "gantier"] }),
   ]),
   e("e-441", "Soldat du feu", "Au son de la {1}, il enfile son {2}, saute dans le {3} et déroule le {4} ; il sauve aussi les {5} perchés dans les arbres.", "le pompier", ["pompier", "un pompier", "les pompiers", "sapeur-pompier"], [
@@ -167,16 +167,16 @@ export const LOT4B_ENIGMES: Enigme[] = [
   ]),
   e("e-447", "Faire un vœu", "On souffle les {1} plantées dans le {2} ; tout le monde chante en {3} ; on déballe les {4} ; et l'on compte une {5} de plus.", "l'anniversaire", ["anniversaire", "un anniversaire"], [
     m(1, "bougies", [syn("chandelles"), inc("chèvre", "bouc", "bou", "bouc")], { variantes: ["bougie"] }),
-    m(2, "gâteau", [syn("pâtisserie"), inc("courtois", "galant", "gâ", "ga")], { variantes: ["gateau", "gâteaux"] }),
+    m(2, "gâteau", [syn("pâtisserie"), inc("tard", "tôt", "teau", "tôt", "fin")], { variantes: ["gateau", "gâteaux"] }),
     m(3, "chœur", [syn("chorale"), assoc("enfants"), inc("pique", "cœur", "chœur", "cœur")], { variantes: ["choeur", "chœurs"], famille: ["choral", "choriste"] }),
     m(4, "paquets", [syn("colis"), inc("maman", "papa", "pa")], { variantes: ["paquet"], famille: ["empaqueter"] }),
     m(5, "ride", [syn("pli"), inc("pleurer", "rire", "ri")], { variantes: ["rides"], famille: ["rider", "ridé"] }),
   ]),
   e("e-448", "Dix heures, on sort !", "La {1} sonne ; dans la {2}, on saute à la {3} ou l'on joue aux {4} ; quand il pleut, on reste sous le {5}.", "la récréation", ["récréation", "recreation"], [
-    m(1, "cloche", [assoc("carillon", "voisin"), assoc("Pâques"), inc("Nougaro", "Claude", "clo", "Clau")], { famille: ["clocher", "clochette"] }),
+    m(1, "cloche", [assoc("carillon", "voisin"), assoc("Pâques"), inc("Soissons", "Clovis", "clo", "clo")], { famille: ["clocher", "clochette"] }),
     m(2, "cour", [assoc("jardin", "paire"), inc("long", "court", "cour")], { famille: ["courtisan", "courtois"] }),
     m(3, "marelle", [assoc("élastique", "voisin"), assoc("craie"), inc("époux", "mari", "mar")]),
-    m(4, "billes", [assoc("osselets", "voisin"), inc("Clinton", "Bill", "bill", "bill")], { variantes: ["bille"] }),
+    m(4, "billes", [assoc("osselets", "voisin"), inc("garçon", "fille", "illes", "ille", "fin")], { variantes: ["bille"] }),
     m(5, "préau", [syn("abri"), assoc("école"), inc("prairie", "pré", "pré")], { variantes: ["preau"] }),
   ]),
   e("e-449", "Une coupe, s'il vous plaît", "Après le {1}, il sort ses {2} et son {3} ; il égalise la {4} et dégage la {5}.", "le coiffeur", ["coiffeur", "la coiffeuse", "coiffeuse", "un coiffeur"], [
@@ -187,7 +187,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(5, "nuque", [syn("cou"), inc("habillé", "nu", "nu")]),
   ]),
   e("e-450", "Bal musette", "Cet {1} à soufflet anime le bal {2} ; ses {3} passent sur les épaules ; on danse la {4} dans les {5} au bord de l'eau.", "l'accordéon", ["accordéon", "accordeon", "un accordéon"], [
-    m(1, "instrument", [syn("outil"), assoc("musique"), inc("out", "in", "in")], { famille: ["instrumental", "instrumentiste"] }),
+    m(1, "instrument", [syn("outil"), assoc("musique"), inc("extérieur", "intérieur", "in", "in")], { famille: ["instrumental", "instrumentiste"] }),
     m(2, "populaire", [syn("apprécié"), assoc("Front"), inc("Olive", "Popeye", "pop")], { famille: ["peuple", "population", "popularité"] }),
     m(3, "bretelles", [assoc("ceinture", "voisin"), inc("il", "elle", "elles", "elle", "fin")], { variantes: ["bretelle"] }),
     m(4, "valse", [assoc("danse", "genre"), inc("vient", "va", "va")], { famille: ["valser", "valseur"] }),

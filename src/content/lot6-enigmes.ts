@@ -52,7 +52,7 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(2, "hasard", [syn("aléa"), assoc("dés")], { famille: ["hasardeux", "hasarder"] }),
     m(3, "bactéries", [syn("microbes"), inc("lycée", "bac", "bac")], { variantes: ["bactérie", "bacteries"], famille: ["bactérien", "bactériologie"] }),
     m(4, "découverte", [syn("trouvaille"), inc("cube", "dé", "dé")], { variantes: ["decouverte"], famille: ["découvrir", "couvrir", "couverture"] }),
-    m(5, "infection", [syn("contamination"), inc("out", "in", "in")], { famille: ["infecter", "infectieux", "désinfecter"] }),
+    m(5, "infection", [syn("contamination"), inc("extérieur", "intérieur", "in", "in")], { famille: ["infecter", "infectieux", "désinfecter"] }),
   ]),
   e("e-356", "Rester sur sa lancée", "Tout {1} persévère dans son {2} de repos ou de mouvement {3} et {4}, tant qu'aucune {5} ne vient l'en détourner.", "l'inertie", ["inertie", "le principe d'inertie"], [
     m(1, "corps", [syn("objet"), inc("âme", "corps", "corps")], { famille: ["corporel", "corpulent", "corpuscule"] }),
@@ -62,15 +62,15 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(5, "force", [syn("contrainte"), inc("faible", "fort", "for")], { famille: ["forcer", "fort", "effort", "renforcer"] }),
   ]),
   e("e-357", "Peindre en plein air", "Monet peignait sur le {1}, en plein air ; il saisissait la {2} changeante d'une {3} rapide ; la critique moqua ces simples {4} ; Renoir et Pissarro furent ses {5}.", "l'impressionnisme", ["impressionnisme", "les impressionnistes", "impressionniste"], [
-    m(1, "motif", [syn("sujet"), inc("auto", "moto", "mo", "mo")], { famille: ["motiver", "motivation"] }),
+    m(1, "motif", [syn("sujet"), assoc("tapisserie")], { famille: ["motiver", "motivation"] }),
     m(2, "lumière", [syn("clarté"), inc("soleil", "lune", "lu")], { variantes: ["lumiere"], famille: ["lumineux", "luminosité", "illuminer", "lueur"] }),
     m(3, "touche", [syn("bouton"), inc("rien", "tout", "tou")], { famille: ["toucher", "touchant"] }),
     m(4, "esquisses", [syn("ébauches"), inc("ouest", "est", "es")], { variantes: ["esquisse"], famille: ["esquisser"] }),
     m(5, "compagnons", [syn("camarades"), inc("pour", "contre", "com", "con")], { variantes: ["compagnon"], famille: ["compagnie", "compagne", "accompagner", "pain"] }),
   ]),
   e("e-358", "La manière de Rembrandt", "Chez Caravage, un {1} de lumière perce la {2} ; ce {3} saisissant fait surgir les {4} et donne à la scène une intensité {5}.", "le clair-obscur", ["clair-obscur", "clair obscur"], [
-    m(1, "rayon", [syn("faisceau"), inc("do", "ré", "ra", "ré")], { famille: ["rayonner", "rayonnement", "rai", "radieux"] }),
-    m(2, "pénombre", [syn("demi-jour"), inc("guerre", "paix", "pé", "paix")], { variantes: ["penombre"], famille: ["ombre", "ombrage", "sombre"] }),
+    m(1, "rayon", [syn("faisceau"), inc("manta", "raie", "ray", "raie")], { famille: ["rayonner", "rayonnement", "rai", "radieux"] }),
+    m(2, "pénombre", [syn("demi-jour"), inc("mémé", "pépé", "pé", "pé")], { variantes: ["penombre"], famille: ["ombre", "ombrage", "sombre"] }),
     m(3, "contraste", [syn("opposition"), inc("pour", "contre", "contr", "contre")], { famille: ["contraster", "contrastant"] }),
     m(4, "visages", [syn("figures"), inc("mort", "vie", "vi", "vie")], { variantes: ["visage"], famille: ["vis-à-vis", "visagiste", "viser", "vision"] }),
     m(5, "dramatique", [syn("théâtral"), inc("Transylvanie", "Dracula", "dra", "dra")], { famille: ["drame", "dramaturge", "dramatiser"] }),
@@ -78,7 +78,7 @@ export const LOT6_ENIGMES: Enigme[] = [
   e("e-359", "Foi et hommage", "Le {1} jure fidélité à son {2}, qui lui doit {3} ; le {4}, attaché à la glèbe, doit la {5}.", "la féodalité", ["féodalité", "feodalite", "le féodalisme", "féodalisme"], [
     m(1, "vassal", [syn("sujet"), inc("vient", "va", "va")], { variantes: ["vassaux"], famille: ["vassalité", "vassaliser"] }),
     m(2, "suzerain", [syn("seigneur"), inc("nord", "sud", "su")], { famille: ["suzeraineté"] }),
-    m(3, "protection", [syn("sauvegarde"), inc("amateur", "pro", "pro")], { famille: ["protéger", "protecteur", "protégé"] }),
+    m(3, "protection", [syn("sauvegarde"), inc("élève", "prof", "pro", "prof")], { famille: ["protéger", "protecteur", "protégé"] }),
     m(4, "serf", [syn("manant"), inc("biche", "cerf", "serf", "cerf")], { famille: ["servage", "servir", "serviteur", "servile"] }),
     m(5, "corvée", [syn("besogne"), inc("âme", "corps", "cor", "corps")], { variantes: ["corvee"], famille: ["corvéable"] }),
   ]),
@@ -87,13 +87,13 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(2, "droit", [syn("prérogative"), precise(contraire("devoir"), "prérogative amène aussi privilège ; devoir appelle son pendant, droit")], { famille: ["droiture", "adroit", "direct"] }),
     m(3, "contrôle", [syn("vérification"), inc("pour", "contre", "con")], { variantes: ["controle"], famille: ["contrôler", "contrôleur", "rôle"] }),
     m(4, "lettre", [syn("missive")], { famille: ["lettré", "littéraire", "littéral", "illettré"] }),
-    m(5, "opposant", [syn("adversaire"), inc("bas", "haut", "o", "au")], { famille: ["opposer", "opposition", "poser"] }),
+    m(5, "opposant", [syn("adversaire"), assoc("régime")], { famille: ["opposer", "opposition", "poser"] }),
   ]),
   e("e-361", "Ésope reste ici et se repose", "Le mot {1} se lit dans les deux {2} : on peut le {3} de droite à gauche ; « kayak » en est un autre {4}, d'une parfaite {5}.", "le palindrome", ["palindrome", "un palindrome"], [
-    m(1, "radar", [assoc("sonar", "voisin"), inc("Ratatouille", "rat", "ra", "rat")], { famille: ["radariste"] }),
+    m(1, "radar", [assoc("sonar", "voisin"), inc("surmulot", "rat", "ra", "rat")], { famille: ["radariste"] }),
     m(2, "sens", [syn("direction"), inc("hémoglobine", "sang", "sen", "sang")], { famille: ["sensé", "sensible", "sentir", "sensation"] }),
     m(3, "lire", [syn("déchiffrer"), inc("matelas", "lit", "li")], { famille: ["lecture", "lecteur", "lisible", "relire"] }),
-    m(4, "exemple", [syn("spécimen"), inc("divorcé", "ex", "ex")], { famille: ["exemplaire", "exemplarité"] }),
+    m(4, "exemple", [syn("spécimen"), assoc("suivre")], { famille: ["exemplaire", "exemplarité"] }),
     m(5, "symétrie", [syn("équilibre"), inc("la", "si", "sy", "si")], { variantes: ["symetrie"], famille: ["symétrique", "asymétrie", "métrique"] }),
   ]),
   e("e-362", "Descendre en bas", "Dire « monter en haut » trahit une {1} et une certaine {2} ; les {3} la condamnent, mais Molière en tire des effets {4}, et les poètes de l'{5}.", "le pléonasme", ["pléonasme", "pleonasme", "un pléonasme"], [
@@ -104,8 +104,8 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(5, "emphase", [syn("grandiloquence"), inc("bissextile", "an", "em", "an")], { famille: ["emphatique"] }),
   ]),
   e("e-363", "Plouf, vroum, miaou", "« Tic-tac » cherche à {1} le bruit de l'horloge ; ce mot {2} est comme un {3} des choses ; la bande {4} en raffole, jusque dans ses {5}.", "l'onomatopée", ["onomatopée", "onomatopee", "une onomatopée"], [
-    m(1, "imiter", [syn("copier"), inc("elle", "il", "i", "il")], { variantes: ["imite"], famille: ["imitation", "imitateur", "inimitable"] }),
-    m(2, "sonore", [syn("acoustique"), inc("pelle", "seau", "so", "seau")], { famille: ["son", "sonner", "sonorité", "résonner"] }),
+    m(1, "imiter", [syn("copier"), assoc("singe")], { variantes: ["imite"], famille: ["imitation", "imitateur", "inimitable"] }),
+    m(2, "sonore", [syn("acoustique"), assoc("onde")], { famille: ["son", "sonner", "sonorité", "résonner"] }),
     m(3, "écho", [syn("résonance"), inc("Umberto", "Eco", "éc", "éco")], { variantes: ["echo"], famille: ["échographie"] }),
     m(4, "dessinée", [syn("illustrée"), inc("cube", "dé", "dé")], { variantes: ["dessiné", "dessinee"], famille: ["dessin", "dessiner", "dessinateur"] }),
     m(5, "phylactères", [syn("bulles"), inc("fille", "fils", "phy", "fi")], { variantes: ["phylactère", "phylacteres"] }),
@@ -118,7 +118,7 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(5, "interprétation", [syn("exégèse"), inc("extérieur", "intérieur", "int", "int")], { variantes: ["interpretation"], famille: ["interprète", "interpréter"] }),
   ]),
   e("e-365", "Passer l'éponge", "Votée dans un souci d'{1}, cette loi entraîne l'{2} des peines ; les {3} sont libérés ; mais l'{4} imposé par l'État n'efface pas la {5} des victimes.", "l'amnistie", ["amnistie"], [
-    m(1, "apaisement", [syn("adoucissement"), inc("hèche", "appât", "apa", "appât")], { famille: ["paix", "apaiser", "paisible"] }),
+    m(1, "apaisement", [syn("adoucissement"), assoc("conflit")], { famille: ["paix", "apaiser", "paisible"] }),
     m(2, "extinction", [syn("disparition"), inc("divorcé", "ex", "ex")], { famille: ["éteindre", "extincteur", "éteint"] }),
     m(3, "détenus", [syn("captifs"), inc("tension", "détente", "dét")], { variantes: ["détenu", "detenus"], famille: ["détenir", "détention", "tenir"] }),
     m(4, "oubli", [syn("omission"), assoc("Léthé")], { famille: ["oublier", "oubliette"] }),
@@ -129,13 +129,13 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(2, "pourpre", [syn("écarlate"), inc("contre", "pour", "pour")], { famille: ["pourpré"] }),
     m(3, "bûcher", [syn("brasier"), inc("avala", "bu", "bu")], { variantes: ["bucher"], famille: ["bûche", "bûcheron"] }),
     m(4, "emblème", [syn("symbole"), inc("bissextile", "an", "em", "an")], { variantes: ["embleme"], famille: ["emblématique"] }),
-    m(5, "immortalité", [syn("éternité"), inc("out", "in", "im", "in")], { variantes: ["immortalite"], famille: ["mort", "mortel", "immortel", "mourir", "mortalité"] }),
+    m(5, "immortalité", [syn("éternité"), assoc("ambroisie")], { variantes: ["immortalite"], famille: ["mort", "mortel", "immortel", "mourir", "mortalité"] }),
   ]),
   e("e-367", "Le berger de Sicile", "Ce {1} n'a qu'un {2} au milieu du front ; il enferme Ulysse dans sa {3} ; enivré, il est aveuglé par un {4} brûlant ; « Personne ! », hurle-t-il à ses {5}.", "le cyclope", ["cyclope", "un cyclope"], [
     m(1, "géant", [syn("colosse"), assoc("Gargantua")], { variantes: ["geant"], famille: ["gigantesque", "géante"] }),
     m(2, "œil", [syn("mirette"), assoc("monocle")], { variantes: ["oeil", "yeux"], famille: ["œillade", "œillère", "œillet"] }),
     m(3, "caverne", [syn("grotte"), inc("Abel", "Caïn", "ca", "ca")], { famille: ["cave", "caverneux", "cavité"] }),
-    m(4, "pieu", [syn("piquet"), inc("mieux", "pis", "pi", "pis")], { variantes: ["pieux"] }),
+    m(4, "pieu", [syn("piquet"), assoc("vampire")], { variantes: ["pieux"] }),
     m(5, "frères", [syn("frangins"), inc("sœurs", "frères", "frèr")], { variantes: ["frère", "freres"], famille: ["fraternel", "fraternité", "confrère"] }),
   ]),
   e("e-368", "Valmont et Merteuil", "Souvent {1}, le roué méprise les {2} ; Valmont, séducteur {3}, enchaîne les {4} jusqu'à sa {5}.", "le libertinage", ["libertinage", "le libertin", "libertin"], [
@@ -147,7 +147,7 @@ export const LOT6_ENIGMES: Enigme[] = [
   ]),
   e("e-369", "Le démon de Laplace", "Tout {1} a sa {2} ; une {3} qui connaîtrait l'état présent de l'univers pourrait {4} l'avenir : la {5} n'y serait qu'une illusion.", "le déterminisme", ["déterminisme", "determinisme"], [
     m(1, "effet", [syn("conséquence"), inc("tour", "Eiffel", "ef", "eif")], { famille: ["effectif", "effectuer", "efficace"] }),
-    m(2, "cause", [syn("origine"), inc("poule", "coq", "co", "coq")], { famille: ["causer", "causalité", "causal"] }),
+    m(2, "cause", [syn("origine"), assoc("perdue")], { famille: ["causer", "causalité", "causal"] }),
     m(3, "intelligence", [syn("esprit"), inc("extérieur", "intérieur", "int", "int")], { famille: ["intelligent", "intelligible", "intellectuel"] }),
     m(4, "prédire", [syn("prophétiser"), inc("champs", "prés", "pré")], { variantes: ["predire"], famille: ["dire", "prédiction", "diction"] }),
     m(5, "liberté", [syn("autonomie"), inc("matelas", "lit", "li")], { variantes: ["liberte"], famille: ["libre", "libérer", "libéral", "libération"] }),
@@ -156,8 +156,8 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(1, "appareil", [syn("dispositif"), inc("hèche", "appât", "appa", "appât")], { famille: ["appareiller", "pareil"] }),
     m(2, "mesure", [syn("cadence"), inc("te", "me", "me")], { famille: ["mesurer", "démesure", "mètre"] }),
     m(3, "balancier", [syn("pendule"), inc("haut", "bas", "ba")], { famille: ["balance", "balancer", "balançoire"] }),
-    m(4, "tempo", [syn("vitesse"), inc("oncle", "tante", "tem", "tante")], { famille: ["temps", "temporel", "tempérer"] }),
-    m(5, "presto", [assoc("allegro", "voisin"), inc("champs", "prés", "pres", "pré")], { famille: ["prestement", "prestissimo"] }),
+    m(4, "tempo", [syn("vitesse"), assoc("andante")], { famille: ["temps", "temporel", "tempérer"] }),
+    m(5, "presto", [assoc("allegro", "voisin"), inc("loin", "près", "pres", "près")], { famille: ["prestement", "prestissimo"] }),
   ]),
   e("e-371", "L'astre chevelu", "Son {1} de glace décrit une longue {2} ; près du Soleil se déploie sa {3} ; jadis, chaque {4} passait pour un {5}.", "la comète", ["comète", "comete"], [
     m(1, "noyau", [syn("cœur"), inc("coco", "noix", "noy", "noix")], { famille: ["noyauter", "noix"] }),
@@ -169,9 +169,9 @@ export const LOT6_ENIGMES: Enigme[] = [
   e("e-372", "Le Clavier bien tempéré", "Un {1} passe d'une {2} à l'autre par {3} ; tout l'édifice repose sur le {4} ; Bach en reste le {5} incontesté.", "la fugue", ["fugue", "une fugue"], [
     m(1, "thème", [syn("sujet"), assoc("variations")], { variantes: ["theme"], famille: ["thématique"] }),
     m(2, "voix", [assoc("soprano", "exemple"), assoc("chorale")], { famille: ["vocal", "vocaliser", "voyelle"] }),
-    m(3, "imitation", [syn("reproduction"), inc("elle", "il", "i", "il")], { famille: ["imiter", "imitateur", "inimitable"] }),
+    m(3, "imitation", [syn("reproduction"), assoc("pastiche")], { famille: ["imiter", "imitateur", "inimitable"] }),
     m(4, "contrepoint", [assoc("polyphonie", "voisin"), inc("pour", "contre", "contre")], { famille: ["point", "pointer", "contre", "ponctuer"] }),
-    m(5, "maître", [syn("virtuose"), inc("tes", "mes", "maî", "mè")], { variantes: ["maitre"], famille: ["maîtrise", "maîtresse", "maîtriser"] }),
+    m(5, "maître", [syn("virtuose"), precise(contraire("élève"), "virtuose amène aussi soliste, prodige ; élève appelle son pendant, maître")], { variantes: ["maitre"], famille: ["maîtrise", "maîtresse", "maîtriser"] }),
   ]),
   e("e-373", "La reine de Carie", "Artémise, {1} inconsolable, fit bâtir pour son époux un tombeau {2} ; orné de {3} et de frises, il abritait ses {4} ; il compte parmi les sept {5} du monde.", "le mausolée", ["mausolée", "mausolee"], [
     m(1, "veuve", [syn("douairière"), assoc("Clicquot")], { famille: ["veuf", "veuvage"] }),

@@ -33,7 +33,7 @@ export const LOT1_ENIGMES: Enigme[] = [
     m(1, "aiguilles", [syn("épingles"), assoc("sapin", undefined, "homonyme"), inc("inégal", "égal", "aig", "ég")], { variantes: ["aiguille"], famille: ["aiguillon", "aiguiser", "aigu", "aiguillage"] }),
     m(2, "ressort", [assoc("spirale", "genre"), assoc("matelas"), inc("encore", "re", "re")], { famille: ["ressortir", "sortir", "sortie"] }),
     m(3, "poignet", [assoc("cheville", "paire"), inc("pomme", "poire", "poi")], { famille: ["poing", "poigne", "poignée", "empoigner"] }),
-    m(4, "pays", [syn("nation"), inc("guerre", "paix", "pa")], { famille: ["paysan", "paysage", "dépayser"] }),
+    m(4, "pays", [syn("nation"), inc("mémé", "pépé", "pa", "pé")], { famille: ["paysan", "paysage", "dépayser"] }),
     m(5, "retard", [contraire("avance"), inc("aller", "retour", "re")], { famille: ["tard", "tardif", "retarder", "attarder"] }),
   ]),
   e("e-003", "Compagnon des jours gris",
@@ -51,7 +51,7 @@ export const LOT1_ENIGMES: Enigme[] = [
     "le boulanger", ["boulanger", "un boulanger", "la boulangère", "boulangère"], [
     // jour : pas d'incitation évidente sur [ʒu] ; « nuit » est un contraire univoque.
     m(1, "jour", [assoc("aube", "voisin"), inc("nuit", "jour", "jour")], { famille: ["journée", "journal", "journalier", "ajourner", "séjour", "toujours", "bonjour", "aujourd'hui"] }),
-    m(2, "pâte", [assoc("pizza", "voisin"), inc("maman", "papa", "pâ", "pa")], { variantes: ["pate", "pâtes"], famille: ["pâtisserie", "pâtissier", "pâté", "empâter", "pâteux"] }),
+    m(2, "pâte", [assoc("Panzani", "marque", "mot", "4.1.3.f"), assoc("pizza")], { variantes: ["pate", "pâtes"], famille: ["pâtisserie", "pâtissier", "pâté", "empâter", "pâteux"] }),
     m(3, "baguette", [syn("flûte"), assoc("magique"), inc("haut", "bas", "ba")]),
     m(4, "four", [syn("fiasco"), inc("couteau", "fourchette", "four")], { famille: ["fourneau", "fournée", "fournil", "enfourner"] }),
     m(5, "monnaie", [syn("argent"), assoc("pièces"), inc("vivant", "mort", "mo")], { famille: ["monétaire", "monnayer", "monnayeur"] }),
@@ -87,7 +87,7 @@ export const LOT1_ENIGMES: Enigme[] = [
     "Je suis né dans une {1} ; les {2} m'ont fabriqué avec le {3} des fleurs ; je suis {4} et doré ; on m'étale sur une {5} de pain.",
     "le miel", ["miel", "du miel"], [
     m(1, "ruche", [assoc("nid", "voisin"), assoc("alvéoles"), inc("lisse", "rugueux", "ru")], { famille: ["rucher"] }),
-    m(2, "abeilles", [assoc("bourdons", "voisin"), inc("curé", "abbé", "abe", "abbé")], { variantes: ["abeille"], famille: ["abeillage", "apiculture", "apiculteur", "apidé"] }),
+    m(2, "abeilles", [assoc("bourdons", "voisin"), inc("lendemain", "veille", "eilles", "eille", "fin")], { variantes: ["abeille"], famille: ["abeillage", "apiculture", "apiculteur", "apidé"] }),
     m(3, "nectar", [assoc("ambroisie", "paire"), inc("ultra", "nec", "nec")], { famille: ["nectarine"] }),
     m(4, "sucré", [syn("doux"), inc("nord", "sud", "su")], { variantes: ["sucrée", "sucrés"], famille: ["sucre", "sucrer", "sucrerie", "sucrier"] }),
     m(5, "tranche", [syn("rondelle"), inc("vingt-neuf", "trente", "tran", "tren")], { famille: ["trancher", "tranchant", "tranchée", "retrancher"] }),
