@@ -125,7 +125,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
   ]),
   e("e-441", "Soldat du feu", "Au son de la {1}, il enfile son {2}, saute dans le {3} et déroule le {4} ; il sauve aussi les {5} perchés dans les arbres.", "le pompier", ["pompier", "un pompier", "les pompiers", "sapeur-pompier"], [
     m(1, "sirène", [assoc("gyrophare", "voisin"), inc("la", "si", "si")], { variantes: ["sirene"] }),
-    m(2, "casque", [assoc("képi", "voisin"), assoc("moto")], { famille: ["casquette", "casqué"] }),
+    m(2, "casque", [assoc("képi", "voisin"), inc("Abel", "Caïn", "ca", "ca")], { famille: ["casquette", "casqué"] }),
     m(3, "camion", [syn("fourgon"), inc("Abel", "Caïn", "ca", "ca")], { famille: ["camionnette", "camionneur"] }),
     m(4, "tuyau", [syn("conduit"), inc("je", "tu", "tu")], { variantes: ["tuyaux"], famille: ["tuyauterie"] }),
     m(5, "chats", [syn("matous"), inc("souris", "chat", "cha")], { variantes: ["chat"], famille: ["chaton", "chatte"] }),
@@ -154,7 +154,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
   e("e-445", "Sous les trottoirs", "On descend sous {1} ; on valide son {2} ; la {3} entre dans la {4} ; aux heures de {5}, on voyage serrés.", "le métro", ["métro", "metro", "le metro", "le métropolitain"], [
     m(1, "terre", [syn("sol"), inc("ciel", "terre", "ter", "terre")], { famille: ["terrain", "terrestre", "enterrer", "territoire"] }),
     m(2, "ticket", [syn("billet"), inc("tac", "tic", "tic")], { variantes: ["tickets"] }),
-    m(3, "rame", [assoc("aviron", "voisin"), assoc("galère")], { famille: ["ramer", "rameur"] }),
+    m(3, "rame", [assoc("aviron", "voisin"), inc("surmulot", "rat", "ra", "rat")], { famille: ["ramer", "rameur"] }),
     m(4, "station", [syn("arrêt"), inc("Liberté", "statue", "sta")], { famille: ["stationner", "stationnement", "stationnaire"] }),
     m(5, "pointe", [syn("extrémité"), assoc("affluence")], { famille: ["point", "pointu", "pointer"] }),
   ]),

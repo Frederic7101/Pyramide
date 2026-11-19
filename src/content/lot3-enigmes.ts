@@ -34,7 +34,7 @@ export const LOT3_ENIGMES: Enigme[] = [
   ]),
   e("e-303", "Retournement de veste", "Après un brusque {1}, l'orateur renie sa propre {2} ; telle une {3}, il tourne au gré du vent ; ce {4} public sonne comme un {5}.", "la palinodie", ["palinodie"], [
     m(1, "revirement", [syn("retournement"), inc("magazine", "revue", "rev")], { famille: ["virer", "virage", "virement"] }),
-    m(2, "opinion", [syn("avis"), assoc("sondage")], { famille: ["opiner"] }),
+    m(2, "opinion", [syn("avis"), inc("fémur", "os", "o", "o")], { famille: ["opiner"] }),
     m(3, "girouette", [assoc("coq", "exemple"), assoc("clocher")]),
     m(4, "désaveu", [syn("reniement"), inc("catastrophe", "désastre", "désa")], { variantes: ["desaveu"], famille: ["aveu", "avouer", "désavouer"] }),
     m(5, "parjure", [syn("trahison"), assoc("serment"), inc("portion", "part", "par")], { famille: ["jurer", "juré", "conjurer"] }),
@@ -131,7 +131,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(5, "abstraite", [syn("théorique"), inc("curé", "abbé", "ab")], { variantes: ["abstrait"], famille: ["abstraire", "abstraction", "traction"] }),
   ]),
   e("e-317", "Élégance insolente", "Brummell en fut le {1} : une {2} étudiée, un {3} impeccable, une {4} affectée et un mépris souverain pour la {5}.", "le dandysme", ["dandysme"], [
-    m(1, "modèle", [syn("parangon"), assoc("défilé")], { variantes: ["modele"], famille: ["modeler", "modélisme", "mode"] }),
+    m(1, "modèle", [syn("parangon"), inc("vie", "mort", "mo", "mo")], { variantes: ["modele"], famille: ["modeler", "modélisme", "mode"] }),
     m(2, "nonchalance", [syn("indolence"), inc("oui", "non", "non")], { famille: ["chaloir", "nonchalant"] }),
     m(3, "costume", [syn("complet"), inc("poule", "coq", "co", "coq")], { famille: ["coutume", "costumier"] }),
     m(4, "impertinence", [syn("insolence"), inc("ciré", "imper", "imper")], { famille: ["pertinence", "pertinent", "appartenir"] }),
@@ -149,7 +149,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(2, "douleur", [syn("souffrance"), assoc("aspirine"), inc("aigre", "doux", "dou")], { famille: ["douloureux", "doléance", "condoléances", "indolore"] }),
     m(3, "instant", [syn("moment"), inc("extérieur", "intérieur", "in", "in")], { famille: ["instantané"] }),
     m(4, "modération", [syn("tempérance"), inc("vogue", "mode", "mod")], { variantes: ["moderation"], famille: ["modérer", "modeste", "modique"] }),
-    m(5, "ivresse", [syn("griserie"), assoc("Bacchus")], { famille: ["ivre", "ivrogne", "enivrer"] }),
+    m(5, "ivresse", [syn("griserie"), inc("Montand", "Yves", "iv", "yves")], { famille: ["ivre", "ivrogne", "enivrer"] }),
   ]),
   e("e-320", "Pyrrhon d'Élis", "Le sage suspendait son {1} ; il tenait toute {2} pour {3} ; l'{4} l'inquiétait moins que la {5}.", "le scepticisme", ["scepticisme"], [
     m(1, "jugement", [syn("verdict"), inc("Roméo", "Juliette", "ju", "ju")], { famille: ["juger", "juge", "préjugé"] }),
@@ -226,7 +226,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(2, "accoucheur", [syn("obstétricien"), assoc("forceps")], { famille: ["accoucher", "couche", "coucher"] }),
     m(3, "questions", [syn("interrogations"), inc("Graal", "quête", "que")], { variantes: ["question"], famille: ["questionner", "quête", "quérir", "enquête"] }),
     m(4, "découvrir", [syn("trouver"), inc("cube", "dé", "dé")], { variantes: ["decouvrir"], famille: ["couvrir", "couverture", "découverte"] }),
-    m(5, "vérité", [contraire("mensonge"), assoc("puits")], { variantes: ["verite"], famille: ["vrai", "véritable", "véridique"] }),
+    m(5, "vérité", [contraire("mensonge"), inc("Mars", "Vénus", "vé", "vé")], { variantes: ["verite"], famille: ["vrai", "véritable", "véridique"] }),
   ]),
   e("e-331", "Brebis égarées", "S'écarter du {1}, c'est risquer l'{2} ; l'{3} traquait ces {4} et les livrait au {5}.", "l'hérésie", ["hérésie", "heresie"], [
     m(1, "dogme", [syn("doctrine"), assoc("Église")], { famille: ["dogmatique"] }),
@@ -286,7 +286,7 @@ export const LOT3_ENIGMES: Enigme[] = [
   ]),
   e("e-339", "Héraclès au marais", "Ce {1} aux têtes {2} renaissait à chaque {3} ; Héraclès dut {4} les plaies pour en venir à {5}.", "l'hydre", ["hydre", "l'hydre de Lerne", "hydre de Lerne"], [
     m(1, "monstre", [syn("créature"), inc("ton", "mon", "mon")], { famille: ["monstrueux", "montrer"] }),
-    m(2, "multiples", [syn("nombreuses"), assoc("choix")], { variantes: ["multiple"], famille: ["multiplier", "multitude"] }),
+    m(2, "multiples", [syn("nombreuses"), inc("Berlin", "mur", "mu", "mu")], { variantes: ["multiple"], famille: ["multiplier", "multitude"] }),
     m(3, "décapitation", [syn("décollation"), inc("cube", "dé", "dé")], { variantes: ["decapitation"], famille: ["capital", "cap", "chef", "capitaine"] }),
     m(4, "cautériser", [assoc("cicatriser"), syn("brûler"), inc("littoral", "côte", "cau", "cô")], { variantes: ["cauteriser"], famille: ["cautère"] }),
     m(5, "bout", [syn("extrémité"), inc("chèvre", "bouc", "bou", "bouc")], { famille: ["aboutir", "debout"] }),
@@ -314,7 +314,7 @@ export const LOT3_ENIGMES: Enigme[] = [
   ]),
   e("e-343", "Oasis trompeuse", "Sous la chaleur, l'air se met à {1} ; une {2} d'eau semble {3} au loin ; le voyageur court vers cette {4} {5}.", "le mirage", ["mirage", "un mirage"], [
     m(1, "trembler", [syn("vibrer"), inc("vingt-neuf", "trente", "trem", "tren")], { famille: ["tremblement", "trémolo"] }),
-    m(2, "nappe", [syn("étendue"), assoc("phréatique")], { famille: ["napperon"] }),
+    m(2, "nappe", [syn("étendue"), inc("Vésuve", "Naples", "nap", "nap")], { famille: ["napperon"] }),
     m(3, "miroiter", [syn("scintiller"), inc("ré", "mi", "mi")], { famille: ["miroir", "mirer"] }),
     m(4, "illusion", [syn("chimère"), inc("elle", "il", "il")], { famille: ["illusoire", "illusionniste"] }),
     m(5, "optique", [syn("visuelle"), assoc("lunettes"), inc("Garnier", "opéra", "op")], { variantes: ["optiques"], famille: ["opticien", "optométrie"] }),
@@ -356,7 +356,7 @@ export const LOT3_ENIGMES: Enigme[] = [
   ]),
   e("e-349", "Pensée brève", "Une {1} courte et frappante, qui condense une {2} : La Rochefoucauld en fit des {3} ; Chamfort y mettait de l'{4} et Cioran du {5}.", "l'aphorisme", ["aphorisme", "un aphorisme"], [
     m(1, "sentence", [syn("adage"), assoc("juge"), inc("chemin", "sentier", "sent")], { famille: ["sentir", "sentiment", "sens"] }),
-    m(2, "vérité", [contraire("mensonge"), assoc("puits")], { variantes: ["verite"], famille: ["vrai", "véridique"] }),
+    m(2, "vérité", [contraire("mensonge"), inc("Mars", "Vénus", "vé", "vé")], { variantes: ["verite"], famille: ["vrai", "véridique"] }),
     m(3, "maximes", [syn("préceptes"), inc("papa", "maman", "ma")], { variantes: ["maxime"], famille: ["maximum", "maximal"] }),
     m(4, "esprit", [syn("humour"), inc("ouest", "est", "es", "est")], { famille: ["spirituel"] }),
     m(5, "désespoir", [syn("détresse"), inc("cube", "dé", "dé")], { variantes: ["desespoir"], famille: ["espoir", "espérer", "espérance"] }),

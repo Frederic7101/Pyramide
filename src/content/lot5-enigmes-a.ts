@@ -62,7 +62,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
   e("e-507", "Mémoire de pierre", "Pris dans l'{1}, le squelette s'est {2} au fil des {3} ; le {4} le dégage au pinceau ; il témoigne d'une espèce {5}.", "le fossile", ["fossile", "un fossile", "les fossiles", "fossiles"], [
     m(1, "argile", [syn("glaise"), inc("septième", "art", "ar", "art")], { famille: ["argileux"] }),
     m(2, "pétrifié", [syn("figé"), inc("mémé", "pépé", "pé", "pé")], { variantes: ["petrifie", "pétrifiée", "pétrifier"], famille: ["pétrifier", "pétrification", "pierre"] }),
-    m(3, "ères", [syn("époques"), assoc("quaternaire")], { variantes: ["ère", "eres", "ere"] }),
+    m(3, "ères", [syn("époques"), inc("atmosphère", "air", "ères", "air")], { variantes: ["ère", "eres", "ere"] }),
     m(4, "paléontologue", [assoc("savant", "genre"), inc("maman", "papa", "pa")], { variantes: ["paleontologue"], famille: ["paléontologie"] }),
     m(5, "disparue", [syn("éteinte"), inc("neuf", "dix", "dis", "dix")], { variantes: ["disparu", "disparues", "disparus"], famille: ["disparaître", "disparition", "paraître", "apparaître"] }),
   ]),
@@ -70,7 +70,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(1, "neiges", [assoc("grêle", "voisin"), assoc("ski")], { variantes: ["neige"], famille: ["neiger", "enneigé"] }),
     m(2, "glisser", [syn("déraper"), assoc("toboggan")], { famille: ["glissade", "glissement", "glissière"] }),
     m(3, "crevasses", [syn("fissures"), assoc("piolet")], { variantes: ["crevasse"], famille: ["crever", "crevaison"] }),
-    m(4, "roches", [syn("pierres"), assoc("granit", "exemple")], { variantes: ["roche", "rochers", "rocher"], famille: ["rocheux", "rocaille"] }),
+    m(4, "roches", [syn("pierres"), inc("roll", "rock", "ro", "ro")], { variantes: ["roche", "rochers", "rocher"], famille: ["rocheux", "rocaille"] }),
     m(5, "fondre", [syn("dégeler"), inc("forme", "fond", "fon", "fond")], { famille: ["fonte", "fondu", "fondant", "fonderie"] }),
   ]),
   e("e-509", "Embouchure en éventail", "Le {1} se divise en {2} ; ses {3} y déposent des {4} ; celui du Nil a la forme d'un {5}.", "le delta", ["delta"], [
@@ -84,14 +84,14 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(1, "cubes", [assoc("Rubik", "marque"), assoc("glaçons")], { variantes: ["cube"], famille: ["cubique", "cubisme"] }),
     m(2, "verre", [syn("cristal"), inc("rouge", "vert", "ver")], { famille: ["verrerie", "verrier", "verrière"] }),
     m(3, "mortier", [syn("ciment"), inc("vie", "mort", "mort")]),
-    m(4, "motif", [syn("dessin"), assoc("tapisserie")], { famille: ["motiver", "motivation"] }),
+    m(4, "motif", [syn("dessin"), inc("vie", "mort", "mo", "mo")], { famille: ["motiver", "motivation"] }),
     m(5, "villas", [syn("demeures"), inc("mort", "vie", "vi", "vie")], { variantes: ["villa"], famille: ["village", "villégiature"] }),
   ]),
   e("e-511", "Assiégé", "Ceint de {1} et de {2} remplies d'eau, il se dresse autour de son {3} ; on entre sous la {4} par le pont-levis ; les archers tirent par les {5}.", "le château fort", ["château fort", "château-fort", "chateau fort", "le château-fort", "la forteresse", "forteresse"], [
     m(1, "remparts", [syn("fortifications"), assoc("Carcassonne")], { variantes: ["rempart"], famille: ["remparer"] }),
     m(2, "douves", [syn("fossés"), inc("aigre", "doux", "dou")], { variantes: ["douve"] }),
     m(3, "donjon", [assoc("tour", "genre"), inc("Quichotte", "Don", "don", "don")]),
-    m(4, "herse", [syn("grille"), assoc("labour")], { famille: ["herser"] }),
+    m(4, "herse", [syn("grille"), inc("atmosphère", "air", "her", "air")], { famille: ["herser"] }),
     m(5, "meurtrières", [syn("tueuses"), inc("vit", "meurt", "meur", "meur")], { variantes: ["meurtrière", "meurtrieres"], famille: ["meurtre", "meurtrier", "meurtrir"] }),
   ]),
   e("e-512", "Le rasoir national", "Pendant la {1}, le {2} attache le {3} à la planche ; le {4} s'abat ; la foule assiste au {5}.", "la guillotine", ["guillotine"], [
@@ -109,7 +109,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(5, "orbite", [syn("trajectoire"), inc("argent", "or", "or")], { famille: ["orbital", "orbe"] }),
   ]),
   e("e-514", "Le secret de maître Cornille", "Ses {1} tournent sous la brise ; la {2} broie le {3} ; on en tire la {4} ; Don Quichotte, lui, y voyait des {5}.", "le moulin à vent", ["moulin à vent", "moulin a vent", "le moulin", "moulin"], [
-    m(1, "ailes", [syn("voilure"), assoc("avion")], { variantes: ["aile"], famille: ["ailé", "aileron"] }),
+    m(1, "ailes", [syn("voilure"), inc("lui", "elle", "ailes", "elle")], { variantes: ["aile"], famille: ["ailé", "aileron"] }),
     m(2, "meule", [assoc("foin", "voisin"), inc("vache", "meuh", "meu", "meuh")], { famille: ["meulière", "meuler"] }),
     m(3, "blé", [assoc("céréale", "genre"), assoc("épi")], { variantes: ["ble", "blés"] }),
     m(4, "farine", [assoc("semoule", "voisin"), inc("mi", "fa", "fa")], { famille: ["fariner", "farineux", "enfariner"] }),

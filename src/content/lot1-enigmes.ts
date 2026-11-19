@@ -51,7 +51,7 @@ export const LOT1_ENIGMES: Enigme[] = [
     "le boulanger", ["boulanger", "un boulanger", "la boulangère", "boulangère"], [
     // jour : pas d'incitation évidente sur [ʒu] ; « nuit » est un contraire univoque.
     m(1, "jour", [assoc("aube", "voisin"), inc("nuit", "jour", "jour")], { famille: ["journée", "journal", "journalier", "ajourner", "séjour", "toujours", "bonjour", "aujourd'hui"] }),
-    m(2, "pâte", [assoc("Panzani", "marque", "mot", "4.1.3.f"), assoc("pizza")], { variantes: ["pate", "pâtes"], famille: ["pâtisserie", "pâtissier", "pâté", "empâter", "pâteux"] }),
+    m(2, "pâte", [assoc("Panzani", "marque"), inc("Noël", "Pâques", "pâ", "pâ")], { variantes: ["pate", "pâtes"], famille: ["pâtisserie", "pâtissier", "pâté", "empâter", "pâteux"] }),
     m(3, "baguette", [syn("flûte"), assoc("magique"), inc("haut", "bas", "ba")]),
     m(4, "four", [syn("fiasco"), inc("couteau", "fourchette", "four")], { famille: ["fourneau", "fournée", "fournil", "enfourner"] }),
     m(5, "monnaie", [syn("argent"), assoc("pièces"), inc("vivant", "mort", "mo")], { famille: ["monétaire", "monnayer", "monnayeur"] }),

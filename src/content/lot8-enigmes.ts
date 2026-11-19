@@ -45,7 +45,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
   moyen("e-578", "Patience au bord de l'eau", "Assis dans sa {1}, il accroche un {2} à l'{3} ; il lance sa {4} et guette le {5} qui s'enfonce.", "la pêche", ["pêche", "peche", "la peche"], [
     m(1, "barque", [syn("canot"), inc("bistrot", "bar", "bar")], { famille: ["embarquer", "barge"] }),
     m(2, "ver", [syn("asticot"), inc("rouge", "vert", "ver")], { famille: ["vermine", "vermisseau"] }),
-    m(3, "hameçon", [assoc("crochet", "genre")], { variantes: ["hamecon"] }),
+    m(3, "hameçon", [assoc("crochet", "genre"), inc("copain", "ami", "ham", "am")], { variantes: ["hamecon"] }),
     m(4, "ligne", [syn("trait"), inc("matelas", "lit", "li")], { famille: ["aligner", "souligner", "linéaire"] }),
     m(5, "bouchon", [syn("flotteur"), inc("chèvre", "bouc", "bou", "bouc")], { famille: ["boucher", "déboucher"] }),
   ]),
@@ -82,7 +82,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(2, "moulin", [syn("broyeur"), inc("dur", "mou", "mou")], { famille: ["moudre", "moulure", "meunier"] }),
     m(3, "poudre", [syn("poussière"), assoc("canon")], { famille: ["poudrer", "poudrier", "saupoudrer"] }),
     m(4, "tasse", [assoc("soucoupe", "paire"), assoc("thé")], { famille: ["tassée"] }),
-    m(5, "odeur", [syn("senteur"), assoc("sainteté")], { variantes: ["odeurs"], famille: ["odorat", "odorant"] }),
+    m(5, "odeur", [syn("senteur"), inc("fémur", "os", "o", "o")], { variantes: ["odeurs"], famille: ["odorat", "odorant"] }),
   ]),
   moyen("e-584", "Le jardin sous verre", "Sous les {1} vitrés, la {2} reste douce ; on y protège les {3} fragiles et les {4} exotiques ; une bonne {5} évite la moisissure.", "la serre", ["serre", "une serre"], [
     m(1, "châssis", [syn("cadres")], { variantes: ["chassis"] }),
@@ -149,13 +149,13 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
   ]),
   moyen("e-593", "Gueules noires", "Il descend au fond du {1} ; sa {2} éclaire la {3} ; il abat le {4} au pic et redoute le {5}.", "le mineur", ["mineur", "la mine", "mine"], [
     m(1, "puits", [assoc("seau", "voisin"), assoc("pétrole")]),
-    m(2, "lampe", [syn("lanterne"), assoc("Aladin")], { famille: ["lampadaire", "lampion"] }),
+    m(2, "lampe", [syn("lanterne"), inc("rapide", "lent", "lam", "lent")], { famille: ["lampadaire", "lampion"] }),
     m(3, "galerie", [syn("souterrain"), inc("courtois", "galant", "gal")], { famille: ["galeriste"] }),
     m(4, "charbon", [syn("houille"), inc("tank", "char", "char")], { famille: ["charbonnier", "charbonnage"] }),
     m(5, "grisou", [assoc("méthane", "genre"), assoc("coup")]),
   ]),
   moyen("e-594", "L'atelier sous les combles", "Devant son {1}, il mélange ses {2} ; il trempe son {3} et peint un {4} ; enfin il appose sa {5}.", "le peintre", ["peintre", "la peinture", "peinture"], [
-    m(1, "chevalet", [syn("tréteau"), assoc("toile")]),
+    m(1, "chevalet", [syn("tréteau"), inc("perruque", "cheveux", "chev", "chev")]),
     m(2, "pigments", [syn("colorants"), inc("mieux", "pis", "pi", "pis")], { variantes: ["pigment"], famille: ["pigmenter", "pigmentation"] }),
     m(3, "pinceau", [syn("brosse"), inc("vin", "pain", "pin", "pain")], { variantes: ["pinceaux"] }),
     m(4, "portrait", [syn("effigie"), inc("cochon", "porc", "por")], { famille: ["portraitiste", "autoportrait"] }),
@@ -185,7 +185,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
   moyen("e-598", "Le travail du bois", "Dans son {1}, il découpe les planches à la {2} ; il les assemble avec des {3} et de la {4} ; il passe enfin une couche de {5}.", "le menuisier", ["menuisier", "l'ébéniste", "ébéniste", "la menuiserie"], [
     m(1, "atelier", [syn("échoppe"), inc("arobase", "at", "at")]),
     m(2, "scie", [assoc("égoïne", "exemple"), inc("la", "sci", "si")], { famille: ["scier", "scierie", "sciure"] }),
-    m(3, "chevilles", [assoc("poignets", "paire"), assoc("ouvrière")], { variantes: ["cheville"] }),
+    m(3, "chevilles", [assoc("poignets", "paire"), inc("perruque", "cheveux", "chev", "chev")], { variantes: ["cheville"] }),
     m(4, "colle", [syn("glu"), inc("poule", "coq", "co", "coq")], { famille: ["coller", "décoller", "collage"] }),
     m(5, "vernis", [syn("laque"), inc("rouge", "vert", "ver")], { famille: ["vernir", "vernissage"] }),
   ]),
@@ -201,7 +201,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(2, "quilles", [assoc("bowling", "voisin"), assoc("navire")], { variantes: ["quille"] }),
     m(3, "équilibre", [syn("aplomb"), inc("cheval", "équidé", "équi", "équi")], { variantes: ["equilibre"], famille: ["équilibrer", "équilibriste", "déséquilibre"] }),
     m(4, "assiette", [syn("plat"), assoc("anglaise")]),
-    m(5, "ovation", [syn("acclamation"), assoc("debout")], { famille: ["ovationner"] }),
+    m(5, "ovation", [syn("acclamation"), inc("fémur", "os", "o", "o")], { famille: ["ovationner"] }),
   ]),
 ];
 
@@ -224,7 +224,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
     m(1, "raison", [syn("logique"), inc("tort", "raison", "raison")], { famille: ["raisonner", "raisonnable", "déraison"] }),
     m(2, "passion", [syn("ardeur"), inc("maman", "papa", "pa")], { famille: ["passionner", "passionnel", "passionné"] }),
     m(3, "nature", [syn("environnement"), assoc("morte")], { famille: ["naturel", "naturaliste", "naturisme"] }),
-    m(4, "amour", [syn("tendresse"), assoc("Cupidon")], { famille: ["amoureux", "amourette", "amant"] }),
+    m(4, "amour", [syn("tendresse"), inc("copain", "ami", "am", "am")], { famille: ["amoureux", "amourette", "amant"] }),
     m(5, "mélancolie", [syn("spleen"), inc("tes", "mes", "mé")], { variantes: ["melancolie"], famille: ["mélancolique"] }),
   ]),
   difficile("e-454", "André Breton et ses amis", "Il plonge dans l'{1}, pratique l'écriture {2}, s'inspire du {3}, se fie au {4} et cultive l'{5} noir. Quel est ce mouvement ?", "le surréalisme", ["surréalisme", "surrealisme", "les surréalistes", "surréaliste"], [
@@ -284,10 +284,10 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
     m(5, "consommateurs", [syn("clients"), inc("pour", "contre", "con")], { variantes: ["consommateur"], famille: ["consommer", "consommation"] }),
   ]),
   difficile("e-462", "De l'origine des espèces", "Par la {1} naturelle, seuls les {2} les plus {3} survivent ; les {4} s'accumulent, et l'homme partage un ancêtre avec le {5}. Quelle est cette théorie ?", "l'évolution", ["évolution", "evolution", "l'évolutionnisme", "évolutionnisme", "le darwinisme", "darwinisme"], [
-    m(1, "sélection", [syn("tri"), assoc("équipe")], { variantes: ["selection"], famille: ["sélectionner", "sélectif"] }),
+    m(1, "sélection", [syn("tri"), inc("Dion", "Céline", "sél", "cél")], { variantes: ["selection"], famille: ["sélectionner", "sélectif"] }),
     m(2, "individus", [syn("spécimens"), inc("extérieur", "intérieur", "in", "in")], { variantes: ["individu"], famille: ["individuel", "individualisme"] }),
     m(3, "aptes", [syn("capables"), assoc("service")], { variantes: ["apte"], famille: ["aptitude", "inapte"] }),
-    m(4, "mutations", [syn("transformations"), assoc("génétiques")], { variantes: ["mutation"], famille: ["muter", "mutant"] }),
+    m(4, "mutations", [syn("transformations"), inc("Berlin", "mur", "mu", "mu")], { variantes: ["mutation"], famille: ["muter", "mutant"] }),
     m(5, "singe", [assoc("primate", "genre"), inc("quatre", "cinq", "sin", "cinq")], { famille: ["singer", "singerie"] }),
   ]),
   difficile("e-463", "Le vin, la bière et le pain", "Des {1} transforment le {2} en {3} et en {4} carbonique ; ainsi le jus de {5} devient vin. Quel est ce processus ?", "la fermentation", ["fermentation"], [
@@ -329,7 +329,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
     m(1, "ascenseur", [syn("élévateur"), inc("frère", "sœur", "seur", "sœur", "fin")], { famille: ["ascension", "ascendant"] }),
     m(2, "panique", [syn("affolement"), inc("maman", "papa", "pa")], { famille: ["paniquer"] }),
     m(3, "cœur", [syn("palpitant"), assoc("artichaut")], { variantes: ["coeur"], famille: ["cardiaque"] }),
-    m(4, "isolement", [syn("réclusion"), assoc("cellule")], { famille: ["isoler", "isolé", "isolant"] }),
+    m(4, "isolement", [syn("réclusion"), inc("Tristan", "Isolde", "isol", "isol")], { famille: ["isoler", "isolé", "isolant"] }),
     m(5, "étroits", [syn("exigus"), inc("hiver", "été", "ét", "ét")], { variantes: ["étroit", "etroits", "étroites"], famille: ["étroitesse", "rétrécir"] }),
   ]),
   difficile("e-469", "Mère Teresa", "Elle fait le {1} de soi, se met au {2} des autres, accepte les {3} sans se {4} ; sa {5} force l'admiration. Quelle est cette vertu ?", "l'abnégation", ["abnégation", "abnegation", "le dévouement", "dévouement"], [
@@ -365,7 +365,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
     m(2, "envie", [syn("désir"), inc("bissextile", "an", "en", "an")], { famille: ["envier", "envieux"] }),
     m(3, "indifférent", [syn("insensible"), inc("extérieur", "intérieur", "in", "in")], { variantes: ["indifferent"], famille: ["différence", "indifférence", "différent"] }),
     m(4, "intérêt", [syn("attrait"), inc("extérieur", "intérieur", "int", "int")], { variantes: ["interet"], famille: ["intéresser", "intéressant"] }),
-    m(5, "amorphe", [syn("avachi"), assoc("cristal")]),
+    m(5, "amorphe", [syn("avachi"), inc("copain", "ami", "am", "am")]),
   ]),
   difficile("e-474", "La peur de l'autre", "Il se méfie de l'{1}, rejette les {2}, veut fermer les {3} ; nourri de {4}, il prône le {5} sur soi. Quelle est cette attitude ?", "la xénophobie", ["xénophobie", "xenophobie", "le xénophobe", "xénophobe"], [
     m(1, "étranger", [syn("inconnu"), inc("hiver", "été", "ét", "ét")], { variantes: ["etranger"], famille: ["étrange", "étrangeté"] }),

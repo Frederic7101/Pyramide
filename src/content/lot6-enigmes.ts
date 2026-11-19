@@ -62,7 +62,7 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(5, "force", [syn("contrainte"), inc("faible", "fort", "for")], { famille: ["forcer", "fort", "effort", "renforcer"] }),
   ]),
   e("e-357", "Peindre en plein air", "Monet peignait sur le {1}, en plein air ; il saisissait la {2} changeante d'une {3} rapide ; la critique moqua ces simples {4} ; Renoir et Pissarro furent ses {5}.", "l'impressionnisme", ["impressionnisme", "les impressionnistes", "impressionniste"], [
-    m(1, "motif", [syn("sujet"), assoc("tapisserie")], { famille: ["motiver", "motivation"] }),
+    m(1, "motif", [syn("sujet"), inc("vie", "mort", "mo", "mo")], { famille: ["motiver", "motivation"] }),
     m(2, "lumière", [syn("clarté"), inc("soleil", "lune", "lu")], { variantes: ["lumiere"], famille: ["lumineux", "luminosité", "illuminer", "lueur"] }),
     m(3, "touche", [syn("bouton"), inc("rien", "tout", "tou")], { famille: ["toucher", "touchant"] }),
     m(4, "esquisses", [syn("ébauches"), inc("ouest", "est", "es")], { variantes: ["esquisse"], famille: ["esquisser"] }),
@@ -87,7 +87,7 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(2, "droit", [syn("prérogative"), precise(contraire("devoir"), "prérogative amène aussi privilège ; devoir appelle son pendant, droit")], { famille: ["droiture", "adroit", "direct"] }),
     m(3, "contrôle", [syn("vérification"), inc("pour", "contre", "con")], { variantes: ["controle"], famille: ["contrôler", "contrôleur", "rôle"] }),
     m(4, "lettre", [syn("missive")], { famille: ["lettré", "littéraire", "littéral", "illettré"] }),
-    m(5, "opposant", [syn("adversaire"), assoc("régime")], { famille: ["opposer", "opposition", "poser"] }),
+    m(5, "opposant", [syn("adversaire"), inc("fémur", "os", "o", "o")], { famille: ["opposer", "opposition", "poser"] }),
   ]),
   e("e-361", "Ésope reste ici et se repose", "Le mot {1} se lit dans les deux {2} : on peut le {3} de droite à gauche ; « kayak » en est un autre {4}, d'une parfaite {5}.", "le palindrome", ["palindrome", "un palindrome"], [
     m(1, "radar", [assoc("sonar", "voisin"), inc("surmulot", "rat", "ra", "rat")], { famille: ["radariste"] }),
@@ -105,7 +105,7 @@ export const LOT6_ENIGMES: Enigme[] = [
   ]),
   e("e-363", "Plouf, vroum, miaou", "« Tic-tac » cherche à {1} le bruit de l'horloge ; ce mot {2} est comme un {3} des choses ; la bande {4} en raffole, jusque dans ses {5}.", "l'onomatopée", ["onomatopée", "onomatopee", "une onomatopée"], [
     m(1, "imiter", [syn("copier"), assoc("singe")], { variantes: ["imite"], famille: ["imitation", "imitateur", "inimitable"] }),
-    m(2, "sonore", [syn("acoustique"), assoc("onde")], { famille: ["son", "sonner", "sonorité", "résonner"] }),
+    m(2, "sonore", [syn("acoustique"), inc("fa", "sol", "so", "so")], { famille: ["son", "sonner", "sonorité", "résonner"] }),
     m(3, "écho", [syn("résonance"), inc("Umberto", "Eco", "éc", "éco")], { variantes: ["echo"], famille: ["échographie"] }),
     m(4, "dessinée", [syn("illustrée"), inc("cube", "dé", "dé")], { variantes: ["dessiné", "dessinee"], famille: ["dessin", "dessiner", "dessinateur"] }),
     m(5, "phylactères", [syn("bulles"), inc("fille", "fils", "phy", "fi")], { variantes: ["phylactère", "phylacteres"] }),
@@ -171,7 +171,7 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(2, "voix", [assoc("soprano", "exemple"), assoc("chorale")], { famille: ["vocal", "vocaliser", "voyelle"] }),
     m(3, "imitation", [syn("reproduction"), assoc("pastiche")], { famille: ["imiter", "imitateur", "inimitable"] }),
     m(4, "contrepoint", [assoc("polyphonie", "voisin"), inc("pour", "contre", "contre")], { famille: ["point", "pointer", "contre", "ponctuer"] }),
-    m(5, "maître", [syn("virtuose"), precise(contraire("élève"), "virtuose amène aussi soliste, prodige ; élève appelle son pendant, maître")], { variantes: ["maitre"], famille: ["maîtrise", "maîtresse", "maîtriser"] }),
+    m(5, "maître", [syn("virtuose"), inc("avril", "mai", "maî", "mai")], { variantes: ["maitre"], famille: ["maîtrise", "maîtresse", "maîtriser"] }),
   ]),
   e("e-373", "La reine de Carie", "Artémise, {1} inconsolable, fit bâtir pour son époux un tombeau {2} ; orné de {3} et de frises, il abritait ses {4} ; il compte parmi les sept {5} du monde.", "le mausolée", ["mausolée", "mausolee"], [
     m(1, "veuve", [syn("douairière"), assoc("Clicquot")], { famille: ["veuf", "veuvage"] }),

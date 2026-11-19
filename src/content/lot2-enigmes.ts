@@ -84,7 +84,7 @@ export const LOT2_ENIGMES: Enigme[] = [
       { rang: 1, reponse: "baguette", mise: 2,
         briques: [syn("bâton"), inc("anneau", "bague", "bag", "bague")] },
       { rang: 2, reponse: "musiciens", variantes: ["musicien"], mise: 2, famille: ["musique", "musical", "musicologie", "muse"],
-        briques: [syn("instrumentistes"), assoc("solfège")] },
+        briques: [syn("instrumentistes"), inc("Berlin", "mur", "mu", "mu")] },
       { rang: 3, reponse: "violons", variantes: ["violon"], mise: 2, famille: ["violoniste", "violoncelle", "viole"],
         briques: [assoc("altos", "voisin"), assoc("Ingres")] },
       { rang: 4, reponse: "cuivres", variantes: ["cuivre"], mise: 2, famille: ["cuivré"],

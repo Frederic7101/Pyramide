@@ -94,7 +94,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
     m(5, "courant", [syn("flux"), inc("nuque", "cou", "cou")], { famille: ["courir", "courante", "coureur"] }),
   ]),
   moyen("e-560", "Pâte molle, croûte fleurie", "Le {1} tourne grâce à la {2} ; on égoutte le {3} dans des moules ; le {4} fait son œuvre dans la {5} fraîche.", "le fromage", ["fromage", "un fromage"], [
-    m(1, "lait", [assoc("vache", "voisin"), assoc("biberon")], { famille: ["laitier", "laitage", "allaiter", "lacté"] }),
+    m(1, "lait", [assoc("vache", "voisin"), inc("beau", "laid", "lai", "laid")], { famille: ["laitier", "laitage", "allaiter", "lacté"] }),
     m(2, "présure", [assoc("enzyme", "genre"), inc("champs", "prés", "pré")], { variantes: ["presure"] }),
     m(3, "caillé", [syn("coagulé"), inc("perdrix", "caille", "cail", "caille")], { variantes: ["caille"], famille: ["cailler", "caillot"] }),
     m(4, "temps", [syn("durée"), inc("oncle", "tante", "temps", "tante")], { famille: ["temporel", "temporaire"] }),
@@ -103,7 +103,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
   moyen("e-561", "Septembre en Bourgogne", "On coupe les {1} au {2}, on les jette dans la {3} ; au {4}, le jus coule, puis il fermente en {5}.", "la vendange", ["vendange", "vendanges", "les vendanges"], [
     m(1, "grappes", [assoc("raisin", "voisin"), inc("foie", "gras", "gra", "gras")], { variantes: ["grappe"], famille: ["grappiller", "grappin"] }),
     m(2, "sécateur", [syn("cisailles"), inc("mes", "ses", "sé", "ses")], { variantes: ["secateur"] }),
-    m(3, "hotte", [assoc("cheminée", "voisin"), assoc("Noël")]),
+    m(3, "hotte", [assoc("cheminée", "voisin"), inc("fémur", "os", "ho", "o")]),
     m(4, "pressoir", [assoc("cidre"), inc("loin", "près", "pres", "près")], { famille: ["presser", "presse", "pression"] }),
     m(5, "cuve", [syn("citerne"), assoc("fioul")], { famille: ["cuvée", "cuvette", "cuver"] }),
   ]),
@@ -130,15 +130,15 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
   ]),
   moyen("e-565", "La fête foraine", "Sur le {1} qui tourne, les {2} de bois montent et descendent ; la {3} joue ; l'enfant tente d'attraper le {4} pour gagner un {5} gratuit.", "le carrousel", ["carrousel", "le manège", "manège", "manege"], [
     m(1, "plateau", [syn("estrade"), inc("assiette", "plat", "pla", "plat")], { famille: ["plat", "plateaux"] }),
-    m(2, "chevaux", [syn("montures"), assoc("vapeur")], { variantes: ["cheval"], famille: ["chevalin", "chevalier", "chevaucher"] }),
-    m(3, "musique", [syn("mélodie"), assoc("solfège")], { famille: ["musical", "musicien"] }),
+    m(2, "chevaux", [syn("montures"), inc("perruque", "cheveux", "chev", "chev")], { variantes: ["cheval"], famille: ["chevalin", "chevalier", "chevaucher"] }),
+    m(3, "musique", [syn("mélodie"), inc("Berlin", "mur", "mu", "mu")], { famille: ["musical", "musicien"] }),
     m(4, "pompon", [assoc("bonnet"), assoc("marin")], { famille: ["pomponner"] }),
     m(5, "tour", [syn("rotation"), inc("Eiffel", "tour", "tour")], { famille: ["tourner", "tournée", "tourelle"] }),
   ]),
   moyen("e-566", "Grasse", "Dans un {1} de cristal, une {2} de rose ; ses {3} de tête s'envolent ; un {4} l'a composé ; il laisse un {5} derrière lui.", "le parfum", ["parfum", "un parfum"], [
     m(1, "flacon", [syn("fiole"), inc("Wallon", "Flamand", "fla", "fla")], { famille: ["flasque"] }),
     m(2, "essence", [syn("carburant"), assoc("pompe")], { famille: ["essentiel", "essentiellement"] }),
-    m(3, "notes", [assoc("partition"), assoc("bulletin")], { variantes: ["note"], famille: ["noter", "notation"] }),
+    m(3, "notes", [assoc("partition", "voisin"), inc("sud", "nord", "no", "no")], { variantes: ["note"], famille: ["noter", "notation"] }),
     m(4, "nez", [assoc("bouche", "voisin"), assoc("Pinocchio")], { famille: ["nasal", "naseau"] }),
     m(5, "sillage", [syn("trace"), inc("la", "si", "si")], { famille: ["sillon", "sillonner"] }),
   ]),
@@ -233,7 +233,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(1, "mauvais", [contraire("bon"), assoc("garçon")], { famille: ["mal", "mauvaise"] }),
     m(2, "moins", [assoc("soustraction"), contraire("davantage")], { famille: ["moindre", "minus"] }),
     m(3, "plus", [contraire("moins"), assoc("addition")], { famille: ["plusieurs", "surplus"] }),
-    m(4, "modestie", [syn("humilité"), contraire("vanité")], { famille: ["modeste", "modestement", "mode"] }),
+    m(4, "modestie", [syn("humilité"), inc("vie", "mort", "mo", "mo")], { famille: ["modeste", "modestement", "mode"] }),
     m(5, "pudeur", [syn("retenue"), inc("voulu", "pu", "pu")], { famille: ["pudique", "pudibond", "impudeur"] }),
   ]),
   difficile("e-380", "Pour qui sont ces serpents", "Chez Racine, les {1} {2} reviennent sans cesse : cette {3} de {4} produit une {5} imitative. Quelle est cette figure ?", "l'allitération", ["allitération", "alliteration"], [
@@ -307,7 +307,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(5, "tisane", [syn("infusion"), inc("tac", "tic", "ti", "tic")], { famille: ["tisanière"] }),
   ]),
   difficile("e-390", "Les voyelles de Rimbaud", "Pour certains, chaque {1} a sa {2} : le A est noir, le E blanc ; les {3} se mêlent, on {4} les notes et l'on goûte les {5}. Quel est ce phénomène ?", "la synesthésie", ["synesthésie", "synesthesie"], [
-    m(1, "lettre", [syn("missive"), assoc("alphabet")], { variantes: ["lettres"], famille: ["lettré", "illettré", "littéral"] }),
+    m(1, "lettre", [syn("missive"), inc("beau", "laid", "le", "lai")], { variantes: ["lettres"], famille: ["lettré", "illettré", "littéral"] }),
     m(2, "couleur", [syn("teinte"), inc("nuque", "cou", "cou")], { famille: ["coloré", "colorier", "coloris", "décolorer"] }),
     m(3, "sensations", [syn("impressions"), inc("hémoglobine", "sang", "sen", "sang")], { variantes: ["sensation"], famille: ["sens", "sensible", "sensoriel", "sentir"] }),
     m(4, "voit", [syn("aperçoit"), assoc("aveugle")], { famille: ["voir", "vision", "visible", "vue"] }),
@@ -338,7 +338,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(1, "membrane", [syn("pellicule"), assoc("tympan")], { famille: ["membraneux"] }),
     m(2, "eau", [syn("flotte"), inc("bas", "haut", "eau", "au")], { famille: ["aquatique", "aqueux"] }),
     m(3, "concentration", [syn("attention"), inc("pour", "contre", "con")], { famille: ["concentrer", "centre", "concentré"] }),
-    m(4, "cellules", [assoc("prison", "voisin"), assoc("souches")], { variantes: ["cellule"], famille: ["cellulaire", "cellulite"] }),
+    m(4, "cellules", [assoc("prison", "voisin"), inc("Dion", "Céline", "cel", "cel")], { variantes: ["cellule"], famille: ["cellulaire", "cellulite"] }),
     m(5, "équilibre", [syn("stabilité"), inc("cheval", "équidé", "équi", "équi")], { variantes: ["equilibre"], famille: ["équilibrer", "équilibriste", "déséquilibre"] }),
   ]),
   difficile("e-395", "La pomme de Newton", "Une {1} universelle : deux corps s'attirent selon leur {2} ; elle maintient la Lune sur son {3} et explique la {4} des corps ; Einstein y vit une courbure de l'{5}. Quelle est cette force ?", "la gravitation", ["gravitation", "la gravité", "gravité", "gravite"], [

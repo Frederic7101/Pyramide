@@ -44,7 +44,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
     m(2, "trépigner", [syn("piétiner"), assoc("enfant"), inc("décès", "trépas", "trép")], { variantes: ["trepigner"], famille: ["trépignement"] }),
     m(3, "écarlate", [syn("cramoisi"), inc("embardée", "écart", "écar")], { variantes: ["ecarlate"] }),
     m(4, "jurons", [syn("grossièretés"), inc("Roméo", "Juliette", "ju", "ju")], { variantes: ["juron"], famille: ["jurer", "juré"] }),
-    m(5, "calmer", [syn("apaiser"), assoc("nerfs")], { famille: ["calme", "calmant"] }),
+    m(5, "calmer", [syn("apaiser"), inc("Abel", "Caïn", "ca", "ca")], { famille: ["calme", "calmant"] }),
   ]),
   e("e-530", "Un plat qui se mange froid", "Trahi, il ne pardonne pas l'{1} ; son {2} grandit au château d'If ; Monte-Cristo prépare ses {3} avec une froideur {4} : le {5} des traîtres sera exemplaire.", "la vengeance", ["vengeance", "la revanche"], [
     m(1, "affront", [syn("outrage"), assoc("laver")], { famille: ["front", "affronter"] }),
@@ -63,7 +63,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
   e("e-532", "Les bras croisés", "L'{1} est son seul horizon : une {2} à midi dans un {3}, {4} le soir sur les boulevards ; l'Église y voit un {5} capital.", "la paresse", ["paresse", "le paresseux"], [
     m(1, "oisiveté", [syn("désœuvrement"), inc("jars", "oie", "oi", "oie")], { variantes: ["oisivete"], famille: ["oisif"] }),
     m(2, "sieste", [syn("roupillon"), assoc("après-midi")]),
-    m(3, "hamac", [assoc("transat", "voisin"), assoc("suspendu")]),
+    m(3, "hamac", [assoc("transat", "voisin"), inc("copain", "ami", "ham", "am")]),
     m(4, "flâner", [syn("musarder"), assoc("badaud")], { variantes: ["flaner"], famille: ["flâneur", "flânerie"] }),
     m(5, "péché", [syn("faute"), inc("mémé", "pépé", "pé", "pé")], { variantes: ["peche"], famille: ["pécher", "pécheur"] }),
   ]),
@@ -76,7 +76,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
   ]),
   e("e-534", "Un dimanche à l'école", "Les {1} ont fait campagne ; le citoyen passe par l'{2}, glisse son {3} dans l'urne ; le soir vient le {4}, puis on commente l'{5}.", "l'élection", ["élection", "election", "le scrutin", "le vote"], [
     m(1, "candidats", [syn("prétendants"), inc("tente", "camp", "can", "camp")], { variantes: ["candidat"], famille: ["candidature"] }),
-    m(2, "isoloir", [syn("cabine"), assoc("rideau"), assoc("urne")], { famille: ["isoler", "isolé", "isolement"] }),
+    m(2, "isoloir", [syn("cabine"), inc("Tristan", "Isolde", "isol", "isol")], { famille: ["isoler", "isolé", "isolement"] }),
     m(3, "bulletin", [assoc("urne", "paire"), inc("avala", "bu", "bu")], { famille: ["bulle"] }),
     m(4, "dépouillement", [syn("décompte"), inc("cube", "dé", "dé")], { variantes: ["depouillement"], famille: ["dépouiller", "dépouille"] }),
     m(5, "abstention", [contraire("participation"), assoc("boycott")], { famille: ["abstenir", "abstentionniste"] }),
@@ -118,9 +118,9 @@ export const LOT5B_ENIGMES: Enigme[] = [
   ]),
   e("e-540", "Gardien du trésor", "Tapi dans sa {1}, il déploie ses {2} et crache des {3} ; seul un {4} pourra le {5}.", "le dragon", ["dragon"], [
     m(1, "caverne", [syn("grotte"), inc("Abel", "Caïn", "ca", "ca")], { famille: ["cave", "caveau"] }),
-    m(2, "ailes", [assoc("élytres", "exemple"), assoc("moulin")], { variantes: ["aile"], famille: ["ailé", "aileron"] }),
+    m(2, "ailes", [assoc("élytres", "exemple"), inc("lui", "elle", "ailes", "elle")], { variantes: ["aile"], famille: ["ailé", "aileron"] }),
     m(3, "flammes", [assoc("feu", "voisin"), inc("Wallon", "Flamand", "fla", "fla")], { variantes: ["flamme"], famille: ["flamber", "flambeau", "enflammer"] }),
-    m(4, "chevalier", [syn("paladin"), assoc("Arthur")], { famille: ["cheval", "chevalerie", "chevaleresque"] }),
+    m(4, "chevalier", [syn("paladin"), inc("perruque", "cheveux", "chev", "chev")], { famille: ["cheval", "chevalerie", "chevaleresque"] }),
     m(5, "terrasser", [syn("abattre"), assoc("lance"), inc("ciel", "terre", "ter")], { famille: ["terre", "terrasse", "terrain"] }),
   ]),
   e("e-541", "Le comte des Carpates", "Il plante ses {1} dans les cous, dort le jour dans un {2}, fuit l'{3} et redoute l'{4} ; un {5} dans le cœur l'achève.", "le vampire", ["vampire"], [
@@ -133,16 +133,16 @@ export const LOT5B_ENIGMES: Enigme[] = [
   e("e-542", "La dame de Cluny", "Sur la {1}, elle incarne la {2} ; seule une {3} peut l'apprivoiser ; ce cheval {4} à une seule défense est un animal {5}.", "la licorne", ["licorne"], [
     m(1, "tapisserie", [syn("tenture"), inc("ma", "ta", "ta")], { famille: ["tapis", "tapissier", "tapisser"] }),
     m(2, "pureté", [syn("virginité")], { variantes: ["purete"], famille: ["pur", "purifier", "purification"] }),
-    m(3, "vierge", [syn("pucelle"), assoc("Marie")], { famille: ["virginité", "virginal"] }),
+    m(3, "vierge", [syn("pucelle"), inc("Autriche", "Vienne", "vier", "vien")], { famille: ["virginité", "virginal"] }),
     m(4, "blanc", [syn("immaculé"), inc("noir", "blanc", "blanc")], { variantes: ["blanche"], famille: ["blancheur", "blanchir"] }),
     m(5, "fabuleux", [syn("mythique"), inc("mi", "fa", "fa")], { famille: ["fable", "fabuliste"] }),
   ]),
   e("e-543", "Piqûre fatale", "Sa roue tourne et le {1} se garnit de {2} ; le pied presse la {3} ; la {4} y passe ses veillées ; la Belle s'y pique et tombe dans un long {5}.", "le rouet", ["rouet"], [
     m(1, "fuseau", [assoc("bobine", "voisin"), inc("Ariane", "fusée", "fuse", "fusée")]),
-    m(2, "laine", [syn("toison"), assoc("pelote")], { famille: ["lainage", "laineux"] }),
+    m(2, "laine", [syn("toison"), inc("beau", "laid", "lai", "laid")], { famille: ["lainage", "laineux"] }),
     m(3, "pédale", [assoc("embrayage", "voisin"), inc("mémé", "pépé", "pé", "pé")], { variantes: ["pedale"], famille: ["pédaler", "pédalier", "pédestre"] }),
     m(4, "fileuse", [syn("tisserande"), inc("fille", "fils", "fi")], { famille: ["filer", "fil", "filature"] }),
-    m(5, "sommeil", [syn("léthargie"), assoc("Morphée")], { famille: ["sommeiller", "somme", "somnoler", "somnifère"] }),
+    m(5, "sommeil", [syn("léthargie"), inc("fa", "sol", "so", "so")], { famille: ["sommeiller", "somme", "somnoler", "somnifère"] }),
   ]),
   e("e-544", "La voix de son maître", "Un grand {1} de cuivre, une {2} à tourner, une {3} qui court sur le {4} ; le son grésille quand il est {5}.", "le gramophone", ["gramophone", "le phonographe", "phonographe"], [
     m(1, "pavillon", [syn("drapeau"), inc("maman", "papa", "pa")]),
@@ -187,7 +187,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
     m(5, "fraude", [syn("tricherie"), assoc("électorale")], { famille: ["frauder", "fraudeur", "frauduleux"] }),
   ]),
   e("e-550", "L'œil de la vigie", "Ses {1} rapprochent le {2} ; le capitaine y guette le {3} qui pointe à l'{4} ; il faut la {5} avant de la porter à son œil.", "la longue-vue", ["longue-vue", "longue vue", "la lunette", "lunette", "la lunette d'approche"], [
-    m(1, "lentilles", [syn("verres"), assoc("saucisse")], { variantes: ["lentille"] }),
+    m(1, "lentilles", [syn("verres"), inc("rapide", "lent", "len", "lent")], { variantes: ["lentille"] }),
     m(2, "lointain", [syn("distant"), assoc("passé")], { famille: ["loin", "éloigner"] }),
     m(3, "corsaire", [syn("flibustier"), inc("âme", "corps", "cor")]),
     m(4, "horizon", [syn("perspective"), assoc("marin"), inc("argent", "or", "hor", "or")], { famille: ["horizontal"] }),
