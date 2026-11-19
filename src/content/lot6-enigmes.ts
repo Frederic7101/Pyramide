@@ -161,7 +161,7 @@ export const LOT6_ENIGMES: Enigme[] = [
   ]),
   e("e-371", "L'astre chevelu", "Son {1} de glace décrit une longue {2} ; près du Soleil se déploie sa {3} ; jadis, chaque {4} passait pour un {5}.", "la comète", ["comète", "comete"], [
     m(1, "noyau", [syn("cœur"), inc("coco", "noix", "noy", "noix")], { famille: ["noyauter", "noix"] }),
-    m(2, "ellipse", [syn("ovale"), inc("buisson", "haie", "é", "haie")], { famille: ["elliptique"] }),
+    m(2, "ellipse", [syn("ovale"), inc("ou", "et", "é", "et")], { famille: ["elliptique"] }),
     m(3, "queue", [syn("traîne"), assoc("billard")], { famille: ["queuter"] }),
     m(4, "apparition", [syn("manifestation"), inc("hèche", "appât", "app", "appât")], { famille: ["apparaître", "paraître", "apparent", "disparition"] }),
     m(5, "présage", [syn("augure"), inc("champs", "prés", "pré")], { variantes: ["presage"], famille: ["présager", "sage"] }),

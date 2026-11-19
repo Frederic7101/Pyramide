@@ -51,7 +51,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
   ]),
   moyen("e-579", "Le temps au mur du salon", "Le {1} oscille ; les {2} tournent sur le {3} ; chaque heure, la {4} sonne et le {5} sort de sa cachette.", "l'horloge", ["horloge", "une horloge", "la pendule", "pendule"], [
     m(1, "balancier", [assoc("funambule", "exemple"), inc("haut", "bas", "ba")], { famille: ["balancer", "balance"] }),
-    m(2, "aiguilles", [assoc("couture", "voisin"), inc("buisson", "haie", "ai", "haie")], { variantes: ["aiguille"], famille: ["aiguiller", "aiguillon", "aiguillage"] }),
+    m(2, "aiguilles", [assoc("couture", "voisin"), inc("ou", "et", "ai", "et")], { variantes: ["aiguille"], famille: ["aiguiller", "aiguillon", "aiguillage"] }),
     m(3, "cadran", [assoc("solaire", "paire"), inc("Abel", "Caïn", "ca", "ca")], { famille: ["encadrer"] }),
     m(4, "cloche", [syn("carillon"), inc("Soissons", "Clovis", "clo", "clo")], { famille: ["clocher", "clochette"] }),
     m(5, "coucou", [syn("salut"), inc("nuque", "cou", "cou")]),
@@ -307,7 +307,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
   difficile("e-465", "La pierre de Magnésie", "L'{1} attire le {2} ; l'{3} de la boussole pointe vers le {4} ; la Terre a deux {5}. Quel est ce phénomène ?", "le magnétisme", ["magnétisme", "magnetisme"], [
     m(1, "aimant", [syn("affectueux"), inc("ouest", "est", "ai", "est")], { famille: ["aimanter", "aimantation", "aimer"] }),
     m(2, "fer", [assoc("acier", "voisin"), assoc("cheval")], { famille: ["ferreux", "ferraille", "ferrer"] }),
-    m(3, "aiguille", [assoc("couture", "voisin"), inc("buisson", "haie", "ai", "haie")], { famille: ["aiguiller", "aiguillon"] }),
+    m(3, "aiguille", [assoc("couture", "voisin"), inc("ou", "et", "ai", "et")], { famille: ["aiguiller", "aiguillon"] }),
     m(4, "nord", [syn("septentrion"), inc("sud", "nord", "nord")], { famille: ["nordique", "nordiste"] }),
     m(5, "pôles", [assoc("Arctique", "exemple"), inc("derme", "peau", "pô", "peau")], { variantes: ["pôle", "poles"], famille: ["polaire", "polariser"] }),
   ]),
@@ -361,7 +361,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
     m(5, "récompense", [syn("gratification"), inc("do", "ré", "ré")], { variantes: ["recompense"], famille: ["récompenser"] }),
   ]),
   difficile("e-473", "Bof...", "Sans {1} ni {2}, il reste {3} à tout ; rien n'éveille son {4} ; on le dit {5}. Quel est cet état ?", "l'apathie", ["apathie", "l'apathique", "apathique", "l'indolence"], [
-    m(1, "énergie", [syn("dynamisme"), inc("buisson", "haie", "é", "haie")], { variantes: ["energie"], famille: ["énergique", "énergétique"] }),
+    m(1, "énergie", [syn("dynamisme"), inc("ou", "et", "é", "et")], { variantes: ["energie"], famille: ["énergique", "énergétique"] }),
     m(2, "envie", [syn("désir"), inc("bissextile", "an", "en", "an")], { famille: ["envier", "envieux"] }),
     m(3, "indifférent", [syn("insensible"), inc("extérieur", "intérieur", "in", "in")], { variantes: ["indifferent"], famille: ["différence", "indifférence", "différent"] }),
     m(4, "intérêt", [syn("attrait"), inc("extérieur", "intérieur", "int", "int")], { variantes: ["interet"], famille: ["intéresser", "intéressant"] }),

@@ -112,7 +112,7 @@ export const LOT3_ENIGMES: Enigme[] = [
   e("e-314", "Tout s'use", "Le {1} ne fait que croître ; l'ordre cède au {2} ; l'{3} se dissipe en {4} : c'est le second principe de la {5}.", "l'entropie", ["entropie"], [
     m(1, "désordre", [syn("pagaille"), inc("cube", "dé", "dé")], { variantes: ["desordre"], famille: ["ordre", "ordonner", "ordinaire"] }),
     m(2, "chaos", [contraire("harmonie"), inc("secousse", "cahot", "chao", "caho")], { famille: ["chaotique"] }),
-    m(3, "énergie", [syn("vigueur"), inc("buisson", "haie", "é", "haie")], { variantes: ["energie"], famille: ["énergique", "énergétique"] }),
+    m(3, "énergie", [syn("vigueur"), inc("ou", "et", "é", "et")], { variantes: ["energie"], famille: ["énergique", "énergétique"] }),
     m(4, "chaleur", [contraire("froid"), inc("souris", "chat", "cha")], { famille: ["chaud", "chauffer", "chaudière", "calorie", "calorifique"] }),
     m(5, "thermodynamique", [assoc("physique"), assoc("Carnot", "exemple"), inc("bains", "thermes", "therm")], { famille: ["thermique", "thermomètre", "dynamique", "dynamo"] }),
   ]),
@@ -149,7 +149,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(2, "douleur", [syn("souffrance"), assoc("aspirine"), inc("aigre", "doux", "dou")], { famille: ["douloureux", "doléance", "condoléances", "indolore"] }),
     m(3, "instant", [syn("moment"), inc("extérieur", "intérieur", "in", "in")], { famille: ["instantané"] }),
     m(4, "modération", [syn("tempérance"), inc("vogue", "mode", "mod")], { variantes: ["moderation"], famille: ["modérer", "modeste", "modique"] }),
-    m(5, "ivresse", [syn("griserie"), inc("Montand", "Yves", "iv", "yves")], { famille: ["ivre", "ivrogne", "enivrer"] }),
+    m(5, "ivresse", [syn("griserie"), inc("Saint Laurent", "Yves", "iv", "yves")], { famille: ["ivre", "ivrogne", "enivrer"] }),
   ]),
   e("e-320", "Pyrrhon d'Élis", "Le sage suspendait son {1} ; il tenait toute {2} pour {3} ; l'{4} l'inquiétait moins que la {5}.", "le scepticisme", ["scepticisme"], [
     m(1, "jugement", [syn("verdict"), inc("Roméo", "Juliette", "ju", "ju")], { famille: ["juger", "juge", "préjugé"] }),

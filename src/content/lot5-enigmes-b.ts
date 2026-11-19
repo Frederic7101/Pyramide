@@ -147,7 +147,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
   e("e-544", "La voix de son maître", "Un grand {1} de cuivre, une {2} à tourner, une {3} qui court sur le {4} ; le son grésille quand il est {5}.", "le gramophone", ["gramophone", "le phonographe", "phonographe"], [
     m(1, "pavillon", [syn("drapeau"), inc("maman", "papa", "pa")]),
     m(2, "manivelle", [syn("poignée"), inc("papa", "maman", "ma")]),
-    m(3, "aiguille", [assoc("fil", "paire"), inc("buisson", "haie", "ai", "haie")], { famille: ["aiguillon", "aiguiser"] }),
+    m(3, "aiguille", [assoc("fil", "paire"), inc("ou", "et", "ai", "et")], { famille: ["aiguillon", "aiguiser"] }),
     m(4, "disque", [syn("vinyle"), inc("neuf", "dix", "di", "dix")], { famille: ["discothèque"] }),
     m(5, "rayé", [syn("strié"), inc("do", "ré", "ra", "ré")], { variantes: ["raye"], famille: ["raie", "rayure", "rayer"] }),
   ]),

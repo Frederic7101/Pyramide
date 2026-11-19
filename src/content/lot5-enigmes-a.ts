@@ -28,7 +28,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(1, "chlorophylle", [assoc("pigment", "genre"), inc("Soissons", "Clovis", "clo", "clo")]),
     m(2, "carbone", [assoc("azote", "voisin"), inc("bus", "car", "car")], { famille: ["carbonique", "charbon"] }),
     m(3, "glucose", [assoc("sucre", "genre"), assoc("fructose", "voisin")]),
-    m(4, "énergie", [syn("vitalité"), inc("buisson", "haie", "é", "haie")], { variantes: ["energie"], famille: ["énergique", "énergétique"] }),
+    m(4, "énergie", [syn("vitalité"), inc("ou", "et", "é", "et")], { variantes: ["energie"], famille: ["énergique", "énergétique"] }),
     m(5, "oxygène", [assoc("gaz", "genre"), assoc("plongeur"), inc("embarras", "gêne", "gène", "gêne", "fin")], { variantes: ["oxygene"], famille: ["oxygéner"] }),
   ]),
   e("e-503", "Le cerf-volant de Benjamin", "Dressée sur le {1} de l'édifice, une {2} métallique attire la {3} ; un {4} la conduit jusqu'au sol, évitant l'{5}.", "le paratonnerre", ["paratonnerre"], [
@@ -148,7 +148,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(2, "ficelles", [syn("cordelettes"), inc("fille", "fils", "fi", "fi")], { variantes: ["ficelle"], famille: ["ficeler"] }),
     m(3, "bois", [assoc("chêne", "exemple"), inc("mange", "boit", "bois", "boit")], { famille: ["boisé", "boiserie", "bûche"] }),
     m(4, "gendarme", [syn("pandore"), assoc("Saint-Tropez")], { famille: ["gendarmerie"] }),
-    m(5, "bâton", [syn("gourdin"), inc("âne", "bât", "bât", "bât")], { variantes: ["baton"], famille: ["bâtonnet", "bastonnade"] }),
+    m(5, "bâton", [syn("gourdin"), inc("haut", "bas", "bâ", "bas")], { variantes: ["baton"], famille: ["bâtonnet", "bastonnade"] }),
   ]),
   e("e-520", "La Chevauchée fantastique", "Une {1} attaquée, un {2} à l'étoile, des {3} venues des collines, un {4} au soleil couchant, un {5} qu'on dégaine : John Ford en a fait un art.", "le western", ["western", "un western"], [
     m(1, "diligence", [syn("zèle"), inc("neuf", "dix", "di", "dix")], { famille: ["diligent", "diligenter"] }),

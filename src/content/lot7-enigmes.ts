@@ -125,7 +125,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
     m(1, "tombeau", [syn("sépulture"), inc("mon", "ton", "tom", "ton")], { famille: ["tombe", "outre-tombe"] }),
     m(2, "sarcophage", [syn("cercueil"), inc("ta", "sa", "sa")]),
     m(3, "pharaon", [syn("roi"), inc("mi", "fa", "pha", "fa")], { variantes: ["pharaons"], famille: ["pharaonique"] }),
-    m(4, "bâtisseurs", [syn("constructeurs"), inc("âne", "bât", "bât", "bât")], { variantes: ["bâtisseur", "batisseurs"], famille: ["bâtir", "bâtiment", "bâtisse"] }),
+    m(4, "bâtisseurs", [syn("constructeurs"), inc("haut", "bas", "bâ", "bas")], { variantes: ["bâtisseur", "batisseurs"], famille: ["bâtir", "bâtiment", "bâtisse"] }),
     m(5, "blocs", [syn("pierres"), assoc("Lego")], { variantes: ["bloc"], famille: ["bloquer", "blocage"] }),
   ]),
   moyen("e-565", "La fête foraine", "Sur le {1} qui tourne, les {2} de bois montent et descendent ; la {3} joue ; l'enfant tente d'attraper le {4} pour gagner un {5} gratuit.", "le carrousel", ["carrousel", "le manège", "manège", "manege"], [
@@ -258,7 +258,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(5, "simpliste", [syn("réducteur"), inc("quatre", "cinq", "sim", "cinq")], { famille: ["simple", "simplicité", "simplifier"] }),
   ]),
   difficile("e-383", "Le pouvoir de quelques-uns", "Une petite {1} accapare le pouvoir ; ses {2} colossales lui ouvrent toutes les portes ; cette {3} défend ses {4} ; on est loin de la {5}. Quel est ce régime ?", "l'oligarchie", ["oligarchie", "la ploutocratie", "ploutocratie"], [
-    m(1, "élite", [syn("crème"), inc("buisson", "haie", "é", "haie")], { variantes: ["elite"], famille: ["élitisme", "élitiste", "élire"] }),
+    m(1, "élite", [syn("crème"), inc("ou", "et", "é", "et")], { variantes: ["elite"], famille: ["élitisme", "élitiste", "élire"] }),
     m(2, "fortunes", [syn("richesses"), inc("faible", "fort", "for")], { variantes: ["fortune"], famille: ["fortuné", "infortune"] }),
     m(3, "caste", [syn("classe"), inc("Abel", "Caïn", "ca", "ca")], { famille: ["castes"] }),
     m(4, "privilèges", [syn("prérogatives"), inc("coût", "prix", "pri")], { variantes: ["privilège", "privileges"], famille: ["privilégié", "privilégier"] }),
@@ -289,7 +289,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(1, "génial", [syn("surdoué"), assoc("idée")], { variantes: ["genial"], famille: ["génie", "génialement", "ingénieux"] }),
     m(2, "triomphes", [syn("victoires"), assoc("arc")], { variantes: ["triomphe"], famille: ["triompher", "triomphal", "triomphant"] }),
     m(3, "statues", [syn("sculptures"), assoc("Liberté")], { variantes: ["statue"], famille: ["statuaire", "statuette"] }),
-    m(4, "ego", [syn("moi"), inc("buisson", "haie", "é", "haie")], { variantes: ["égo"], famille: ["égoïsme", "égocentrique"] }),
+    m(4, "ego", [syn("moi"), inc("ou", "et", "é", "et")], { variantes: ["égo"], famille: ["égoïsme", "égocentrique"] }),
     m(5, "limites", [syn("bornes"), inc("matelas", "lit", "li")], { variantes: ["limite"], famille: ["limiter", "illimité", "limitation"] }),
   ]),
   difficile("e-388", "Trou noir", "Après un {1} à la tête, il a tout {2} : son {3}, son {4} ; seule l'{5} pourrait l'aider à retrouver ses souvenirs. De quoi souffre-t-il ?", "l'amnésie", ["amnésie", "amnesie"], [

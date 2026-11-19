@@ -61,7 +61,7 @@ export const LOT2_ENIGMES: Enigme[] = [
     solutionVariantes: ["boussole", "une boussole", "compas"],
     mots: [
       { rang: 1, reponse: "aiguille", variantes: ["aiguilles"], mise: 2, famille: ["aiguillon", "aiguiser", "aigu", "aiguillage"],
-        briques: [syn("flèche"), inc("buisson", "haie", "ai", "haie")] },
+        briques: [syn("flèche"), inc("ou", "et", "ai", "et")] },
       { rang: 2, reponse: "nord", mise: 2, famille: ["nordique", "nordiste", "normand"],
         briques: [syn("septentrion"), inc("sud", "nord", "nord")] },
       { rang: 3, reponse: "marins", variantes: ["marin"], mise: 2, famille: ["mer", "marine", "maritime", "marée"],
@@ -216,9 +216,9 @@ export const LOT2_ENIGMES: Enigme[] = [
       { rang: 3, reponse: "prétextes", variantes: ["prétexte", "pretextes"], mise: 2, famille: ["texte", "contexte", "textuel"],
         briques: [syn("excuses"), inc("champs", "prés", "pré")] },
       { rang: 4, reponse: "effort", variantes: ["efforts"], mise: 2, famille: ["force", "forcer", "efforcer", "fort"],
-        briques: [syn("labeur"), inc("tour", "Eiffel", "eff", "eif")] },
+        briques: [syn("labeur"), inc("efficient", "efficace", "eff", "eff")] },
       { rang: 5, reponse: "échéance", variantes: ["echeance"], mise: 2, famille: ["échoir", "échu", "choir", "chute", "cadence"],
-        briques: [syn("terme"), inc("buisson", "haie", "é", "haie")] },
+        briques: [syn("terme"), inc("ou", "et", "é", "et")] },
     ],
   },
 ];
