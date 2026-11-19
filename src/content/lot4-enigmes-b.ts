@@ -118,7 +118,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
   ]),
   e("e-440", "Celle qu'on tend", "Au bout du {1}, elle compte cinq {2}, dont le {3} ; la voyante lit dans sa {4} ; l'hiver, on la glisse dans un {5}.", "la main", ["main", "une main"], [
     m(1, "bras", [assoc("biceps", "voisin"), inc("jambe", "bras", "bras")], { famille: ["brassard", "embrasser", "bracelet"] }),
-    m(2, "doigts", [assoc("orteils", "paire"), assoc("auriculaire", "exemple")], { variantes: ["doigt"], famille: ["doigté", "digital"] }),
+    m(2, "doigts", [assoc("auriculaires", "exemple")], { variantes: ["doigt"], famille: ["doigté", "digital"] }),
     m(3, "pouce", [assoc("index", "voisin"), inc("tirer", "pousser", "pouc", "pouss")]),
     m(4, "paume", [contraire("dos"), inc("Béarn", "Pau", "pau", "pau")]),
     m(5, "gant", [assoc("moufle", "voisin"), inc("Mahatma", "Gandhi", "gan")], { variantes: ["gants"], famille: ["ganter", "gantier"] }),

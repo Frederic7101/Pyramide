@@ -325,7 +325,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(2, "trouble", [syn("émoi"), contraire("limpide")], { famille: ["troubler", "troublant", "trouble-fête"] }),
     m(3, "passions", [syn("ardeurs"), inc("maman", "papa", "pa")], { variantes: ["passion"], famille: ["passionner", "passionné", "pâtir", "passif"] }),
     m(4, "crainte", [syn("peur"), inc("redoute", "craint", "crain", "crain")], { famille: ["craindre", "craintif"] }),
-    m(5, "quiétude", [syn("calme"), assoc("sérénité")], { variantes: ["quietude"], famille: ["inquiétude", "quiet", "inquiet", "tranquille"] }),
+    m(5, "quiétude", [syn("calme"), inc("Marie-Ange Nardi", "qui", "qui", "qui")], { variantes: ["quietude"], famille: ["inquiétude", "quiet", "inquiet", "tranquille"] }),
   ]),
   difficile("e-393", "Sous l'arbre de la Bodhi", "Pour le bouddhiste, éteindre le {1}, c'est mettre fin à la {2} et au cycle des {3} ; cette {4} totale mène à l'{5} suprême. Quel est cet état ?", "le nirvana", ["nirvana"], [
     m(1, "désir", [syn("envie"), inc("cube", "dé", "dé")], { variantes: ["desir"], famille: ["désirer", "désirable", "désireux"] }),

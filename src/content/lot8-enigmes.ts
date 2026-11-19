@@ -67,7 +67,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(1, "guichet", [syn("comptoir"), inc("houx", "gui", "gui")], { famille: ["guichetier"] }),
     m(2, "billet", [syn("ticket"), inc("Clinton", "Bill", "bi", "bill")], { famille: ["billetterie"] }),
     m(3, "contrôleur", [syn("inspecteur"), inc("pour", "contre", "contr", "contre")], { variantes: ["controleur"], famille: ["contrôler", "contrôle"] }),
-    m(4, "train", [syn("convoi"), assoc("locomotive", "voisin")]),
+    m(4, "train", [assoc("locomotive", "voisin")]),
     m(5, "wagon", [assoc("locomotive", "voisin"), inc("vient", "va", "wa", "va")], { famille: ["wagonnet"] }),
   ]),
   moyen("e-582", "Vers le sommet à mains nues", "Encordé par son {1}, le grimpeur cherche des {2} sur la {3} ; il plonge ses doigts dans la {4} et tente de se {5} jusqu'au relais.", "l'escalade", ["escalade", "la varappe", "varappe", "l'alpinisme"], [
