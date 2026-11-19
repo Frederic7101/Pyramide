@@ -132,7 +132,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
   e("e-517", "L'œil de Leeuwenhoek", "Sous l'{1}, une {2} de verre révèle des {3} ; on règle la {4} et le {5}.", "le microscope", ["microscope"], [
     m(1, "objectif", [syn("but"), assoc("photo")], { famille: ["objet", "objectivité"] }),
     m(2, "lamelle", [syn("feuillet"), assoc("champignon"), inc("alpaga", "lama", "lam")], { variantes: ["lamelles"], famille: ["lame", "laminer"] }),
-    m(3, "bactéries", [syn("microbes"), inc("lycée", "bac", "bac")], { variantes: ["bactérie", "bacteries"], famille: ["bactérien", "bactériologie"] }),
+    m(3, "bactéries", [syn("microbes"), inc("BEPC", "bac", "bac")], { variantes: ["bactérie", "bacteries"], famille: ["bactérien", "bactériologie"] }),
     m(4, "netteté", [syn("précision"), precise(contraire("flou"), "précision amène aussi exactitude ; flou oriente vers la qualité de l'image")], { variantes: ["nettete"], famille: ["net", "nettoyer"] }),
     m(5, "grossissement", [syn("agrandissement"), inc("caverne", "grotte", "gro")], { famille: ["gros", "grossir", "grosseur"] }),
   ]),

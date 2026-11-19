@@ -173,7 +173,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(5, "galette", [assoc("gâteau", "genre"), assoc("fève"), inc("courtois", "galant", "gal")], { famille: ["galet"] }),
   ]),
   e("e-323", "Bienfaiteur des arts", "Les {1} de la Renaissance protégeaient les {2} ; leur {3} finançait fresques et {4} ; aujourd'hui, une {5} fiscale encourage ce soutien.", "le mécénat", ["mécénat", "mecenat"], [
-    m(1, "princes", [syn("monarques"), inc("Exupéry", "prince", "prin", "prince")], { variantes: ["prince"], famille: ["principauté", "principal"] }),
+    m(1, "princes", [syn("monarques"), inc("Antoine de Saint-Exupéry", "prince", "prin", "prince")], { variantes: ["prince"], famille: ["principauté", "principal"] }),
     m(2, "artistes", [syn("créateurs"), inc("septième", "art", "ar", "art")], { variantes: ["artiste"], famille: ["art", "artisan"] }),
     m(3, "fortune", [syn("richesse"), inc("faible", "fort", "for")], { famille: ["fortuné", "infortune"] }),
     m(4, "statues", [syn("sculptures"), assoc("piédestal")], { variantes: ["statue"], famille: ["statuaire", "stature"] }),

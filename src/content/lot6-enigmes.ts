@@ -50,7 +50,7 @@ export const LOT6_ENIGMES: Enigme[] = [
   e("e-355", "Le champignon qui guérit", "Une {1} poussée par {2} sur une boîte de Petri, et les {3} périssent : cette {4} de Fleming vint à bout de mainte {5}.", "la pénicilline", ["pénicilline", "penicilline"], [
     m(1, "moisissure", [syn("pourriture"), inc("toi", "moi", "moi")], { famille: ["moisi", "moisir"] }),
     m(2, "hasard", [syn("aléa"), assoc("dés")], { famille: ["hasardeux", "hasarder"] }),
-    m(3, "bactéries", [syn("microbes"), inc("lycée", "bac", "bac")], { variantes: ["bactérie", "bacteries"], famille: ["bactérien", "bactériologie"] }),
+    m(3, "bactéries", [syn("microbes"), inc("BEPC", "bac", "bac")], { variantes: ["bactérie", "bacteries"], famille: ["bactérien", "bactériologie"] }),
     m(4, "découverte", [syn("trouvaille"), inc("cube", "dé", "dé")], { variantes: ["decouverte"], famille: ["découvrir", "couvrir", "couverture"] }),
     m(5, "infection", [syn("contamination"), inc("extérieur", "intérieur", "in", "in")], { famille: ["infecter", "infectieux", "désinfecter"] }),
   ]),
