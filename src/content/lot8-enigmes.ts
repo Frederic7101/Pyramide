@@ -30,7 +30,7 @@ const difficile = fabrique("difficile");
 export const LOT8_ENIGMES_MOYEN: Enigme[] = [
   moyen("e-576", "Maison de glace", "Avec un {1}, l'Inuit taille des {2} de neige tassée ; il les monte en {3} ; un {4} étroit sert d'entrée, et l'on dort sur des {5}.", "l'igloo", ["igloo", "un igloo"], [
     m(1, "couteau", [syn("lame"), inc("nuque", "cou", "cou")], { famille: ["coutelier", "coutellerie"] }),
-    m(2, "blocs", [syn("moellons"), assoc("béton")], { variantes: ["bloc"], famille: ["bloquer", "blocage"] }),
+    m(2, "blocs", [syn("moellons"), inc("méthylène", "bleu", "bl", "bl")], { variantes: ["bloc"], famille: ["bloquer", "blocage"] }),
     m(3, "spirale", [syn("hélice"), inc("Fantasio", "Spirou", "spir", "spir")], { famille: ["spiral", "spiralé"] }),
     m(4, "tunnel", [syn("souterrain"), inc("je", "tu", "tu")], { famille: ["tunnelier"] }),
     m(5, "peaux", [syn("fourrures"), assoc("phoque")], { variantes: ["peau"], famille: ["peaussier"] }),
@@ -223,7 +223,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
   difficile("e-453", "Le mal du siècle", "Contre la {1} classique, il exalte la {2} ; il chante la {3}, l'{4} et la {5} des ruines. Quel est ce mouvement ?", "le romantisme", ["romantisme", "les romantiques", "romantique"], [
     m(1, "raison", [syn("logique"), inc("tort", "raison", "raison")], { famille: ["raisonner", "raisonnable", "déraison"] }),
     m(2, "passion", [syn("ardeur"), inc("maman", "papa", "pa")], { famille: ["passionner", "passionnel", "passionné"] }),
-    m(3, "nature", [syn("environnement"), assoc("morte")], { famille: ["naturel", "naturaliste", "naturisme"] }),
+    m(3, "nature", [syn("environnement"), inc("Kosciusko-Morizet", "Nathalie", "nat", "nat")], { famille: ["naturel", "naturaliste", "naturisme"] }),
     m(4, "amour", [syn("tendresse"), inc("copain", "ami", "am", "am")], { famille: ["amoureux", "amourette", "amant"] }),
     m(5, "mélancolie", [syn("spleen"), inc("tes", "mes", "mé")], { variantes: ["melancolie"], famille: ["mélancolique"] }),
   ]),
@@ -237,12 +237,12 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
   difficile("e-455", "Les caves de Saint-Germain-des-Prés", "Dans un monde {1}, l'homme est condamné à la {2} ; il s'invente par ses {3} et forge seul son {4} ; il éprouve l'{5}. Quelle est cette philosophie ?", "l'existentialisme", ["existentialisme", "existentialiste", "les existentialistes"], [
     m(1, "absurde", [syn("insensé"), inc("curé", "abbé", "ab")], { famille: ["absurdité"] }),
     m(2, "liberté", [syn("indépendance"), inc("matelas", "lit", "li")], { variantes: ["liberte"], famille: ["libre", "libérer", "libération"] }),
-    m(3, "choix", [syn("option"), assoc("embarras")], { famille: ["choisir"] }),
+    m(3, "choix", [syn("option")], { famille: ["choisir"] }),
     m(4, "destin", [syn("sort"), inc("croquis", "dessin", "des", "des")], { famille: ["destinée", "destiner", "destination"] }),
     m(5, "angoisse", [syn("anxiété"), inc("bissextile", "an", "an", "an")], { famille: ["angoisser", "angoissant", "angoissé"] }),
   ]),
   difficile("e-456", "Les ténèbres contre les Lumières", "Il combat la {1}, brûle les {2}, entretient l'{3} et la {4} ; il redoute l'{5} du peuple. Quelle est cette attitude ?", "l'obscurantisme", ["obscurantisme", "obscurantiste"], [
-    m(1, "science", [syn("savoir"), assoc("fiction")], { famille: ["scientifique", "scientisme"] }),
+    m(1, "science", [syn("savoir"), inc("égoïne", "scie", "sci", "scie")], { famille: ["scientifique", "scientisme"] }),
     m(2, "livres", [syn("bouquins"), inc("matelas", "lit", "li")], { variantes: ["livre"], famille: ["livresque", "librairie", "livret"] }),
     m(3, "ignorance", [syn("inculture"), assoc("crasse")], { famille: ["ignorer", "ignorant"] }),
     m(4, "superstition", [syn("croyance"), inc("hyper", "super", "super")], { famille: ["superstitieux"] }),
@@ -253,14 +253,14 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
     m(2, "absolues", [syn("totales"), inc("Caïn", "Abel", "ab", "ab")], { variantes: ["absolue", "absolus", "absolu"], famille: ["absolument", "absolutisme"] }),
     m(3, "doute", [syn("hésitation"), inc("aigre", "doux", "dou")], { variantes: ["doutes"], famille: ["douter", "douteux", "redouter"] }),
     m(4, "critique", [syn("objection"), inc("Munch", "cri", "cri")], { famille: ["critiquer", "criticisme"] }),
-    m(5, "doctrine", [syn("théorie"), assoc("Monroe")], { famille: ["doctrinal", "doctrinaire"] }),
+    m(5, "doctrine", [syn("théorie"), inc("toubib", "docteur", "doc", "doc")], { famille: ["doctrinal", "doctrinaire"] }),
   ]),
   difficile("e-458", "Le pouvoir des clercs", "Le {1} gouverne au nom de {2} ; la {3} tient lieu de {4} ; le {5} est un crime. Quel est ce régime ?", "la théocratie", ["théocratie", "theocratie"], [
     m(1, "clergé", [syn("prêtrise"), inc("obscur", "clair", "cler", "clair")], { variantes: ["clerge"], famille: ["clerc", "clérical"] }),
     m(2, "Dieu", [syn("Seigneur"), assoc("Olympe")], { variantes: ["dieu"], famille: ["divin", "déité", "divinité"] }),
     m(3, "religion", [syn("foi"), inc("encore", "re", "re")], { famille: ["religieux", "religieuse"] }),
     m(4, "loi", [syn("décret"), assoc("Talion")], { variantes: ["lois"], famille: ["légal", "législation", "légiférer"] }),
-    m(5, "blasphème", [syn("sacrilège"), assoc("juron")], { variantes: ["blaspheme"], famille: ["blasphémer", "blasphématoire"] }),
+    m(5, "blasphème", [syn("sacrilège"), inc("méthylène", "bleu", "bl", "bl")], { variantes: ["blaspheme"], famille: ["blasphémer", "blasphématoire"] }),
   ]),
   difficile("e-459", "La planche à billets", "Quand la {1} circule trop, les {2} grimpent, le {3} d'achat s'effrite, l'{4} fond et la {5} centrale relève ses taux. Quel est ce phénomène ?", "l'inflation", ["inflation"], [
     m(1, "monnaie", [syn("argent"), inc("ton", "mon", "mon")], { famille: ["monétaire", "monnayer"] }),

@@ -97,7 +97,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
   ]),
   e("e-537", "Maître Corbeau", "Ce court {1} met en scène des {2} qui parlent ; écrit en {3}, il se clôt sur une {4} ; La Fontaine y cherche à plaire et à {5}.", "la fable", ["fable", "l'apologue"], [
     m(1, "récit", [syn("narration"), inc("corail", "récif", "réci")], { variantes: ["recit"], famille: ["réciter", "récitation"] }),
-    m(2, "animaux", [syn("bêtes"), assoc("zoo")], { famille: ["animal", "animalier"] }),
+    m(2, "animaux", [syn("bêtes"), inc("manga", "animé", "ani", "ani")], { famille: ["animal", "animalier"] }),
     m(3, "vers", [assoc("alexandrins", "exemple"), assoc("rimes"), inc("rouge", "vert", "ver")], { famille: ["versification", "versifier"] }),
     m(4, "morale", [syn("leçon"), inc("vie", "mort", "mor")], { famille: ["moral", "moralité", "moraliste"] }),
     m(5, "instruire", [syn("éduquer"), inc("extérieur", "intérieur", "in", "in")], { famille: ["instruction", "instruit", "instructeur"] }),

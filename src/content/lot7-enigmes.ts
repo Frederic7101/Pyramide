@@ -83,7 +83,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
     m(1, "neige", [syn("poudreuse"), assoc("flocons")], { famille: ["neiger", "enneigé", "enneigement"] }),
     m(2, "pente", [syn("inclinaison"), inc("Peter", "Pan", "pen", "pan")], { famille: ["pentu", "pendre"] }),
     m(3, "plaque", [syn("dalle"), inc("assiette", "plat", "pla", "plat")], { famille: ["plaquer", "plaquette", "placage"] }),
-    m(4, "skieurs", [assoc("slalom"), assoc("bâtons")], { variantes: ["skieur"], famille: ["ski", "skier"] }),
+    m(4, "skieurs", [assoc("snowboardeurs", "voisin")], { variantes: ["skieur"], famille: ["ski", "skier"] }),
     m(5, "secouristes", [syn("sauveteurs"), inc("te", "se", "se")], { variantes: ["secouriste"], famille: ["secours", "secourir", "secourisme"] }),
   ]),
   moyen("e-559", "Flux et reflux", "Un fort {1} annonce l'événement : la mer {2} loin et découvre le {3}, où l'on ramasse des {4} ; mais gare au {5} quand elle revient.", "la marée", ["marée", "maree", "les marées"], [
@@ -126,7 +126,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
     m(2, "sarcophage", [syn("cercueil"), inc("ta", "sa", "sa")]),
     m(3, "pharaon", [syn("roi"), inc("mi", "fa", "pha", "fa")], { variantes: ["pharaons"], famille: ["pharaonique"] }),
     m(4, "bâtisseurs", [syn("constructeurs"), inc("haut", "bas", "bâ", "bas")], { variantes: ["bâtisseur", "batisseurs"], famille: ["bâtir", "bâtiment", "bâtisse"] }),
-    m(5, "blocs", [syn("pierres"), assoc("Lego")], { variantes: ["bloc"], famille: ["bloquer", "blocage"] }),
+    m(5, "blocs", [syn("pierres"), inc("méthylène", "bleu", "bl", "bl")], { variantes: ["bloc"], famille: ["bloquer", "blocage"] }),
   ]),
   moyen("e-565", "La fête foraine", "Sur le {1} qui tourne, les {2} de bois montent et descendent ; la {3} joue ; l'enfant tente d'attraper le {4} pour gagner un {5} gratuit.", "le carrousel", ["carrousel", "le manège", "manège", "manege"], [
     m(1, "plateau", [syn("estrade"), inc("assiette", "plat", "pla", "plat")], { famille: ["plat", "plateaux"] }),
