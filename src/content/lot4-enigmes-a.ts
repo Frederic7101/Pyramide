@@ -80,7 +80,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
     m(2, "insectes", [assoc("scarabée", "exemple"), inc("out", "in", "in")], { variantes: ["insecte"], famille: ["insecticide"] }),
     m(3, "boule", [syn("sphère"), inc("chèvre", "bouc", "bou", "bouc")], { famille: ["boulet", "boulette", "bouler"] }),
     m(4, "épines", [syn("piquants"), inc("Popeye", "épinards", "épin")], { variantes: ["épine", "epines"], famille: ["épineux", "aubépine"] }),
-    m(5, "route", [syn("chemin"), assoc("nationale")], { famille: ["routier", "autoroute", "déroute"] }),
+    m(5, "route", [syn("chemin"), inc("rousse", "roux", "rou", "roux")], { famille: ["routier", "autoroute", "déroute"] }),
   ]),
   e("e-410", "Sous les toits", "Tout en haut de la {1}, sous la {2}, on range les {3} et les vieux {4} ; on y monte par une {5} grinçante.", "le grenier", ["grenier", "les combles", "combles"], [
     m(1, "maison", [syn("logis"), inc("avril", "mai", "mai")], { famille: ["maisonnette", "maisonnée"] }),

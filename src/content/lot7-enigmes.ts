@@ -77,7 +77,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
     m(2, "scène", [syn("planches"), assoc("ménage")], { variantes: ["scene"], famille: ["scénique", "scénario", "metteur"] }),
     m(3, "comédiens", [syn("acteurs"), inc("poule", "coq", "co", "coq")], { variantes: ["comédien", "comediens"], famille: ["comédie", "comique"] }),
     m(4, "tirade", [syn("monologue"), inc("tac", "tic", "ti", "tic")], { famille: ["tirer"] }),
-    m(5, "applaudissements", [syn("ovation"), assoc("bravo")], { variantes: ["applaudissement"], famille: ["applaudir", "applaudimètre"] }),
+    m(5, "applaudissements", [syn("ovation"), inc("hèche", "appât", "ap", "appât")], { variantes: ["applaudissement"], famille: ["applaudir", "applaudimètre"] }),
   ]),
   moyen("e-558", "Le danger des cimes", "Une {1} trop lourde sur une {2} raide : une {3} se détache et emporte des {4} ; les {5} sondent le manteau blanc.", "l'avalanche", ["avalanche", "une avalanche"], [
     m(1, "neige", [syn("poudreuse"), inc("Cyrano", "nez", "nei", "nez")], { famille: ["neiger", "enneigé", "enneigement"] }),
@@ -101,9 +101,9 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
     m(5, "cave", [syn("cellier"), inc("Abel", "Caïn", "ca", "ca")], { famille: ["caveau", "caverne"] }),
   ]),
   moyen("e-561", "Septembre en Bourgogne", "On coupe les {1} au {2}, on les jette dans la {3} ; au {4}, le jus coule, puis il fermente en {5}.", "la vendange", ["vendange", "vendanges", "les vendanges"], [
-    m(1, "grappes", [assoc("raisin", "voisin"), assoc("lilas")], { variantes: ["grappe"], famille: ["grappiller", "grappin"] }),
+    m(1, "grappes", [assoc("raisin", "voisin"), inc("foie", "gras", "gra", "gras")], { variantes: ["grappe"], famille: ["grappiller", "grappin"] }),
     m(2, "sécateur", [syn("cisailles"), inc("mes", "ses", "sé", "ses")], { variantes: ["secateur"] }),
-    m(3, "hotte", [assoc("cheminée", "voisin"), assoc("Noël")]),
+    m(3, "hotte", [assoc("cheminée", "voisin"), inc("bas", "haut", "ho", "au")]),
     m(4, "pressoir", [assoc("cidre"), inc("champs", "prés", "pré")], { famille: ["presser", "presse", "pression"] }),
     m(5, "cuve", [syn("citerne"), assoc("fioul")], { famille: ["cuvée", "cuvette", "cuver"] }),
   ]),
@@ -132,7 +132,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
     m(1, "plateau", [syn("estrade"), inc("assiette", "plat", "pla", "plat")], { famille: ["plat", "plateaux"] }),
     m(2, "chevaux", [syn("montures"), inc("Guevara", "Che", "che", "che")], { variantes: ["cheval"], famille: ["chevalin", "chevalier", "chevaucher"] }),
     m(3, "musique", [syn("mélodie"), inc("sourd", "muet", "mu", "mu")], { famille: ["musical", "musicien"] }),
-    m(4, "pompon", [assoc("bonnet"), assoc("marin")], { famille: ["pomponner"] }),
+    m(4, "pompon", [assoc("bonnet", "voisin"), inc("poire", "pomme", "pom", "pomme")], { famille: ["pomponner"] }),
     m(5, "tour", [syn("rotation"), inc("Eiffel", "tour", "tour")], { famille: ["tourner", "tournée", "tourelle"] }),
   ]),
   moyen("e-566", "Grasse", "Dans un {1} de cristal, une {2} de rose ; ses {3} de tête s'envolent ; un {4} l'a composé ; il laisse un {5} derrière lui.", "le parfum", ["parfum", "un parfum"], [
@@ -152,7 +152,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
   moyen("e-568", "Le dimanche matin", "Sur les {1}, les {2} disposent leurs {3} de fruits ; on pèse sur la {4} et l'on rend la {5}.", "le marché", ["marché", "marche", "un marché"], [
     m(1, "étals", [syn("éventaires"), inc("hiver", "été", "ét", "ét")], { variantes: ["étal", "etals"], famille: ["étaler", "étalage"] }),
     m(2, "maraîchers", [syn("jardiniers"), inc("lundi", "mardi", "mar")], { variantes: ["maraîcher", "maraichers"], famille: ["marais"] }),
-    m(3, "cageots", [syn("caisses"), assoc("clémentines")], { variantes: ["cageot"], famille: ["cage"] }),
+    m(3, "cageots", [syn("caisses"), inc("Abel", "Caïn", "ca", "ca")], { variantes: ["cageot"], famille: ["cage"] }),
     m(4, "balance", [syn("bascule"), inc("haut", "bas", "ba")], { famille: ["balancer", "balancier", "équilibre"] }),
     m(5, "monnaie", [syn("pièces"), inc("ton", "mon", "mon")], { famille: ["monétaire", "monnayer"] }),
   ]),
@@ -178,7 +178,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
     m(5, "clés", [assoc("serrure", "paire"), assoc("trousseau")], { variantes: ["clefs", "clé", "clef", "cles"] }),
   ]),
   moyen("e-572", "Coup de tabac", "Les {1} arrachent les {2} ; la {3} est démontée ; les {4} restent au port ; on compte les {5} au matin.", "la tempête", ["tempête", "tempete", "l'ouragan", "ouragan"], [
-    m(1, "rafales", [syn("bourrasques"), assoc("mitraillette")], { variantes: ["rafale"] }),
+    m(1, "rafales", [syn("bourrasques"), inc("Ratatouille", "rat", "ra", "rat")], { variantes: ["rafale"] }),
     m(2, "tuiles", [assoc("ardoises", "voisin"), inc("je", "tu", "tu")], { variantes: ["tuile"], famille: ["tuilier", "tuilerie"] }),
     m(3, "mer", [syn("océan"), inc("père", "mère", "mer", "mèr")], { famille: ["marin", "maritime", "amerrir"] }),
     m(4, "bateaux", [syn("navires"), inc("haut", "bas", "ba")], { variantes: ["bateau"], famille: ["batelier", "batellerie"] }),
@@ -188,7 +188,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
     m(1, "salles", [syn("pièces"), inc("propre", "sale", "sal", "sal")], { variantes: ["salle"] }),
     m(2, "gardiens", [syn("surveillants"), inc("train", "gare", "gar")], { variantes: ["gardien"], famille: ["garder", "garde", "garderie"] }),
     m(3, "tableaux", [syn("peintures"), inc("chaise", "table", "tabl", "table")], { variantes: ["tableau"], famille: ["table", "tablette"] }),
-    m(4, "guide", [assoc("Michelin", "marque"), assoc("scout")], { famille: ["guider", "guidon", "guidage"] }),
+    m(4, "guide", [assoc("Michelin", "marque"), inc("houx", "gui", "gui")], { famille: ["guider", "guidon", "guidage"] }),
     m(5, "boutique", [syn("magasin"), inc("chèvre", "bouc", "bou", "bouc")], { famille: ["boutiquier"] }),
   ]),
   moyen("e-574", "Cabosse", "On fait sécher les {1}, on broie le {2}, on coule la {3}, on la casse en {4} ; à Pâques, on en fait des {5}.", "le chocolat", ["chocolat", "du chocolat"], [
@@ -255,7 +255,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(2, "mal", [contraire("bien"), assoc("dos")], { famille: ["malade", "malheur", "maléfique"] }),
     m(3, "lumière", [syn("clarté"), inc("soleil", "lune", "lu")], { variantes: ["lumiere"], famille: ["lumineux", "luminaire", "lueur"] }),
     m(4, "ténèbres", [syn("obscurité"), inc("ses", "tes", "té", "tes")], { variantes: ["tenebres"], famille: ["ténébreux"] }),
-    m(5, "simpliste", [syn("réducteur"), assoc("naïf")], { famille: ["simple", "simplicité", "simplifier"] }),
+    m(5, "simpliste", [syn("réducteur"), inc("quatre", "cinq", "sim", "cinq")], { famille: ["simple", "simplicité", "simplifier"] }),
   ]),
   difficile("e-383", "Le pouvoir de quelques-uns", "Une petite {1} accapare le pouvoir ; ses {2} colossales lui ouvrent toutes les portes ; cette {3} défend ses {4} ; on est loin de la {5}. Quel est ce régime ?", "l'oligarchie", ["oligarchie", "la ploutocratie", "ploutocratie"], [
     m(1, "élite", [syn("crème"), inc("buisson", "haie", "é", "haie")], { variantes: ["elite"], famille: ["élitisme", "élitiste", "élire"] }),
@@ -276,7 +276,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(2, "communautés", [syn("collectivités"), inc("ressemble", "comme", "comm", "comme")], { variantes: ["communauté", "communautes"], famille: ["commun", "communautaire", "communion"] }),
     m(3, "religion", [syn("culte"), inc("encore", "re", "re")], { famille: ["religieux", "religieuse"] }),
     m(4, "mémoire", [syn("souvenir"), inc("pépé", "mémé", "mém", "mém")], { variantes: ["memoire"], famille: ["mémoriser", "mémorable", "mémorial"] }),
-    m(5, "racines", [assoc("arbre"), assoc("carrée")], { variantes: ["racine"], famille: ["enraciner", "déraciner", "radical"] }),
+    m(5, "racines", [assoc("arbre", "voisin"), inc("Ratatouille", "rat", "ra", "rat")], { variantes: ["racine"], famille: ["enraciner", "déraciner", "radical"] }),
   ]),
   difficile("e-386", "Pax Romana", "La {1} d'une {2} sur toutes les autres : son {3} s'étend, ses {4} obéissent, ses {5} se taisent. Comment nomme-t-on cette prépondérance ?", "l'hégémonie", ["hégémonie", "hegemonie"], [
     m(1, "domination", [syn("emprise"), contraire("soumission")], { famille: ["dominer", "dominant", "domaine"] }),
@@ -296,7 +296,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(1, "choc", [syn("heurt"), inc("froid", "chaud", "cho", "chaud")], { famille: ["choquer", "choquant"] }),
     m(2, "oublié", [syn("omis"), assoc("pardonné")], { variantes: ["oublie"], famille: ["oubli", "oublier", "oublieux"] }),
     m(3, "nom", [syn("patronyme"), inc("oui", "non", "nom", "non")], { famille: ["nommer", "nomination", "prénom", "surnom"] }),
-    m(4, "adresse", [syn("habileté"), assoc("courriel")], { famille: ["adresser", "adroit", "dresser"] }),
+    m(4, "adresse", [syn("habileté"), inc("Ève", "Adam", "ad", "ad")], { famille: ["adresser", "adroit", "dresser"] }),
     m(5, "hypnose", [syn("transe"), inc("elle", "il", "hy", "il")], { famille: ["hypnotiser", "hypnotique", "hypnotiseur"] }),
   ]),
   difficile("e-389", "Nuit blanche", "Il se retourne sur son {1}, compte les {2}, regarde le {3} : trois heures ! Au matin, des {4} creusent ses yeux ; il finira par boire une {5}. De quoi souffre-t-il ?", "l'insomnie", ["insomnie"], [

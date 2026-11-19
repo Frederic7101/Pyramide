@@ -50,7 +50,7 @@ export const LOT6_ENIGMES: Enigme[] = [
   e("e-355", "Le champignon qui guérit", "Une {1} poussée par {2} sur une boîte de Petri, et les {3} périssent : cette {4} de Fleming vint à bout de mainte {5}.", "la pénicilline", ["pénicilline", "penicilline"], [
     m(1, "moisissure", [syn("pourriture"), inc("toi", "moi", "moi")], { famille: ["moisi", "moisir"] }),
     m(2, "hasard", [syn("aléa"), assoc("dés")], { famille: ["hasardeux", "hasarder"] }),
-    m(3, "bactéries", [syn("microbes"), assoc("lactiques")], { variantes: ["bactérie", "bacteries"], famille: ["bactérien", "bactériologie"] }),
+    m(3, "bactéries", [syn("microbes"), inc("lycée", "bac", "bac")], { variantes: ["bactérie", "bacteries"], famille: ["bactérien", "bactériologie"] }),
     m(4, "découverte", [syn("trouvaille"), inc("cube", "dé", "dé")], { variantes: ["decouverte"], famille: ["découvrir", "couvrir", "couverture"] }),
     m(5, "infection", [syn("contamination"), inc("out", "in", "in")], { famille: ["infecter", "infectieux", "désinfecter"] }),
   ]),
@@ -90,7 +90,7 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(5, "opposant", [syn("adversaire"), inc("bas", "haut", "o", "au")], { famille: ["opposer", "opposition", "poser"] }),
   ]),
   e("e-361", "Ésope reste ici et se repose", "Le mot {1} se lit dans les deux {2} : on peut le {3} de droite à gauche ; « kayak » en est un autre {4}, d'une parfaite {5}.", "le palindrome", ["palindrome", "un palindrome"], [
-    m(1, "radar", [assoc("sonar", "voisin"), assoc("flash")], { famille: ["radariste"] }),
+    m(1, "radar", [assoc("sonar", "voisin"), inc("Ratatouille", "rat", "ra", "rat")], { famille: ["radariste"] }),
     m(2, "sens", [syn("direction"), inc("hémoglobine", "sang", "sen", "sang")], { famille: ["sensé", "sensible", "sentir", "sensation"] }),
     m(3, "lire", [syn("déchiffrer"), inc("matelas", "lit", "li")], { famille: ["lecture", "lecteur", "lisible", "relire"] }),
     m(4, "exemple", [syn("spécimen"), inc("divorcé", "ex", "ex")], { famille: ["exemplaire", "exemplarité"] }),
@@ -99,7 +99,7 @@ export const LOT6_ENIGMES: Enigme[] = [
   e("e-362", "Descendre en bas", "Dire « monter en haut » trahit une {1} et une certaine {2} ; les {3} la condamnent, mais Molière en tire des effets {4}, et les poètes de l'{5}.", "le pléonasme", ["pléonasme", "pleonasme", "un pléonasme"], [
     m(1, "redondance", [syn("répétition"), inc("encore", "re", "re")], { famille: ["redondant", "abondance", "onde"] }),
     m(2, "maladresse", [syn("gaucherie"), inc("bien", "mal", "mal")], { famille: ["maladroit", "adresse", "adroit"] }),
-    m(3, "grammairiens", [syn("linguistes"), assoc("Vaugelas")], { variantes: ["grammairien"], famille: ["grammaire", "grammatical"] }),
+    m(3, "grammairiens", [syn("linguistes"), inc("foie", "gras", "gra", "gras")], { variantes: ["grammairien"], famille: ["grammaire", "grammatical"] }),
     m(4, "comiques", [syn("drôles"), precise(contraire("tragiques"), "drôles amène aussi bizarres, étranges ; tragiques fixe le registre théâtral")], { variantes: ["comique"], famille: ["comédie", "comédien"] }),
     m(5, "emphase", [syn("grandiloquence"), inc("bissextile", "an", "em", "an")], { famille: ["emphatique"] }),
   ]),
@@ -160,7 +160,7 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(5, "presto", [assoc("allegro", "voisin"), inc("champs", "prés", "pres", "pré")], { famille: ["prestement", "prestissimo"] }),
   ]),
   e("e-371", "L'astre chevelu", "Son {1} de glace décrit une longue {2} ; près du Soleil se déploie sa {3} ; jadis, chaque {4} passait pour un {5}.", "la comète", ["comète", "comete"], [
-    m(1, "noyau", [syn("cœur"), assoc("atome")], { famille: ["noyauter", "noix"] }),
+    m(1, "noyau", [syn("cœur"), inc("coco", "noix", "noy", "noix")], { famille: ["noyauter", "noix"] }),
     m(2, "ellipse", [syn("ovale"), inc("buisson", "haie", "é", "haie")], { famille: ["elliptique"] }),
     m(3, "queue", [syn("traîne"), assoc("billard")], { famille: ["queuter"] }),
     m(4, "apparition", [syn("manifestation"), inc("hèche", "appât", "app", "appât")], { famille: ["apparaître", "paraître", "apparent", "disparition"] }),

@@ -75,7 +75,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(5, "piège", [syn("traquenard"), inc("main", "pied", "pié", "pied")], { variantes: ["piege"], famille: ["piéger", "pied"] }),
   ]),
   e("e-309", "Nature morte", "Un {1} posé près d'une {2} éteinte, un {3} renversé, des fleurs {4} : tout rappelle la {5} de la vie.", "une vanité", ["vanité", "la vanité", "vanite"], [
-    m(1, "crâne", [syn("tête"), assoc("Hamlet")], { variantes: ["crane"], famille: ["crânien"] }),
+    m(1, "crâne", [syn("tête"), inc("grenouille", "crapaud", "cra", "cra")], { variantes: ["crane"], famille: ["crânien"] }),
     m(2, "bougie", [syn("chandelle"), inc("chèvre", "bouc", "bou", "bouc")]),
     m(3, "sablier", [assoc("clepsydre", "voisin"), inc("plage", "sable", "sabl", "sable")], { famille: ["sable", "sabler"] }),
     m(4, "fanées", [syn("flétries"), inc("maquillage", "fard", "fa")], { variantes: ["fanée", "fanés", "fané", "fanees"], famille: ["faner", "foin"] }),
@@ -166,14 +166,14 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(5, "créanciers", [contraire("débiteurs"), assoc("dette")], { variantes: ["créancier", "creanciers"], famille: ["créance", "croire", "crédit"] }),
   ]),
   e("e-322", "Éclair intérieur", "Un éclair {1} dans l'esprit, une soudaine {2} : tout devient {3} ; les mages y virent la {4} d'un dieu ; nous fêtons cela avec une {5}.", "l'épiphanie", ["épiphanie", "epiphanie"], [
-    m(1, "fulgurant", [syn("foudroyant"), assoc("ascension")], { famille: ["fulgurer", "fulguration"] }),
+    m(1, "fulgurant", [syn("foudroyant"), inc("feu", "fumée", "fu", "fu")], { famille: ["fulgurer", "fulguration"] }),
     m(2, "illumination", [syn("inspiration"), inc("elle", "il", "il")], { famille: ["lumière", "lumineux", "illuminer"] }),
     m(3, "limpide", [syn("clair"), inc("chanvre", "lin", "lim", "lin")], { famille: ["limpidité"] }),
     m(4, "manifestation", [syn("apparition"), inc("papa", "maman", "ma")], { famille: ["manifeste", "manifester"] }),
     m(5, "galette", [assoc("gâteau", "genre"), assoc("fève"), inc("courtois", "galant", "gal")], { famille: ["galet"] }),
   ]),
   e("e-323", "Bienfaiteur des arts", "Les {1} de la Renaissance protégeaient les {2} ; leur {3} finançait fresques et {4} ; aujourd'hui, une {5} fiscale encourage ce soutien.", "le mécénat", ["mécénat", "mecenat"], [
-    m(1, "princes", [syn("monarques"), assoc("Machiavel")], { variantes: ["prince"], famille: ["principauté", "principal"] }),
+    m(1, "princes", [syn("monarques"), inc("Exupéry", "prince", "prin", "prince")], { variantes: ["prince"], famille: ["principauté", "principal"] }),
     m(2, "artistes", [syn("créateurs"), inc("septième", "art", "ar", "art")], { variantes: ["artiste"], famille: ["art", "artisan"] }),
     m(3, "fortune", [syn("richesse"), inc("faible", "fort", "for")], { famille: ["fortuné", "infortune"] }),
     m(4, "statues", [syn("sculptures"), assoc("piédestal")], { variantes: ["statue"], famille: ["statuaire", "stature"] }),
@@ -289,7 +289,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(2, "multiples", [syn("nombreuses"), inc("sourd", "muet", "mu", "mu")], { variantes: ["multiple"], famille: ["multiplier", "multitude"] }),
     m(3, "décapitation", [syn("décollation"), inc("cube", "dé", "dé")], { variantes: ["decapitation"], famille: ["capital", "cap", "chef", "capitaine"] }),
     m(4, "cautériser", [assoc("cicatriser"), syn("brûler"), inc("littoral", "côte", "cau", "cô")], { variantes: ["cauteriser"], famille: ["cautère"] }),
-    m(5, "bout", [syn("extrémité"), assoc("chandelle")], { famille: ["aboutir", "debout"] }),
+    m(5, "bout", [syn("extrémité"), inc("chèvre", "bouc", "bou", "bouc")], { famille: ["aboutir", "debout"] }),
   ]),
   e("e-340", "Ailes de cire", "Icare, ivre d'{1}, s'approcha trop du {2} ; sa {3} le perdit : la chute punit toujours la {4} et la {5}. Quel est ce trait de caractère ?", "l'orgueil", ["orgueil", "hubris"], [
     m(1, "ambition", [syn("aspiration"), inc("bissextile", "an", "am", "an")], { famille: ["ambitieux", "ambitionner"] }),
@@ -307,7 +307,7 @@ export const LOT3_ENIGMES: Enigme[] = [
   ]),
   e("e-342", "Seul au désert", "Retiré dans sa {1}, il vit de {2} et de prière ; sa {3} n'est troublée que par le {4} des {5}.", "un ermite", ["ermite", "l'ermite", "anachorète"], [
     m(1, "grotte", [syn("caverne"), inc("maigre", "gros", "gro", "gros")]),
-    m(2, "racines", [syn("tubercules"), assoc("arbre")], { variantes: ["racine"], famille: ["radical", "enraciner", "déraciner"] }),
+    m(2, "racines", [syn("tubercules"), inc("Ratatouille", "rat", "ra", "rat")], { variantes: ["racine"], famille: ["radical", "enraciner", "déraciner"] }),
     m(3, "sérénité", [syn("tranquillité"), inc("aubade", "sérénade", "séré")], { variantes: ["serenite"], famille: ["serein", "sereinement"] }),
     m(4, "cri", [syn("hurlement"), assoc("Munch")], { famille: ["crier", "crieur", "criard"] }),
     m(5, "corbeaux", [assoc("corneilles"), inc("âme", "corps", "cor")], { variantes: ["corbeau"] }),
@@ -320,7 +320,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(5, "optique", [syn("visuelle"), assoc("lunettes"), inc("Garnier", "opéra", "op")], { variantes: ["optiques"], famille: ["opticien", "optométrie"] }),
   ]),
   e("e-344", "Rive des Enfers", "Boire au {1} des Enfers effaçait la {2} ; l'{3} y perdait ses {4} ; on dit que le temps finit par {5} toutes les blessures.", "l'oubli", ["oubli"], [
-    m(1, "fleuve", [assoc("rivière", "voisin"), assoc("Amazone")], { famille: ["fluvial", "fluide", "affluent"] }),
+    m(1, "fleuve", [assoc("rivière", "voisin"), inc("pétale", "fleur", "fleu", "fleur")], { famille: ["fluvial", "fluide", "affluent"] }),
     m(2, "mémoire", [assoc("éléphant"), inc("pépé", "mémé", "mém", "mém")], { variantes: ["memoire"], famille: ["mémorable", "mémorial", "remémorer"] }),
     m(3, "âme", [syn("esprit"), inc("corps", "âme", "âme")], { variantes: ["ame"], famille: ["animer", "animal"] }),
     m(4, "souvenirs", [syn("réminiscences"), inc("chat", "souris", "sou")], { variantes: ["souvenir"], famille: ["venir", "revenir", "subvenir"] }),

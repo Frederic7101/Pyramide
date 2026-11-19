@@ -33,9 +33,9 @@ export const LOT5A_ENIGMES: Enigme[] = [
   ]),
   e("e-503", "Le cerf-volant de Benjamin", "Dressée sur le {1} de l'édifice, une {2} métallique attire la {3} ; un {4} la conduit jusqu'au sol, évitant l'{5}.", "le paratonnerre", ["paratonnerre"], [
     m(1, "faîte", [syn("sommet"), inc("Clochette", "fée", "faî", "fée")], { variantes: ["faite"] }),
-    m(2, "tige", [syn("tringle"), assoc("fleur")]),
+    m(2, "tige", [syn("tringle"), inc("tac", "tic", "ti", "tic")]),
     m(3, "foudre", [syn("éclair"), inc("dingue", "fou", "fou")], { famille: ["foudroyer", "foudroyant"] }),
-    m(4, "câble", [syn("filin"), assoc("télévision")], { variantes: ["cable"], famille: ["câbler", "câblage"] }),
+    m(4, "câble", [syn("filin"), inc("Abel", "Caïn", "ca", "ca")], { variantes: ["cable"], famille: ["câbler", "câblage"] }),
     m(5, "incendie", [syn("brasier"), inc("out", "in", "in")], { famille: ["incendier", "incendiaire"] }),
   ]),
   e("e-504", "La Bible à quarante-deux lignes", "Des {1} mobiles coulés dans un {2}, une {3} à vis et de l'{4} grasse : l'atelier de Mayence fit du {5} un bien partagé.", "l'imprimerie", ["imprimerie", "l'impression", "impression"], [
@@ -48,8 +48,8 @@ export const LOT5A_ENIGMES: Enigme[] = [
   e("e-505", "Chartres en mille éclats", "Sertis de {1}, des verres {2} illuminent la {3} ; on y lit la vie des {4}, et le célèbre {5} de Chartres y domine.", "le vitrail", ["vitrail", "les vitraux", "vitraux"], [
     m(1, "plomb", [assoc("métal", "genre"), assoc("soldats")], { famille: ["plombier", "plomber", "aplomb"] }),
     m(2, "colorés", [syn("bariolés"), inc("fureur", "colère", "col")], { variantes: ["coloré", "colores", "colorées"], famille: ["couleur", "colorer", "coloration"] }),
-    m(3, "nef", [syn("vaisseau"), assoc("cathédrale")]),
-    m(4, "apôtres", [syn("disciples"), assoc("douze")], { variantes: ["apôtre", "apotres"], famille: ["apostolique"] }),
+    m(3, "nef", [syn("vaisseau"), inc("Cyrano", "nez", "ne", "nez")]),
+    m(4, "apôtres", [syn("disciples"), inc("hèche", "appât", "ap", "appât")], { variantes: ["apôtre", "apotres"], famille: ["apostolique"] }),
     m(5, "bleu", [syn("azur"), assoc("Klein")], { famille: ["bleuté", "bleuir"] }),
   ]),
   e("e-506", "Peindre dans le frais", "Les {1} sont posés sur un {2} encore {3} ; juché sur un {4}, Michel-Ange couvrit ainsi le {5} de la Sixtine.", "la fresque", ["fresque", "une fresque"], [
@@ -74,7 +74,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(5, "fondre", [syn("dégeler"), inc("forme", "fond", "fon", "fond")], { famille: ["fonte", "fondu", "fondant", "fonderie"] }),
   ]),
   e("e-509", "Embouchure en éventail", "Le {1} se divise en {2} ; ses {3} y déposent des {4} ; celui du Nil a la forme d'un {5}.", "le delta", ["delta"], [
-    m(1, "fleuve", [assoc("Loire", "exemple"), assoc("océan")], { famille: ["fluvial"] }),
+    m(1, "fleuve", [assoc("Loire", "exemple"), inc("pétale", "fleur", "fleu", "fleur")], { famille: ["fluvial"] }),
     m(2, "bras", [syn("branche"), inc("jambe", "bras", "bras")], { famille: ["brasse", "embrasser", "bracelet"] }),
     m(3, "crues", [syn("débordements"), inc("cuit", "cru", "cru")], { variantes: ["crue"], famille: ["décrue", "croître"] }),
     m(4, "alluvions", [syn("sédiments"), inc("briquet", "allumette", "allu")], { variantes: ["alluvion"], famille: ["alluvial"] }),
@@ -110,7 +110,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
   ]),
   e("e-514", "Le secret de maître Cornille", "Ses {1} tournent sous la brise ; la {2} broie le {3} ; on en tire la {4} ; Don Quichotte, lui, y voyait des {5}.", "le moulin à vent", ["moulin à vent", "moulin a vent", "le moulin", "moulin"], [
     m(1, "ailes", [syn("voilure"), assoc("avion")], { variantes: ["aile"], famille: ["ailé", "aileron"] }),
-    m(2, "meule", [assoc("foin", "voisin"), assoc("comté")], { famille: ["meulière", "meuler"] }),
+    m(2, "meule", [assoc("foin", "voisin"), inc("vache", "meuh", "meu", "meuh")], { famille: ["meulière", "meuler"] }),
     m(3, "blé", [assoc("céréale", "genre"), assoc("épi")], { variantes: ["ble", "blés"] }),
     m(4, "farine", [assoc("semoule", "voisin"), inc("mi", "fa", "fa")], { famille: ["fariner", "farineux", "enfariner"] }),
     m(5, "géants", [syn("colosses"), assoc("Gargantua")], { variantes: ["géant", "geants"], famille: ["gigantesque", "gigantisme"] }),
@@ -119,7 +119,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(1, "foyer", [syn("âtre"), inc("gras", "foie", "foy", "foie")]),
     m(2, "pelle", [syn("bêche"), inc("seau", "pelle", "pel")], { famille: ["pelleter", "pelletée", "pelleteuse"] }),
     m(3, "charbon", [syn("houille"), inc("tank", "char", "char")], { famille: ["charbonnier", "carbone", "carboniser"] }),
-    m(4, "wagons", [syn("voitures"), assoc("bestiaux")], { variantes: ["wagon"], famille: ["wagonnet"] }),
+    m(4, "wagons", [syn("voitures"), inc("vient", "va", "wa", "va")], { variantes: ["wagon"], famille: ["wagonnet"] }),
     m(5, "rails", [syn("barre"), assoc("train"), inc("ironiser", "railler", "rail")], { variantes: ["rail"], famille: ["dérailler", "déraillement"] }),
   ]),
   e("e-516", "Piqûre de rappel", "On va {1} un {2} affaibli ; le corps produit des {3} et acquiert une {4} contre l'{5}.", "le vaccin", ["vaccin", "la vaccination", "vaccination"], [
@@ -132,13 +132,13 @@ export const LOT5A_ENIGMES: Enigme[] = [
   e("e-517", "L'œil de Leeuwenhoek", "Sous l'{1}, une {2} de verre révèle des {3} ; on règle la {4} et le {5}.", "le microscope", ["microscope"], [
     m(1, "objectif", [syn("but"), assoc("photo")], { famille: ["objet", "objectivité"] }),
     m(2, "lamelle", [syn("feuillet"), assoc("champignon"), inc("alpaga", "lama", "lam")], { variantes: ["lamelles"], famille: ["lame", "laminer"] }),
-    m(3, "bactéries", [syn("microbes"), assoc("antibiotique")], { variantes: ["bactérie", "bacteries"], famille: ["bactérien", "bactériologie"] }),
+    m(3, "bactéries", [syn("microbes"), inc("lycée", "bac", "bac")], { variantes: ["bactérie", "bacteries"], famille: ["bactérien", "bactériologie"] }),
     m(4, "netteté", [syn("précision"), precise(contraire("flou"), "précision amène aussi exactitude ; flou oriente vers la qualité de l'image")], { variantes: ["nettete"], famille: ["net", "nettoyer"] }),
     m(5, "grossissement", [syn("agrandissement"), inc("caverne", "grotte", "gro")], { famille: ["gros", "grossir", "grosseur"] }),
   ]),
   e("e-518", "Colère des profondeurs", "Deux {1} glissent l'une contre l'autre ; des {2} se propagent depuis l'{3} ; l'échelle de Richter mesure la {4} ; puis viennent les {5}.", "le séisme", ["séisme", "seisme", "le tremblement de terre", "tremblement de terre"], [
     m(1, "plaques", [syn("dalles"), inc("assiette", "plat", "pla", "plat")], { variantes: ["plaque"], famille: ["plaquer", "placage"] }),
-    m(2, "ondes", [syn("vibrations"), assoc("radio"), decl("court")], { variantes: ["onde"], famille: ["ondulation", "onduler", "inonder"] }),
+    m(2, "ondes", [syn("vibrations"), inc("dix", "onze", "on", "on")], { variantes: ["onde"], famille: ["ondulation", "onduler", "inonder"] }),
     m(3, "épicentre", [syn("foyer"), inc("blé", "épi", "épi")], { variantes: ["epicentre"], famille: ["centre", "central"] }),
     m(4, "magnitude", [syn("ampleur"), inc("nabab", "magnat", "magn")]),
     m(5, "répliques", [syn("ripostes"), inc("do", "ré", "ré")], { variantes: ["réplique", "repliques"], famille: ["répliquer"] }),

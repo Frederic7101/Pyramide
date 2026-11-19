@@ -33,14 +33,14 @@ export const LOT5B_ENIGMES: Enigme[] = [
     m(5, "discrétion", [syn("effacement"), assoc("assurée"), inc("vinyle", "disque", "disc", "disque")], { variantes: ["discretion"], famille: ["discret", "discrètement", "discerner"] }),
   ]),
   e("e-528", "La cassette d'Harpagon", "Ce vieux {1} enterre son {2} au jardin ; il ne cesse de {3} sur tout ; sa {4} le perd : il ne lâcherait pas un {5}.", "l'avarice", ["avarice", "l'avare"], [
-    m(1, "radin", [syn("pingre"), assoc("Picsou")], { variantes: ["radine"], famille: ["radinerie"] }),
+    m(1, "radin", [syn("pingre"), inc("Ratatouille", "rat", "ra", "rat")], { variantes: ["radine"], famille: ["radinerie"] }),
     m(2, "magot", [syn("trésor"), inc("papa", "maman", "ma")]),
     m(3, "lésiner", [syn("chipoter"), assoc("dépense"), inc("Candia", "lait", "lé", "lait")], { variantes: ["lesiner"], famille: ["lésine"] }),
     m(4, "rapacité", [syn("cupidité"), inc("slam", "rap", "rap")], { variantes: ["rapacite"], famille: ["rapace"] }),
     m(5, "sou", [syn("centime"), inc("chat", "souris", "sou")]),
   ]),
   e("e-529", "Voir rouge", "Pris d'une {1} noire, il se met à {2}, devient {3} ; ses {4} effraient tout le monde ; il lui faudra du temps pour se {5}. Quel sentiment le domine ?", "la colère", ["colère", "colere", "la fureur", "colérique", "le colérique", "colerique"], [
-    m(1, "rage", [syn("furie"), assoc("dents")], { famille: ["rager", "enragé", "rageur"] }),
+    m(1, "rage", [syn("furie"), inc("Ratatouille", "rat", "ra", "rat")], { famille: ["rager", "enragé", "rageur"] }),
     m(2, "trépigner", [syn("piétiner"), assoc("enfant"), inc("décès", "trépas", "trép")], { variantes: ["trepigner"], famille: ["trépignement"] }),
     m(3, "écarlate", [syn("cramoisi"), inc("embardée", "écart", "écar")], { variantes: ["ecarlate"] }),
     m(4, "jurons", [syn("grossièretés"), inc("Roméo", "Juliette", "ju", "ju")], { variantes: ["juron"], famille: ["jurer", "juré"] }),
@@ -75,7 +75,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
     m(5, "verdict", [syn("sentence"), inc("rouge", "vert", "ver")]),
   ]),
   e("e-534", "Un dimanche à l'école", "Les {1} ont fait campagne ; le citoyen passe par l'{2}, glisse son {3} dans l'urne ; le soir vient le {4}, puis on commente l'{5}.", "l'élection", ["élection", "election", "le scrutin", "le vote"], [
-    m(1, "candidats", [syn("prétendants"), assoc("programme")], { variantes: ["candidat"], famille: ["candidature"] }),
+    m(1, "candidats", [syn("prétendants"), inc("tente", "camp", "can", "camp")], { variantes: ["candidat"], famille: ["candidature"] }),
     m(2, "isoloir", [syn("cabine"), inc("elle", "il", "i", "il")], { famille: ["isoler", "isolé", "isolement"] }),
     m(3, "bulletin", [assoc("urne", "paire"), inc("avala", "bu", "bu")], { famille: ["bulle"] }),
     m(4, "dépouillement", [syn("décompte"), inc("cube", "dé", "dé")], { variantes: ["depouillement"], famille: ["dépouiller", "dépouille"] }),

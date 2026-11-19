@@ -44,7 +44,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(2, "boules", [assoc("billes", "voisin"), inc("Bill", "Boule", "boul")], { variantes: ["boule"], famille: ["bouler", "boulet", "bouliste"] }),
     m(3, "pointer", [syn("désigner"), assoc("index")], { famille: ["pointe", "pointeur", "point"] }),
     m(4, "tirer", [contraire("pousser"), assoc("pistolet"), inc("tac", "tic", "ti")], { famille: ["tir", "tireur", "tiroir"] }),
-    m(5, "apéritif", [assoc("pastis", "exemple"), assoc("olives")], { variantes: ["aperitif"], famille: ["apéro"] }),
+    m(5, "apéritif", [assoc("pastis", "exemple"), inc("hèche", "appât", "ap", "appât")], { variantes: ["aperitif"], famille: ["apéro"] }),
   ]),
   e("e-430", "Hotte sur le dos", "Dans son {1} tiré par des {2}, il descend par la {3} et dépose les {4} au pied du {5}.", "le père Noël", ["père Noël", "pere noel", "le pere noel", "papa Noël"], [
     m(1, "traîneau", [assoc("luge", "voisin"), inc("ligne", "trait", "traî", "trait")], { variantes: ["traineau"], famille: ["traîner", "traîne"] }),
@@ -105,7 +105,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
   e("e-438", "Le grand bain", "On plonge dans le {1} ; on enchaîne les {2} en {3} ou en brasse ; les {4} protègent les yeux, le {5} la tête.", "la natation", ["natation", "la nage", "nage"], [
     m(1, "bassin", [syn("piscine"), inc("haut", "bas", "bas")]),
     m(2, "longueurs", [assoc("largeurs", "paire"), inc("Tamise", "Londres", "lon")], { variantes: ["longueur"], famille: ["long", "longer", "allonger"] }),
-    m(3, "crawl", [assoc("brasse", "voisin"), assoc("libre")]),
+    m(3, "crawl", [assoc("brasse", "voisin"), inc("grenouille", "crapaud", "cra", "cra")]),
     m(4, "lunettes", [syn("binocles"), inc("soleil", "lune", "lun")], { variantes: ["lunette"] }),
     m(5, "bonnet", [assoc("écharpe", "voisin"), inc("mauvaise", "bonne", "bonn")], { famille: ["bonneterie"] }),
   ]),
@@ -142,7 +142,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(2, "clown", [syn("pitre"), inc("marteau", "clou", "clo", "clou")], { famille: ["clownerie", "clownesque"] }),
     m(3, "funambule", [syn("équilibriste"), inc("feu", "fumée", "fu")]),
     m(4, "fauves", [assoc("tigres", "exemple"), inc("vrai", "faux", "fau")], { variantes: ["fauve"], famille: ["fauvisme"] }),
-    m(5, "trapèze", [assoc("losange", "voisin"), assoc("voltigeur")], { variantes: ["trapeze"], famille: ["trapéziste"] }),
+    m(5, "trapèze", [assoc("losange", "voisin"), inc("Nelson", "Trafalgar", "tra", "tra")], { variantes: ["trapeze"], famille: ["trapéziste"] }),
   ]),
   e("e-444", "Talons et semelles", "On la choisit à sa {1} ; on serre ses {2} ; on la cire pour la faire {3} ; le {4} la répare ; Cendrillon en perdit une, de {5}.", "la chaussure", ["chaussure", "une chaussure", "le soulier", "soulier"], [
     m(1, "pointure", [syn("taille"), assoc("quarante-deux")]),
@@ -180,7 +180,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(5, "préau", [syn("abri"), assoc("école"), inc("prairie", "pré", "pré")], { variantes: ["preau"] }),
   ]),
   e("e-449", "Une coupe, s'il vous plaît", "Après le {1}, il sort ses {2} et son {3} ; il égalise la {4} et dégage la {5}.", "le coiffeur", ["coiffeur", "la coiffeuse", "coiffeuse", "un coiffeur"], [
-    m(1, "shampooing", [assoc("savon", "voisin"), assoc("cheveux")], { variantes: ["shampoing", "shampooings"] }),
+    m(1, "shampooing", [assoc("savon", "voisin"), inc("Élysées", "Champs", "sham", "champ")], { variantes: ["shampoing", "shampooings"] }),
     m(2, "ciseaux", [assoc("tondeuse", "voisin"), inc("la", "si", "ci", "si")], { variantes: ["ciseau"], famille: ["ciseler", "ciselure"] }),
     m(3, "peigne", [assoc("brosse", "voisin"), inc("guerre", "paix", "pei", "pai")], { famille: ["peigner", "peignoir"] }),
     m(4, "frange", [syn("bordure"), assoc("front"), inc("euro", "franc", "fran")], { famille: ["franger"] }),

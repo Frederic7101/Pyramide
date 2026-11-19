@@ -68,7 +68,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(2, "billet", [syn("ticket"), inc("Clinton", "Bill", "bi", "bill")], { famille: ["billetterie"] }),
     m(3, "contrôleur", [syn("inspecteur"), inc("pour", "contre", "contr", "contre")], { variantes: ["controleur"], famille: ["contrôler", "contrôle"] }),
     m(4, "train", [syn("convoi"), assoc("TGV", "marque")]),
-    m(5, "wagon", [assoc("locomotive", "voisin"), assoc("restaurant")], { famille: ["wagonnet"] }),
+    m(5, "wagon", [assoc("locomotive", "voisin"), inc("vient", "va", "wa", "va")], { famille: ["wagonnet"] }),
   ]),
   moyen("e-582", "Vers le sommet à mains nues", "Encordé par son {1}, le grimpeur cherche des {2} sur la {3} ; il plonge ses doigts dans la {4} et tente de se {5} jusqu'au relais.", "l'escalade", ["escalade", "la varappe", "varappe", "l'alpinisme"], [
     m(1, "baudrier", [syn("harnais"), inc("moche", "beau", "bau", "beau")]),
@@ -96,14 +96,14 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(2, "levure", [syn("ferment"), assoc("chimique")], { famille: ["lever", "levain", "levée"] }),
     m(3, "repos", [syn("pause"), inc("encore", "re", "re")], { famille: ["reposer", "reposant"] }),
     m(4, "baguette", [assoc("ficelle", "voisin"), inc("anneau", "bague", "bag", "bague")]),
-    m(5, "tranches", [syn("rondelles"), assoc("jambon")], { variantes: ["tranche"], famille: ["trancher", "tranchant", "tranchée"] }),
+    m(5, "tranches", [syn("rondelles"), inc("Nelson", "Trafalgar", "tra", "tra")], { variantes: ["tranche"], famille: ["trancher", "tranchant", "tranchée"] }),
   ]),
   moyen("e-586", "Cocorico au lever du jour", "Le {1} chante ; on trait les {2} dans l'{3} ; on ramasse les {4} au poulailler ; le {5} retourne la terre.", "la ferme", ["ferme", "une ferme"], [
     m(1, "coq", [syn("gallinacé"), inc("poule", "coq", "coq")], { famille: ["coquelet"] }),
     m(2, "vaches", [assoc("taureaux", "paire"), inc("vient", "va", "va")], { variantes: ["vache"], famille: ["vacher", "vacherie"] }),
     m(3, "étable", [syn("écurie"), inc("ou", "et", "é", "et")], { variantes: ["etable"] }),
     m(4, "œufs", [assoc("omelette", "voisin"), assoc("Pâques")], { variantes: ["oeufs", "œuf", "oeuf"] }),
-    m(5, "tracteur", [assoc("charrue", "voisin"), assoc("remorque")], { famille: ["traction", "tracter"] }),
+    m(5, "tracteur", [assoc("charrue", "voisin"), inc("Nelson", "Trafalgar", "tra", "tra")], { famille: ["traction", "tracter"] }),
   ]),
   moyen("e-587", "Le petit oiseau va sortir", "On règle l'{1}, on choisit l'{2} ; on presse le {3} ; autrefois, il fallait développer la {4} dans la chambre {5}.", "la photographie", ["photographie", "la photo", "photo"], [
     m(1, "objectif", [syn("but"), assoc("lentille")], { famille: ["objectivité", "objet"] }),
@@ -134,7 +134,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(5, "mât", [syn("poteau"), inc("papa", "maman", "ma")], { variantes: ["mat"], famille: ["mâture"] }),
   ]),
   moyen("e-591", "L'oiseau de Minerve", "Ce {1} chasse la {2} ; ses {3} perçants voient dans le noir ; il hulule perché sur une {4} ; on dit qu'il symbolise la {5}.", "le hibou", ["hibou", "la chouette", "chouette"], [
-    m(1, "rapace", [assoc("aigle", "exemple"), assoc("serres")], { famille: ["rapacité"] }),
+    m(1, "rapace", [assoc("aigle", "exemple"), inc("Ratatouille", "rat", "ra", "rat")], { famille: ["rapacité"] }),
     m(2, "nuit", [contraire("jour"), assoc("blanche")], { famille: ["nuitée", "nocturne", "minuit"] }),
     m(3, "yeux", [syn("prunelles"), assoc("bleus")], { variantes: ["œil", "oeil"], famille: ["oculaire", "œillade"] }),
     m(4, "branche", [syn("rameau"), assoc("arbre")], { famille: ["branchage", "brancher", "embranchement"] }),
@@ -274,7 +274,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
     m(2, "hausse", [syn("montée"), inc("fémur", "os", "hau", "os")], { famille: ["hausser", "haussier", "rehausser"] }),
     m(3, "cours", [syn("leçons"), inc("long", "court", "cours", "court")]),
     m(4, "fortune", [syn("richesse"), inc("faible", "fort", "for")], { famille: ["fortuné", "infortune"] }),
-    m(5, "krach", [syn("effondrement"), assoc("boursier")]),
+    m(5, "krach", [syn("effondrement"), inc("grenouille", "crapaud", "kra", "cra")]),
   ]),
   difficile("e-461", "Un seul vendeur", "Sans {1}, une seule {2} fixe les {3} ; l'État peut en être {4} ; les {5} n'ont pas le choix. Quelle est cette situation ?", "le monopole", ["monopole"], [
     m(1, "concurrence", [syn("rivalité"), inc("pour", "contre", "con")], { famille: ["concurrent", "concourir", "concurrencer"] }),
@@ -286,9 +286,9 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
   difficile("e-462", "De l'origine des espèces", "Par la {1} naturelle, seuls les {2} les plus {3} survivent ; les {4} s'accumulent, et l'homme partage un ancêtre avec le {5}. Quelle est cette théorie ?", "l'évolution", ["évolution", "evolution", "l'évolutionnisme", "évolutionnisme", "le darwinisme", "darwinisme"], [
     m(1, "sélection", [syn("tri"), inc("te", "se", "se")], { variantes: ["selection"], famille: ["sélectionner", "sélectif"] }),
     m(2, "individus", [syn("spécimens"), inc("out", "in", "in")], { variantes: ["individu"], famille: ["individuel", "individualisme"] }),
-    m(3, "aptes", [syn("capables"), assoc("service")], { variantes: ["apte"], famille: ["aptitude", "inapte"] }),
+    m(3, "aptes", [syn("capables"), inc("hèche", "appât", "ap", "appât")], { variantes: ["apte"], famille: ["aptitude", "inapte"] }),
     m(4, "mutations", [syn("transformations"), inc("sourd", "muet", "mu", "mu")], { variantes: ["mutation"], famille: ["muter", "mutant"] }),
-    m(5, "singe", [assoc("primate", "genre"), assoc("banane")], { famille: ["singer", "singerie"] }),
+    m(5, "singe", [assoc("primate", "genre"), inc("quatre", "cinq", "sin", "cinq")], { famille: ["singer", "singerie"] }),
   ]),
   difficile("e-463", "Le vin, la bière et le pain", "Des {1} transforment le {2} en {3} et en {4} carbonique ; ainsi le jus de {5} devient vin. Quel est ce processus ?", "la fermentation", ["fermentation"], [
     m(1, "levures", [assoc("champignons", "genre"), assoc("boulanger")], { variantes: ["levure"], famille: ["lever", "levain"] }),
