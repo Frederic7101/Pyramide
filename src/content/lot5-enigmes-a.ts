@@ -46,7 +46,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(5, "savoir", [syn("connaissance"), inc("ta", "sa", "sa")], { famille: ["savant", "su"] }),
   ]),
   e("e-505", "Chartres en mille éclats", "Sertis de {1}, des verres {2} illuminent la {3} ; on y lit la vie des {4}, et le célèbre {5} de Chartres y domine.", "le vitrail", ["vitrail", "les vitraux", "vitraux"], [
-    m(1, "plomb", [assoc("métal", "genre"), assoc("soldats")], { famille: ["plombier", "plomber", "aplomb"] }),
+    m(1, "plomb", [assoc("métal", "genre"), assoc("saturnisme", "voisin")], { famille: ["plombier", "plomber", "aplomb"] }),
     m(2, "colorés", [syn("bariolés"), inc("fureur", "colère", "col")], { variantes: ["coloré", "colores", "colorées"], famille: ["couleur", "colorer", "coloration"] }),
     m(3, "nef", [syn("vaisseau"), assoc("cathédrale")]),
     m(4, "apôtres", [syn("disciples"), assoc("douze")], { variantes: ["apôtre", "apotres"], famille: ["apostolique"] }),
@@ -69,7 +69,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
   e("e-508", "Rivière gelée", "Né des {1} éternelles, il paraît {2} vers la vallée ; ses {3} piègent les alpinistes ; il charrie des {4} ; le climat le fait {5}.", "le glacier", ["glacier"], [
     m(1, "neiges", [assoc("grêle", "voisin"), assoc("ski")], { variantes: ["neige"], famille: ["neiger", "enneigé"] }),
     m(2, "glisser", [syn("déraper"), assoc("toboggan")], { famille: ["glissade", "glissement", "glissière"] }),
-    m(3, "crevasses", [syn("fissures"), assoc("piolet")], { variantes: ["crevasse"], famille: ["crever", "crevaison"] }),
+    m(3, "crevasses", [syn("fissures"), inc("bosse", "creux", "cr", "cr")], { variantes: ["crevasse"], famille: ["crever", "crevaison"] }),
     m(4, "roches", [syn("pierres"), inc("roll", "rock", "ro", "ro")], { variantes: ["roche", "rochers", "rocher"], famille: ["rocheux", "rocaille"] }),
     m(5, "fondre", [syn("dégeler"), inc("forme", "fond", "fon", "fond")], { famille: ["fonte", "fondu", "fondant", "fonderie"] }),
   ]),
@@ -88,7 +88,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(5, "villas", [syn("demeures"), inc("mort", "vie", "vi", "vie")], { variantes: ["villa"], famille: ["village", "villégiature"] }),
   ]),
   e("e-511", "Assiégé", "Ceint de {1} et de {2} remplies d'eau, il se dresse autour de son {3} ; on entre sous la {4} par le pont-levis ; les archers tirent par les {5}.", "le château fort", ["château fort", "château-fort", "chateau fort", "le château-fort", "la forteresse", "forteresse"], [
-    m(1, "remparts", [syn("fortifications"), assoc("Carcassonne")], { variantes: ["rempart"], famille: ["remparer"] }),
+    m(1, "remparts", [syn("fortifications"), inc("vomit", "rend", "rem", "ren")], { variantes: ["rempart"], famille: ["remparer"] }),
     m(2, "douves", [syn("fossés"), inc("aigre", "doux", "dou")], { variantes: ["douve"] }),
     m(3, "donjon", [assoc("tour", "genre"), inc("Quichotte", "Don", "don", "don")]),
     m(4, "herse", [syn("grille"), inc("atmosphère", "air", "her", "air")], { famille: ["herser"] }),
@@ -147,7 +147,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(1, "rideau", [syn("tenture"), inc("pleurer", "rire", "ri")], { variantes: ["rideaux"] }),
     m(2, "ficelles", [syn("cordelettes"), inc("fille", "fils", "fi", "fi")], { variantes: ["ficelle"], famille: ["ficeler"] }),
     m(3, "bois", [assoc("chêne", "exemple"), inc("mange", "boit", "bois", "boit")], { famille: ["boisé", "boiserie", "bûche"] }),
-    m(4, "gendarme", [syn("pandore"), assoc("Saint-Tropez")], { famille: ["gendarmerie"] }),
+    m(4, "gendarme", [syn("pandore"), inc("Dujardin", "Jean", "gen", "jean")], { famille: ["gendarmerie"] }),
     m(5, "bâton", [syn("gourdin"), inc("haut", "bas", "bâ", "bas")], { variantes: ["baton"], famille: ["bâtonnet", "bastonnade"] }),
   ]),
   e("e-520", "La Chevauchée fantastique", "Une {1} attaquée, un {2} à l'étoile, des {3} venues des collines, un {4} au soleil couchant, un {5} qu'on dégaine : John Ford en a fait un art.", "le western", ["western", "un western"], [

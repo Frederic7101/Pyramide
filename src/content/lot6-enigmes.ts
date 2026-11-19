@@ -49,7 +49,7 @@ export const LOT6_ENIGMES: Enigme[] = [
   ]),
   e("e-355", "Le champignon qui guérit", "Une {1} poussée par {2} sur une boîte de Petri, et les {3} périssent : cette {4} de Fleming vint à bout de mainte {5}.", "la pénicilline", ["pénicilline", "penicilline"], [
     m(1, "moisissure", [syn("pourriture"), inc("toi", "moi", "moi")], { famille: ["moisi", "moisir"] }),
-    m(2, "hasard", [syn("aléa"), assoc("dés")], { famille: ["hasardeux", "hasarder"] }),
+    m(2, "hasard", [syn("aléa")], { famille: ["hasardeux", "hasarder"] }),
     m(3, "bactéries", [syn("microbes"), inc("BEPC", "bac", "bac")], { variantes: ["bactérie", "bacteries"], famille: ["bactérien", "bactériologie"] }),
     m(4, "découverte", [syn("trouvaille"), inc("cube", "dé", "dé")], { variantes: ["decouverte"], famille: ["découvrir", "couvrir", "couverture"] }),
     m(5, "infection", [syn("contamination"), inc("extérieur", "intérieur", "in", "in")], { famille: ["infecter", "infectieux", "désinfecter"] }),
@@ -167,21 +167,21 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(5, "présage", [syn("augure"), inc("champs", "prés", "pré")], { variantes: ["presage"], famille: ["présager", "sage"] }),
   ]),
   e("e-372", "Le Clavier bien tempéré", "Un {1} passe d'une {2} à l'autre par {3} ; tout l'édifice repose sur le {4} ; Bach en reste le {5} incontesté.", "la fugue", ["fugue", "une fugue"], [
-    m(1, "thème", [syn("sujet"), assoc("variations")], { variantes: ["theme"], famille: ["thématique"] }),
+    m(1, "thème", [syn("sujet"), assoc("version", "paire")], { variantes: ["theme"], famille: ["thématique"] }),
     m(2, "voix", [assoc("soprano", "exemple"), assoc("tessiture", "voisin")], { famille: ["vocal", "vocaliser", "voyelle"] }),
     m(3, "imitation", [syn("reproduction"), inc("Brabançonne", "hymne", "im", "hym")], { famille: ["imiter", "imitateur", "inimitable"] }),
     m(4, "contrepoint", [assoc("polyphonie", "voisin"), inc("pour", "contre", "contre")], { famille: ["point", "pointer", "contre", "ponctuer"] }),
     m(5, "maître", [syn("virtuose"), inc("Ornicar", "mais", "maî", "mais")], { variantes: ["maitre"], famille: ["maîtrise", "maîtresse", "maîtriser"] }),
   ]),
   e("e-373", "La reine de Carie", "Artémise, {1} inconsolable, fit bâtir pour son époux un tombeau {2} ; orné de {3} et de frises, il abritait ses {4} ; il compte parmi les sept {5} du monde.", "le mausolée", ["mausolée", "mausolee"], [
-    m(1, "veuve", [syn("douairière"), assoc("Clicquot")], { famille: ["veuf", "veuvage"] }),
+    m(1, "veuve", [syn("douairière"), inc("peux", "veux", "veu", "veu")], { famille: ["veuf", "veuvage"] }),
     m(2, "colossal", [syn("gigantesque"), inc("glue", "colle", "col")], { famille: ["colosse"] }),
     m(3, "colonnes", [syn("piliers"), inc("poule", "coq", "co", "coq")], { variantes: ["colonne"], famille: ["colonnade"] }),
     m(4, "cendres", [syn("restes"), inc("hémoglobine", "sang", "cen", "sang")], { variantes: ["cendre"], famille: ["cendrier", "Cendrillon", "incinérer"] }),
     m(5, "merveilles", [syn("prodiges"), inc("père", "mère", "mer", "mèr")], { variantes: ["merveille"], famille: ["merveilleux", "émerveiller"] }),
   ]),
   e("e-374", "Ni entrer ni sortir", "Une {1} encercle le port ; les navires {2} restent à quai ; la {3} gagne la ville ; Napoléon voulut ainsi ruiner le {4} anglais ; Berlin-Ouest tint grâce au pont {5}.", "le blocus", ["blocus"], [
-    m(1, "flotte", [syn("escadre"), assoc("amiral")], { famille: ["flottille"] }),
+    m(1, "flotte", [syn("escadre"), inc("Palavas", "flots", "flot", "flot")], { famille: ["flottille"] }),
     m(2, "marchands", [syn("négociants"), inc("lundi", "mardi", "mar")], { variantes: ["marchand"], famille: ["marchandise", "marché", "marchander"] }),
     m(3, "disette", [syn("pénurie"), inc("neuf", "dix", "di")], { famille: [] }),
     m(4, "commerce", [syn("échanges"), inc("ressemble", "comme", "comm", "comme")], { famille: ["commerçant", "commercial", "commercer"] }),

@@ -168,7 +168,7 @@ export const LOT2_ENIGMES: Enigme[] = [
     solutionVariantes: ["ironie", "une ironie"],
     mots: [
       { rang: 1, reponse: "faux", mise: 2, famille: ["fausser", "fausseté", "faussaire", "falsifier", "faucher", "faucille"],
-        briques: [syn("erroné"), assoc("moissonneur", undefined, "homonyme")] },
+        briques: [syn("erroné"), assoc("moissonneur")] },
       { rang: 2, reponse: "vrai", mise: 2, famille: ["vérité", "véritable", "véridique", "vraiment", "vraisemblable", "avérer"],
         briques: [syn("exact"), precise(contraire("mensonger"), "exact amène aussi juste, correct, précis ; mensonger oriente vers la vérité")] },
       { rang: 3, reponse: "méthode", variantes: ["methode"], mise: 2, famille: ["méthodique", "méthodologie"],

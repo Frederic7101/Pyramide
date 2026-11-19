@@ -47,7 +47,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
     m(5, "calmer", [syn("apaiser"), inc("Abel", "Caïn", "ca", "ca")], { famille: ["calme", "calmant"] }),
   ]),
   e("e-530", "Un plat qui se mange froid", "Trahi, il ne pardonne pas l'{1} ; son {2} grandit au château d'If ; Monte-Cristo prépare ses {3} avec une froideur {4} : le {5} des traîtres sera exemplaire.", "la vengeance", ["vengeance", "la revanche"], [
-    m(1, "affront", [syn("outrage"), assoc("laver")], { famille: ["front", "affronter"] }),
+    m(1, "affront", [syn("outrage"), inc("Dreyfus", "affaire", "aff", "aff")], { famille: ["front", "affronter"] }),
     m(2, "ressentiment", [syn("rancœur"), inc("similitude", "ressemblance", "ressen", "ressem")], { famille: ["ressentir", "sentir", "sentiment"] }),
     m(3, "représailles", [syn("rétorsions"), inc("encore", "re", "re")], { variantes: ["represailles"] }),
     m(4, "implacable", [syn("inexorable"), inc("extérieur", "intérieur", "im", "in")]),
@@ -188,7 +188,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
   ]),
   e("e-550", "L'œil de la vigie", "Ses {1} rapprochent le {2} ; le capitaine y guette le {3} qui pointe à l'{4} ; il faut la {5} avant de la porter à son œil.", "la longue-vue", ["longue-vue", "longue vue", "la lunette", "lunette", "la lunette d'approche"], [
     m(1, "lentilles", [syn("verres"), inc("rapide", "lent", "len", "lent")], { variantes: ["lentille"] }),
-    m(2, "lointain", [syn("distant"), assoc("passé")], { famille: ["loin", "éloigner"] }),
+    m(2, "lointain", [syn("distant"), inc("près", "loin", "loin", "loin")], { famille: ["loin", "éloigner"] }),
     m(3, "corsaire", [syn("flibustier"), inc("âme", "corps", "cor")]),
     m(4, "horizon", [syn("perspective"), assoc("marin"), inc("argent", "or", "hor", "or")], { famille: ["horizontal"] }),
     m(5, "déployer", [syn("étendre"), inc("cube", "dé", "dé")], { variantes: ["deployer"], famille: ["ployer", "déploiement", "plier"] }),

@@ -74,7 +74,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
   ]),
   moyen("e-557", "Les trois coups", "Le {1} se lève ; sur la {2}, les {3} entrent ; une longue {4}, et la salle croule sous les {5}.", "le théâtre", ["théâtre", "theatre", "le theatre"], [
     m(1, "rideau", [syn("voilage"), inc("pleurer", "rire", "ri")], { famille: ["rideaux"] }),
-    m(2, "scène", [syn("planches"), assoc("ménage")], { variantes: ["scene"], famille: ["scénique", "scénario", "metteur"] }),
+    m(2, "scène", [syn("planches"), inc("connaît", "sait", "scè", "sè")], { variantes: ["scene"], famille: ["scénique", "scénario", "metteur"] }),
     m(3, "comédiens", [syn("acteurs"), inc("poule", "coq", "co", "coq")], { variantes: ["comédien", "comediens"], famille: ["comédie", "comique"] }),
     m(4, "tirade", [syn("monologue"), inc("tac", "tic", "ti", "tic")], { famille: ["tirer"] }),
     m(5, "applaudissements", [syn("ovation"), assoc("bravo")], { variantes: ["applaudissement"], famille: ["applaudir", "applaudimètre"] }),
@@ -145,7 +145,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
   moyen("e-567", "Au bout du monde, tout en haut", "Cette immense étendue de {1} flotte sur l'{2} ; l'{3} blanc y chasse le {4} ; mais le {5} la fait fondre.", "la banquise", ["banquise"], [
     m(1, "glace", [syn("miroir"), inc("tocsin", "glas", "gla", "glas")], { famille: ["glacier", "glacial", "glacer", "glaçon"] }),
     m(2, "océan", [assoc("Pacifique", "exemple"), inc("bas", "haut", "o", "au")], { variantes: ["ocean"], famille: ["océanique", "océanographie"] }),
-    m(3, "ours", [assoc("grizzli", "exemple"), assoc("miel")], { famille: ["ourson", "nounours", "ourse"] }),
+    m(3, "ours", [assoc("grizzli", "exemple"), inc("et", "ou", "ou", "ou")], { famille: ["ourson", "nounours", "ourse"] }),
     m(4, "phoque", [assoc("otarie", "voisin"), assoc("Bardot")]),
     m(5, "réchauffement", [assoc("climatique"), contraire("refroidissement")], { variantes: ["rechauffement"], famille: ["réchauffer", "chauffer", "chaud", "chaleur"] }),
   ]),
@@ -161,7 +161,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
     m(2, "soprano", [assoc("alto", "voisin"), inc("pelle", "seau", "so", "seau")], {}),
     m(3, "ténor", [assoc("baryton", "voisin"), inc("ses", "tes", "té", "tes")], { variantes: ["tenor"] }),
     m(4, "orchestre", [syn("formation"), inc("argent", "or", "or")], { famille: ["orchestrer", "orchestration"] }),
-    m(5, "acte", [assoc("scène"), assoc("notaire")], { famille: ["acteur", "action", "agir"] }),
+    m(5, "acte", [assoc("scène", "voisin"), assoc("Whoopi Goldberg", "autre")], { famille: ["acteur", "action", "agir"] }),
   ]),
   moyen("e-570", "Silence, on lit", "Sur les {1}, des milliers d'{2} attendent leurs {3} ; avec sa {4}, chacun emprunte pour un mois ; gare à l'{5} si on rend en retard !", "la bibliothèque", ["bibliothèque", "bibliotheque"], [
     m(1, "rayonnages", [syn("étagères"), inc("manta", "raie", "ray", "raie")], { variantes: ["rayonnage"], famille: ["rayon"] }),
@@ -219,7 +219,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(1, "zèle", [syn("ardeur"), assoc("excès")], { variantes: ["zele"], famille: ["zélé", "zélateur", "jalousie"] }),
     m(2, "intolérance", [syn("sectarisme"), inc("extérieur", "intérieur", "int", "int")], { variantes: ["intolerance"], famille: ["tolérance", "tolérer", "intolérant"] }),
     m(3, "exaltés", [syn("enflammés"), inc("divorcé", "ex", "ex", "ex")], { variantes: ["exalté", "exaltes"], famille: ["exalter", "exaltation"] }),
-    m(4, "croisade", [syn("campagne"), assoc("Jérusalem")], { famille: ["croisé", "croix", "croiser"] }),
+    m(4, "croisade", [syn("campagne"), inc("bosse", "creux", "cr", "cr")], { famille: ["croisé", "croix", "croiser"] }),
     m(5, "infidèles", [syn("mécréants"), inc("extérieur", "intérieur", "in", "in")], { variantes: ["infidèle", "infideles"], famille: ["fidèle", "fidélité", "infidélité"] }),
   ]),
   difficile("e-378", "Mourir de rire", "Dire « je meurs de faim » : une {1} voulue ; on {2} pour frapper l'{3} ; les {4} en abusent ; c'est tout l'inverse de l'{5}. Quelle est cette figure ?", "l'hyperbole", ["hyperbole"], [
@@ -287,8 +287,8 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
   ]),
   difficile("e-387", "Folie des grandeurs", "Il se croit {1}, accumule les {2}, fait ériger des {3} à sa gloire ; son {4} ne connaît pas de {5}. De quel trouble souffre-t-il ?", "la mégalomanie", ["mégalomanie", "megalomanie", "le mégalomane", "mégalomane"], [
     m(1, "génial", [syn("surdoué"), inc("Depardieu", "Gérard", "gé", "gé")], { variantes: ["genial"], famille: ["génie", "génialement", "ingénieux"] }),
-    m(2, "triomphes", [syn("victoires"), assoc("arc")], { variantes: ["triomphe"], famille: ["triompher", "triomphal", "triomphant"] }),
-    m(3, "statues", [syn("sculptures"), assoc("Liberté")], { variantes: ["statue"], famille: ["statuaire", "statuette"] }),
+    m(2, "triomphes", [syn("victoires"), inc("rangeons", "trions", "triom", "trion")], { variantes: ["triomphe"], famille: ["triompher", "triomphal", "triomphant"] }),
+    m(3, "statues", [syn("sculptures"), inc("INSEE", "statistiques", "stat", "stat")], { variantes: ["statue"], famille: ["statuaire", "statuette"] }),
     m(4, "ego", [syn("moi"), inc("ou", "et", "é", "et")], { variantes: ["égo"], famille: ["égoïsme", "égocentrique"] }),
     m(5, "limites", [syn("bornes"), inc("matelas", "lit", "li")], { variantes: ["limite"], famille: ["limiter", "illimité", "limitation"] }),
   ]),
@@ -315,7 +315,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
   ]),
   difficile("e-391", "Trouver ce qu'on ne cherchait pas", "Chercher la route des {1} et tomber sur l'Amérique : le {2} fait bien les choses ; cette {3} imprévue récompense la {4} d'un esprit {5}. Quelle est cette heureuse disposition ?", "la sérendipité", ["sérendipité", "serendipite"], [
     m(1, "épices", [syn("aromates"), inc("blé", "épi", "épi", "épi")], { variantes: ["épice", "epices"], famille: ["épicé", "épicer", "épicerie", "épicier"] }),
-    m(2, "hasard", [syn("fortune"), assoc("loterie")], { famille: ["hasardeux", "hasarder"] }),
+    m(2, "hasard", [syn("aléa")], { famille: ["hasardeux", "hasarder"] }),
     m(3, "trouvaille", [syn("découverte"), inc("gruyère", "trous", "trou", "trou")], { famille: ["trouver", "retrouver", "trouvère"] }),
     m(4, "curiosité", [syn("indiscrétion"), assoc("défaut")], { variantes: ["curiosite"], famille: ["curieux", "curieusement"] }),
     m(5, "ouvert", [contraire("fermé"), assoc("dimanche")], { famille: ["ouvrir", "ouverture", "ouvertement"] }),

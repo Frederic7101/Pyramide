@@ -75,7 +75,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(5, "piège", [syn("traquenard"), inc("main", "pied", "pié", "pied")], { variantes: ["piege"], famille: ["piéger", "pied"] }),
   ]),
   e("e-309", "Nature morte", "Un {1} posé près d'une {2} éteinte, un {3} renversé, des fleurs {4} : tout rappelle la {5} de la vie.", "une vanité", ["vanité", "la vanité", "vanite"], [
-    m(1, "crâne", [syn("tête"), assoc("Hamlet")], { variantes: ["crane"], famille: ["crânien"] }),
+    m(1, "crâne", [syn("tête"), inc("bosse", "creux", "cr", "cr")], { variantes: ["crane"], famille: ["crânien"] }),
     m(2, "bougie", [syn("chandelle"), inc("chèvre", "bouc", "bou", "bouc")]),
     m(3, "sablier", [assoc("clepsydre", "voisin"), inc("plage", "sable", "sabl", "sable")], { famille: ["sable", "sabler"] }),
     m(4, "fanées", [syn("flétries"), inc("maquillage", "fard", "fa")], { variantes: ["fanée", "fanés", "fané", "fanees"], famille: ["faner", "foin"] }),
@@ -84,7 +84,7 @@ export const LOT3_ENIGMES: Enigme[] = [
   e("e-310", "Obscure clarté", "Cette lueur qui tombe des {1} unit deux termes {2} ; cette figure de {3} cultive le {4} et ravit les amateurs de {5}.", "l'oxymore", ["oxymore", "un oxymore", "oxymoron"], [
     m(1, "étoiles", [syn("astres"), inc("hiver", "été", "ét", "ét")], { variantes: ["étoile", "etoiles"], famille: ["étoilé", "stellaire", "constellation"] }),
     m(2, "contradictoires", [syn("opposés"), inc("pour", "contre", "contr", "contre")], { variantes: ["contradictoire"], famille: ["contredire", "dire", "diction", "contradiction"] }),
-    m(3, "style", [syn("manière"), assoc("Flaubert")], { famille: ["styliste", "stylo", "stylet"] }),
+    m(3, "style", [syn("manière"), inc("Bic", "stylo", "styl", "styl")], { famille: ["styliste", "stylo", "stylet"] }),
     m(4, "paradoxe", [syn("antinomie"), assoc("Zénon"), inc("ombrelle", "parasol", "para")], { famille: ["doxa", "orthodoxe", "hétérodoxe"] }),
     m(5, "rhétorique", [syn("éloquence"), inc("do", "ré", "rhé", "ré")], { variantes: ["rhetorique"], famille: ["rhéteur"] }),
   ]),
@@ -176,7 +176,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(1, "princes", [syn("monarques"), inc("Antoine de Saint-Exupéry", "prince", "prin", "prince")], { variantes: ["prince"], famille: ["principauté", "principal"] }),
     m(2, "artistes", [syn("créateurs"), inc("septième", "art", "ar", "art")], { variantes: ["artiste"], famille: ["art", "artisan"] }),
     m(3, "fortune", [syn("richesse"), inc("faible", "fort", "for")], { famille: ["fortuné", "infortune"] }),
-    m(4, "statues", [syn("sculptures"), assoc("piédestal")], { variantes: ["statue"], famille: ["statuaire", "stature"] }),
+    m(4, "statues", [syn("sculptures"), inc("INSEE", "statistiques", "stat", "stat")], { variantes: ["statue"], famille: ["statuaire", "stature"] }),
     m(5, "déduction", [syn("abattement"), inc("challenge", "défi", "dé")], { variantes: ["deduction"], famille: ["déduire", "conduire", "réduire", "induire"] }),
   ]),
   e("e-324", "Comparaison sans comme", "Dire « l'{1} de la vie » pour la vieillesse : voilà une image {2} ; elle repose sur une {3} implicite ; les {4} en font un {5} du discours.", "une métaphore", ["métaphore", "metaphore", "la métaphore"], [
