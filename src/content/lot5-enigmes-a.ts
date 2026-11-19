@@ -1,5 +1,5 @@
 import type { Brique, Enigme, MotEnigme } from "../engine/types";
-import { assoc, contraire, decl, inc, precise, syn } from "./briques";
+import { assoc, contraire, inc, precise, syn } from "./briques";
 
 /**
  * Lot 5 A : 25 énigmes de niveau moyen (sciences, techniques, histoire, géographie, arts,
