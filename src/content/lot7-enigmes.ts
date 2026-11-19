@@ -109,7 +109,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
   ]),
   moyen("e-562", "La lance et l'écu", "Revêtu de son {1}, monté sur son {2}, il brille au {3} ; son {4} l'assiste ; il porte les couleurs de sa {5}.", "le chevalier", ["chevalier", "un chevalier"], [
     m(1, "armure", [syn("cuirasse"), inc("septième", "art", "ar", "art")], { famille: ["arme", "armer", "armée"] }),
-    m(2, "destrier", [syn("coursier"), assoc("galop")]),
+    m(2, "destrier", [syn("coursier"), inc("croquis", "dessin", "des", "des")]),
     m(3, "tournoi", [syn("joute"), inc("Eiffel", "tour", "tour")], { famille: ["tourner", "tour"] }),
     m(4, "écuyer", [assoc("valet", "voisin"), inc("Umberto", "Eco", "éc", "éco")], { variantes: ["ecuyer"], famille: ["écurie", "écu"] }),
     m(5, "dame", [syn("demoiselle"), assoc("échecs")], { famille: ["madame", "damer"] }),
@@ -218,12 +218,12 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
   difficile("e-377", "Aveuglement", "Un {1} sans bornes, une {2} absolue : ses adeptes, {3}, mènent leur {4} contre les {5}. Voltaire le combattit toute sa vie. Quelle est cette passion ?", "le fanatisme", ["fanatisme", "le fanatique", "fanatique"], [
     m(1, "zèle", [syn("ardeur"), assoc("excès")], { variantes: ["zele"], famille: ["zélé", "zélateur", "jalousie"] }),
     m(2, "intolérance", [syn("sectarisme"), inc("extérieur", "intérieur", "int", "int")], { variantes: ["intolerance"], famille: ["tolérance", "tolérer", "intolérant"] }),
-    m(3, "exaltés", [syn("enflammés")], { variantes: ["exalté", "exaltes"], famille: ["exalter", "exaltation"] }),
+    m(3, "exaltés", [syn("enflammés"), inc("divorcé", "ex", "ex", "ex")], { variantes: ["exalté", "exaltes"], famille: ["exalter", "exaltation"] }),
     m(4, "croisade", [syn("campagne"), assoc("Jérusalem")], { famille: ["croisé", "croix", "croiser"] }),
     m(5, "infidèles", [syn("mécréants"), inc("extérieur", "intérieur", "in", "in")], { variantes: ["infidèle", "infideles"], famille: ["fidèle", "fidélité", "infidélité"] }),
   ]),
   difficile("e-378", "Mourir de rire", "Dire « je meurs de faim » : une {1} voulue ; on {2} pour frapper l'{3} ; les {4} en abusent ; c'est tout l'inverse de l'{5}. Quelle est cette figure ?", "l'hyperbole", ["hyperbole"], [
-    m(1, "exagération", [syn("outrance"), assoc("Marseillais")], { variantes: ["exageration"], famille: ["exagérer", "exagéré"] }),
+    m(1, "exagération", [syn("outrance"), inc("divorcé", "ex", "ex", "ex")], { variantes: ["exageration"], famille: ["exagérer", "exagéré"] }),
     m(2, "amplifie", [syn("grossit"), inc("volt", "ampère", "amp", "amp")], { famille: ["amplifier", "ampleur", "ample", "ampli", "amplificateur"] }),
     m(3, "auditoire", [syn("public"), inc("bas", "haut", "au", "au")], { famille: ["auditeur", "audition", "audience", "audible"] }),
     m(4, "publicitaires", [syn("annonceurs"), inc("voulu", "pu", "pu")], { variantes: ["publicitaire"], famille: ["publicité", "public", "publier"] }),
@@ -248,7 +248,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(2, "expérience", [syn("vécu"), inc("divorcé", "ex", "ex")], { variantes: ["experience"], famille: ["expérimenter", "expérimental", "expert"] }),
     m(3, "sens", [assoc("odorat", "exemple"), inc("hémoglobine", "sang", "sen", "sang")], { famille: ["sensation", "sensible", "sentir", "sensoriel"] }),
     m(4, "idées", [syn("pensées"), assoc("noires")], { variantes: ["idée", "idees"], famille: ["idéal", "idéologie"] }),
-    m(5, "feuille", [syn("page"), assoc("arbre")], { famille: ["feuillage", "feuillet", "effeuiller"] }),
+    m(5, "feuille", [syn("page"), inc("flamme", "feu", "feu", "feu")], { famille: ["feuillage", "feuillet", "effeuiller"] }),
   ]),
   difficile("e-382", "Tout blanc ou tout noir", "Le monde partagé entre le {1} et le {2}, la {3} et les {4} : une vision bien {5}. Quelle est-elle ?", "le manichéisme", ["manichéisme", "manicheisme", "manichéen", "le manichéen"], [
     m(1, "bien", [syn("correctement"), assoc("être")], { famille: ["bienfait", "bienveillant", "bénéfique"] }),
@@ -310,7 +310,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(1, "lettre", [syn("missive"), inc("beau", "laid", "le", "lai")], { variantes: ["lettres"], famille: ["lettré", "illettré", "littéral"] }),
     m(2, "couleur", [syn("teinte"), inc("nuque", "cou", "cou")], { famille: ["coloré", "colorier", "coloris", "décolorer"] }),
     m(3, "sensations", [syn("impressions"), inc("hémoglobine", "sang", "sen", "sang")], { variantes: ["sensation"], famille: ["sens", "sensible", "sensoriel", "sentir"] }),
-    m(4, "voit", [syn("aperçoit"), assoc("aveugle")], { famille: ["voir", "vision", "visible", "vue"] }),
+    m(4, "voit", [syn("aperçoit"), inc("tessiture", "voix", "voi", "voix")], { famille: ["voir", "vision", "visible", "vue"] }),
     m(5, "formes", [syn("silhouettes"), inc("faible", "fort", "for")], { variantes: ["forme"], famille: ["former", "formel", "déformer"] }),
   ]),
   difficile("e-391", "Trouver ce qu'on ne cherchait pas", "Chercher la route des {1} et tomber sur l'Amérique : le {2} fait bien les choses ; cette {3} imprévue récompense la {4} d'un esprit {5}. Quelle est cette heureuse disposition ?", "la sérendipité", ["sérendipité", "serendipite"], [
@@ -380,7 +380,7 @@ export const LOT7_ENIGMES_DIFFICILE: Enigme[] = [
     m(1, "mensonges", [syn("bobards"), inc("rêves", "songes", "songes", "songe", "fin")], { variantes: ["mensonge"], famille: ["mentir", "menteur", "mensonger"] }),
     m(2, "exploits", [syn("prouesses"), inc("divorcé", "ex", "ex")], { variantes: ["exploit"], famille: ["exploiter", "exploitation"] }),
     m(3, "naïfs", [syn("crédules"), assoc("peintres")], { variantes: ["naïf", "naifs"], famille: ["naïveté", "naïvement", "natif"] }),
-    m(4, "imagination", [syn("fantaisie"), assoc("pouvoir")], { famille: ["imaginer", "image", "imaginaire"] }),
+    m(4, "imagination", [syn("fantaisie"), inc("Brabançonne", "hymne", "im", "hym")], { famille: ["imaginer", "image", "imaginaire"] }),
     m(5, "maladive", [syn("pathologique"), inc("papa", "maman", "ma")], { variantes: ["maladif"], famille: ["malade", "maladie", "maladivement"] }),
   ]),
 ];

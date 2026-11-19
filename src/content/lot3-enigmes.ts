@@ -204,7 +204,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(1, "horloge", [syn("pendule"), inc("argent", "or", "hor", "or")], { famille: ["horaire", "heure", "horlogerie"] }),
     m(2, "heures", [assoc("minutes", "voisin"), inc("minute", "heure", "heure")], { variantes: ["heure"], famille: ["horaire", "horloge"] }),
     m(3, "eau", [assoc("liquide", "genre"), inc("bas", "haut", "eau", "hau")], { famille: ["aqueux", "aquarium", "aquatique"] }),
-    m(4, "vase", [syn("récipient"), assoc("Soissons")], { famille: ["vaisseau", "vaisselle"] }),
+    m(4, "vase", [syn("récipient"), assoc("soliflore", "exemple")], { famille: ["vaisseau", "vaisselle"] }),
     m(5, "tribunaux", [syn("juridictions"), assoc("verdict"), inc("Iseut", "Tristan", "tri")], { variantes: ["tribunal"], famille: ["tribun", "tribune", "tribu"] }),
   ]),
   e("e-328", "Disque des astres", "Ce disque de {1} servait à mesurer la {2} des étoiles ; les {3} arabes le perfectionnèrent ; les {4} l'emportaient pour faire le {5}.", "l'astrolabe", ["astrolabe", "un astrolabe"], [
@@ -212,7 +212,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(2, "hauteur", [syn("altitude"), inc("bas", "haut", "hau")], { famille: ["haut", "hausser", "exhausser"] }),
     m(3, "savants", [syn("érudits"), inc("ta", "sa", "sa")], { variantes: ["savant"], famille: ["savoir"] }),
     m(4, "pilotes", [syn("timoniers"), inc("face", "pile", "pil")], { variantes: ["pilote"], famille: ["piloter", "pilotage"] }),
-    m(5, "point", [syn("position"), assoc("virgule")], { famille: ["pointe", "pointu", "ponctuel", "ponctuation"] }),
+    m(5, "point", [syn("position"), inc("pixel", "point", "poin", "point")], { famille: ["pointe", "pointu", "ponctuel", "ponctuation"] }),
   ]),
   e("e-329", "Bernin et Borromini", "Cet art de la {1} aime les {2} et les colonnes {3} ; il cultive le {4} et le goût de l'{5}.", "le baroque", ["baroque", "l'art baroque"], [
     m(1, "profusion", [syn("abondance"), inc("élève", "prof", "prof")], { famille: ["fusion", "effusion", "fondre"] }),
@@ -299,7 +299,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(5, "vanité", [syn("fatuité"), inc("vient", "va", "va")], { variantes: ["vanite"], famille: ["vain", "vainement", "évanouir"] }),
   ]),
   e("e-341", "Coup de dés", "Ni {1} ni calcul : seule la {2} décide ; la {3} sourit aux audacieux ; le joueur invoque sa bonne {4} et redoute la {5}.", "le hasard", ["hasard"], [
-    m(1, "destin", [syn("sort"), assoc("Parques")], { famille: ["destinée", "destiner", "destination"] }),
+    m(1, "destin", [syn("sort"), inc("croquis", "dessin", "des", "des")], { famille: ["destinée", "destiner", "destination"] }),
     m(2, "chance", [syn("veine"), inc("Élysées", "Champs", "chan", "champ")]),
     m(3, "fortune", [syn("aubaine"), inc("faible", "fort", "for")], { famille: ["fortuné", "infortune"] }),
     m(4, "étoile", [syn("astre"), inc("hiver", "été", "ét", "ét")], { variantes: ["etoile"], famille: ["étoilé", "stellaire"] }),
@@ -335,7 +335,7 @@ export const LOT3_ENIGMES: Enigme[] = [
   ]),
   e("e-346", "Ce qui était écrit", "Les {1} jouent des mortels ; nul n'échappe à son {2} ; l'oracle l'avait {3} ; la {4} s'acharne, et le héros {5} n'y peut rien.", "la fatalité", ["fatalité", "fatalite"], [
     m(1, "dieux", [contraire("hommes"), assoc("Olympe")], { variantes: ["dieu"], famille: ["divin", "divinité", "déesse"] }),
-    m(2, "destin", [syn("sort"), assoc("Parques")], { famille: ["destinée", "destiner"] }),
+    m(2, "destin", [syn("sort"), inc("croquis", "dessin", "des", "des")], { famille: ["destinée", "destiner"] }),
     m(3, "prédit", [syn("annoncé"), inc("champs", "prés", "pré")], { variantes: ["prédite", "predit"], famille: ["prédire", "dire", "prédiction"] }),
     m(4, "malédiction", [syn("imprécation"), assoc("Toutankhamon"), inc("valise", "malle", "mal")], { variantes: ["malediction"], famille: ["maudire", "dire", "diction", "bénédiction"] }),
     m(5, "tragique", [contraire("comique"), assoc("Sophocle")], { famille: ["tragédie", "tragédien"] }),

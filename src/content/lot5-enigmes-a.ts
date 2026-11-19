@@ -126,7 +126,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(1, "injecter", [syn("inoculer"), inc("extérieur", "intérieur", "in", "in")], { famille: ["injection", "jeter"] }),
     m(2, "virus", [assoc("microbe", "voisin"), inc("mort", "vie", "vi", "vie")], { famille: ["viral", "virulent"] }),
     m(3, "anticorps", [assoc("défenses", "voisin"), inc("pro", "anti", "anti")], { famille: ["corps", "corporel"] }),
-    m(4, "immunité", [syn("protection"), assoc("parlementaire")], { variantes: ["immunite"], famille: ["immunisé", "immuniser", "immun"] }),
+    m(4, "immunité", [syn("protection"), inc("Brabançonne", "hymne", "im", "hym")], { variantes: ["immunite"], famille: ["immunisé", "immuniser", "immun"] }),
     m(5, "épidémie", [assoc("peste", "exemple"), assoc("contagion"), inc("blé", "épi", "épi")], { variantes: ["epidemie"], famille: ["épidémique", "endémie"] }),
   ]),
   e("e-517", "L'œil de Leeuwenhoek", "Sous l'{1}, une {2} de verre révèle des {3} ; on règle la {4} et le {5}.", "le microscope", ["microscope"], [
@@ -160,7 +160,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
   e("e-521", "Avant le parlant", "Pas de {1} : des {2} s'affichent entre les plans ; un {3} accompagne l'image ; Chaplin y triomphe en {4} ; l'arrivée du son le rendit {5}.", "le film muet", ["film muet", "le cinéma muet", "cinéma muet", "le muet"], [
     m(1, "dialogues", [syn("conversations"), inc("neuf", "dix", "di", "dix")], { variantes: ["dialogue"], famille: ["dialoguer", "dialoguiste"] }),
     m(2, "cartons", [syn("boîtes"), inc("bus", "car", "car")], { variantes: ["carton"], famille: ["cartonner", "cartonnage"] }),
-    m(3, "pianiste", [assoc("musicien", "genre"), assoc("Polanski")], { famille: ["piano"] }),
+    m(3, "pianiste", [assoc("musicien", "genre"), inc("mamelle", "pis", "pi", "pis")], { famille: ["piano"] }),
     m(4, "vagabond", [syn("clochard"), inc("vient", "va", "va")], { famille: ["vagabonder", "vagabondage"] }),
     m(5, "obsolète", [syn("dépassé"), assoc("technologie"), inc("entrave", "obstacle", "obs")], { variantes: ["obsolete"], famille: ["obsolescence"] }),
   ]),

@@ -81,7 +81,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(1, "grains", [syn("semences"), assoc("sablier")], { variantes: ["grain"], famille: ["granulé", "grainetier"] }),
     m(2, "moulin", [syn("broyeur"), inc("dur", "mou", "mou")], { famille: ["moudre", "moulure", "meunier"] }),
     m(3, "poudre", [syn("poussière"), assoc("canon")], { famille: ["poudrer", "poudrier", "saupoudrer"] }),
-    m(4, "tasse", [assoc("soucoupe", "paire"), assoc("thé")], { famille: ["tassée"] }),
+    m(4, "tasse", [assoc("soucoupe", "paire"), inc("ma", "ta", "ta", "ta")], { famille: ["tassée"] }),
     m(5, "odeur", [syn("senteur"), inc("fémur", "os", "o", "o")], { variantes: ["odeurs"], famille: ["odorat", "odorant"] }),
   ]),
   moyen("e-584", "Le jardin sous verre", "Sous les {1} vitrés, la {2} reste douce ; on y protège les {3} fragiles et les {4} exotiques ; une bonne {5} évite la moisissure.", "la serre", ["serre", "une serre"], [
@@ -169,7 +169,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(5, "bassin", [syn("réservoir"), inc("haut", "bas", "ba")], { famille: ["bassine"] }),
   ]),
   moyen("e-596", "Promenade sous les arbres", "Sous les {1}, la {2} tapisse le sol ; les {3} poussent au pied des {4} ; un {5} détale.", "la forêt", ["forêt", "foret", "les bois", "bois"], [
-    m(1, "feuillages", [syn("frondaisons"), assoc("automne")], { variantes: ["feuillage"], famille: ["feuille", "feuillu"] }),
+    m(1, "feuillages", [syn("frondaisons"), inc("flamme", "feu", "feu", "feu")], { variantes: ["feuillage"], famille: ["feuille", "feuillu"] }),
     m(2, "mousse", [syn("écume"), inc("dur", "mou", "mou")], { famille: ["mousser", "mousseux"] }),
     m(3, "champignons", [assoc("cèpes", "exemple"), inc("Élysées", "Champs", "champ", "champ")], { variantes: ["champignon"] }),
     m(4, "chênes", [assoc("glands", "voisin"), inc("maillon", "chaîne", "chênes", "chaîne")], { variantes: ["chêne", "chenes"], famille: ["chênaie"] }),
@@ -238,7 +238,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
     m(1, "absurde", [syn("insensé"), inc("curé", "abbé", "ab")], { famille: ["absurdité"] }),
     m(2, "liberté", [syn("indépendance"), inc("matelas", "lit", "li")], { variantes: ["liberte"], famille: ["libre", "libérer", "libération"] }),
     m(3, "choix", [syn("option"), assoc("embarras")], { famille: ["choisir"] }),
-    m(4, "destin", [syn("sort"), assoc("Parques")], { famille: ["destinée", "destiner", "destination"] }),
+    m(4, "destin", [syn("sort"), inc("croquis", "dessin", "des", "des")], { famille: ["destinée", "destiner", "destination"] }),
     m(5, "angoisse", [syn("anxiété"), inc("bissextile", "an", "an", "an")], { famille: ["angoisser", "angoissant", "angoissé"] }),
   ]),
   difficile("e-456", "Les ténèbres contre les Lumières", "Il combat la {1}, brûle les {2}, entretient l'{3} et la {4} ; il redoute l'{5} du peuple. Quelle est cette attitude ?", "l'obscurantisme", ["obscurantisme", "obscurantiste"], [
@@ -369,7 +369,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
   ]),
   difficile("e-474", "La peur de l'autre", "Il se méfie de l'{1}, rejette les {2}, veut fermer les {3} ; nourri de {4}, il prône le {5} sur soi. Quelle est cette attitude ?", "la xénophobie", ["xénophobie", "xenophobie", "le xénophobe", "xénophobe"], [
     m(1, "étranger", [syn("inconnu"), inc("hiver", "été", "ét", "ét")], { variantes: ["etranger"], famille: ["étrange", "étrangeté"] }),
-    m(2, "immigrés", [syn("migrants"), assoc("clandestins")], { variantes: ["immigré", "immigres"], famille: ["immigration", "émigré", "immigrer"] }),
+    m(2, "immigrés", [syn("migrants"), inc("Brabançonne", "hymne", "im", "hym")], { variantes: ["immigré", "immigres"], famille: ["immigration", "émigré", "immigrer"] }),
     m(3, "frontières", [syn("lisières"), assoc("douane")], { variantes: ["frontière", "frontieres"], famille: ["frontalier"] }),
     m(4, "préjugés", [syn("stéréotypes"), inc("champs", "prés", "pré")], { variantes: ["préjugé", "prejuges"], famille: ["juger", "jugement"] }),
     m(5, "repli", [syn("retraite"), inc("encore", "re", "re")], { famille: ["replier", "plier"] }),

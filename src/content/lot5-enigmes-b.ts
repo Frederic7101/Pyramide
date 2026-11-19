@@ -114,7 +114,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
     m(2, "chant", [syn("mélodie"), inc("Élysées", "Champs", "chan", "champ")], { famille: ["chanter", "chanson", "chanteur"] }),
     m(3, "charmer", [syn("envoûter"), inc("tank", "char", "char")], { famille: ["charme", "charmant", "charmeur"] }),
     m(4, "matelots", [syn("marins"), assoc("rayures"), inc("papa", "maman", "ma")], { variantes: ["matelot"] }),
-    m(5, "queue", [syn("file"), assoc("comète")]),
+    m(5, "queue", [syn("file"), inc("coccyx", "queue", "queue", "queue")]),
   ]),
   e("e-540", "Gardien du trésor", "Tapi dans sa {1}, il déploie ses {2} et crache des {3} ; seul un {4} pourra le {5}.", "le dragon", ["dragon"], [
     m(1, "caverne", [syn("grotte"), inc("Abel", "Caïn", "ca", "ca")], { famille: ["cave", "caveau"] }),
@@ -128,7 +128,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
     m(2, "cercueil", [syn("sarcophage"), inc("biche", "cerf", "cer", "cerf")]),
     m(3, "ail", [assoc("échalote", "voisin"), inc("ouille", "aïe", "ai", "aï")]),
     m(4, "aube", [syn("aurore"), inc("bas", "haut", "au", "au")], { famille: ["aubade"] }),
-    m(5, "pieu", [syn("piquet"), assoc("lit", "autre")]),
+    m(5, "pieu", [syn("piquet"), inc("mamelle", "pis", "pi", "pis")]),
   ]),
   e("e-542", "La dame de Cluny", "Sur la {1}, elle incarne la {2} ; seule une {3} peut l'apprivoiser ; ce cheval {4} à une seule défense est un animal {5}.", "la licorne", ["licorne"], [
     m(1, "tapisserie", [syn("tenture"), inc("ma", "ta", "ta")], { famille: ["tapis", "tapissier", "tapisser"] }),

@@ -34,7 +34,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
   ]),
   e("e-428", "Tchou-tchou !", "Sur le {1}, on attend en regardant l'horloge ; il arrive sur la {2} ; on monte dans un {3} ; le {4} vérifie les {5}.", "le train", ["train", "un train"], [
     m(1, "quai", [syn("embarcadère"), inc("Montréal", "Québec", "quai", "qué")], { variantes: ["quais"] }),
-    m(2, "voie", [syn("chemin"), assoc("ferrée")], { famille: ["voyage", "voirie"] }),
+    m(2, "voie", [syn("chemin"), inc("tessiture", "voix", "voi", "voix")], { famille: ["voyage", "voirie"] }),
     m(3, "wagon", [syn("voiture"), assoc("compartiment"), inc("taureau", "vache", "wa", "va")]),
     m(4, "contrôleur", [syn("inspecteur"), assoc("amende"), inc("pour", "contre", "contr")], { variantes: ["controleur", "contrôleuse"], famille: ["contrôle", "contrôler"] }),
     m(5, "billets", [syn("tickets"), assoc("banque")], { variantes: ["billet"], famille: ["billetterie"] }),
@@ -42,7 +42,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
   e("e-429", "Le jeu des Provençaux", "Sur la place du village, on lance le {1}, puis les {2} ; on choisit de {3} ou de {4} ; la partie se termine à l'heure de l'{5}.", "la pétanque", ["pétanque", "petanque"], [
     m(1, "cochonnet", [syn("bouchon"), inc("poule", "coq", "co")]),
     m(2, "boules", [assoc("billes", "voisin"), inc("Bill", "Boule", "boul")], { variantes: ["boule"], famille: ["bouler", "boulet", "bouliste"] }),
-    m(3, "pointer", [syn("désigner"), assoc("index")], { famille: ["pointe", "pointeur", "point"] }),
+    m(3, "pointer", [syn("désigner"), inc("pixel", "point", "poin", "point")], { famille: ["pointe", "pointeur", "point"] }),
     m(4, "tirer", [contraire("pousser"), assoc("pistolet"), inc("tac", "tic", "ti")], { famille: ["tir", "tireur", "tiroir"] }),
     m(5, "apéritif", [assoc("pastis", "exemple"), assoc("olives")], { variantes: ["aperitif"], famille: ["apéro"] }),
   ]),
@@ -145,7 +145,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(5, "trapèze", [assoc("losange", "voisin"), inc("Nelson", "Trafalgar", "tra", "tra")], { variantes: ["trapeze"], famille: ["trapéziste"] }),
   ]),
   e("e-444", "Talons et semelles", "On la choisit à sa {1} ; on serre ses {2} ; on la cire pour la faire {3} ; le {4} la répare ; Cendrillon en perdit une, de {5}.", "la chaussure", ["chaussure", "une chaussure", "le soulier", "soulier"], [
-    m(1, "pointure", [syn("taille"), assoc("quarante-deux")]),
+    m(1, "pointure", [syn("taille"), inc("pixel", "point", "poin", "point")]),
     m(2, "lacets", [syn("cordons"), inc("sol", "la", "la")], { variantes: ["lacet"], famille: ["lacer", "délacer", "lacis"] }),
     m(3, "briller", [syn("luire"), inc("Bardot", "Brigitte", "bri")], { variantes: ["brille"], famille: ["brillant", "brillance"] }),
     m(4, "cordonnier", [assoc("bottier", "voisin"), inc("âme", "corps", "cor")], { famille: ["cordonnerie"] }),
@@ -156,7 +156,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(2, "ticket", [syn("billet"), inc("tac", "tic", "tic")], { variantes: ["tickets"] }),
     m(3, "rame", [assoc("aviron", "voisin"), inc("surmulot", "rat", "ra", "rat")], { famille: ["ramer", "rameur"] }),
     m(4, "station", [syn("arrêt"), inc("Liberté", "statue", "sta")], { famille: ["stationner", "stationnement", "stationnaire"] }),
-    m(5, "pointe", [syn("extrémité"), assoc("affluence")], { famille: ["point", "pointu", "pointer"] }),
+    m(5, "pointe", [syn("extrémité"), inc("pixel", "point", "poin", "point")], { famille: ["point", "pointu", "pointer"] }),
   ]),
   e("e-446", "Jeu, set et match", "Sur le {1} en terre battue, le joueur frappe la {2} avec sa {3} ; elle doit passer au-dessus du {4} ; un {5} gagnant, et le point est marqué.", "le tennis", ["tennis"], [
     m(1, "court", [syn("terrain"), inc("marcher", "courir", "cour")]),

@@ -100,7 +100,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
     m(1, "carapace", [syn("cuirasse"), inc("rond", "carré", "car")]),
     m(2, "écailles", [assoc("plumes", "voisin"), assoc("serpent"), inc("Umberto", "Eco", "éc", "éco")], { variantes: ["écaille", "ecailles"], famille: ["écailler", "écaillé"] }),
     m(3, "cent", [assoc("quatre-vingt-dix-neuf", "voisin"), inc("avec", "sans", "cent", "sans")], { famille: ["centaine", "centenaire", "centième", "centime", "pourcentage"] }),
-    m(4, "feuilles", [assoc("branches", "voisin"), assoc("automne")], { variantes: ["feuille"], famille: ["feuillage", "feuillu", "effeuiller"] }),
+    m(4, "feuilles", [assoc("branches", "voisin"), inc("flamme", "feu", "feu", "feu")], { variantes: ["feuille"], famille: ["feuillage", "feuillu", "effeuiller"] }),
     m(5, "lièvre", [assoc("lapin", "voisin"), inc("attachait", "liait", "liè", "liait")], { variantes: ["lievre"], famille: ["levraut"] }),
   ]),
   e("e-413", "Chandeleur", "On mélange la {1}, les œufs et le {2}, on verse la {3} dans la {4} bien chaude, puis on la fait {5} en l'air.", "la crêpe", ["crêpe", "crepe", "une crêpe", "les crêpes"], [
@@ -128,7 +128,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
     m(1, "bonds", [syn("sauts"), inc("mauvais", "bon", "bon")], { variantes: ["bond"], famille: ["bondir", "rebondir", "rebond"] }),
     m(2, "petit", [syn("rejeton"), assoc("Poucet"), inc("grand", "petit", "petit")], { famille: ["petitesse", "rapetisser"] }),
     m(3, "poche", [assoc("sac", "voisin"), assoc("pantalon"), inc("cochon", "porc", "po", "porc")], { famille: ["pochette", "empocher", "pocher"] }),
-    m(4, "queue", [assoc("tête", "paire"), assoc("comète")], { famille: ["caudal"] }),
+    m(4, "queue", [assoc("tête", "paire"), inc("coccyx", "queue", "queue", "queue")], { famille: ["caudal"] }),
     m(5, "boxeur", [assoc("Tyson", "exemple"), inc("bière", "bock", "bo", "bock")], { famille: ["boxe", "boxer"] }),
   ]),
   e("e-417", "Pluie sur commande", "Le {1} le remplit au {2}, le porte par son {3} et, grâce à sa {4} percée de trous, arrose ses {5}.", "l'arrosoir", ["arrosoir", "un arrosoir"], [
