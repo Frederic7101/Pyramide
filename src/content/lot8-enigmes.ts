@@ -148,7 +148,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(5, "règle", [syn("loi"), inc("manta", "raie", "rè", "raie")], { variantes: ["regle"], famille: ["régler", "règlement", "régulier"] }),
   ]),
   moyen("e-593", "Gueules noires", "Il descend au fond du {1} ; sa {2} éclaire la {3} ; il abat le {4} au pic et redoute le {5}.", "le mineur", ["mineur", "la mine", "mine"], [
-    m(1, "puits", [assoc("seau", "voisin"), inc("voulu", "pu", "pu", "pu")]),
+    m(1, "puits", [assoc("seau", "voisin"), inc("ensuite", "puis", "puits", "puis")]),
     m(2, "lampe", [syn("lanterne"), inc("rapide", "lent", "lam", "lent")], { famille: ["lampadaire", "lampion"] }),
     m(3, "galerie", [syn("souterrain"), inc("courtois", "galant", "gal")], { famille: ["galeriste"] }),
     m(4, "charbon", [syn("houille"), inc("tank", "char", "char")], { famille: ["charbonnier", "charbonnage"] }),

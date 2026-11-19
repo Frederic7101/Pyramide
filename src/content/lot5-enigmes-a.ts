@@ -35,7 +35,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(1, "faîte", [syn("sommet"), inc("Clochette", "fée", "faî", "fée")], { variantes: ["faite"] }),
     m(2, "tige", [syn("tringle"), inc("tac", "tic", "ti", "tic")]),
     m(3, "foudre", [syn("éclair"), inc("dingue", "fou", "fou")], { famille: ["foudroyer", "foudroyant"] }),
-    m(4, "câble", [syn("filin"), assoc("télévision")], { variantes: ["cable"], famille: ["câbler", "câblage"] }),
+    m(4, "câble", [syn("filin"), inc("Dino Buzzati", "K", "câ", "ka")], { variantes: ["cable"], famille: ["câbler", "câblage"] }),
     m(5, "incendie", [syn("brasier"), inc("extérieur", "intérieur", "in", "in")], { famille: ["incendier", "incendiaire"] }),
   ]),
   e("e-504", "La Bible à quarante-deux lignes", "Des {1} mobiles coulés dans un {2}, une {3} à vis et de l'{4} grasse : l'atelier de Mayence fit du {5} un bien partagé.", "l'imprimerie", ["imprimerie", "l'impression", "impression"], [

@@ -63,7 +63,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
     m(2, "torpilles", [assoc("obus"), inc("raison", "tort", "tor")], { variantes: ["torpille"], famille: ["torpiller", "torpilleur"] }),
     m(3, "coque", [syn("carène"), inc("poule", "coq", "co", "coq")], { famille: ["coquille", "coquillage"] }),
     m(4, "équipage", [syn("matelots"), inc("cheval", "équidé", "équi", "équi")], { variantes: ["equipage"], famille: ["équipe", "équiper", "équipement"] }),
-    m(5, "plongée", [syn("immersion"), assoc("palmes")], { variantes: ["plongee"], famille: ["plonger", "plongeur", "plongeon"] }),
+    m(5, "plongée", [syn("immersion"), inc("saturnisme", "plomb", "plon", "plomb")], { variantes: ["plongee"], famille: ["plonger", "plongeur", "plongeon"] }),
   ]),
   moyen("e-556", "L'antre de Vulcain", "Sur l'{1}, le {2} frappe le {3} rougi ; le {4} attise les braises et les {5} jaillissent.", "la forge", ["forge", "une forge"], [
     m(1, "enclume", [assoc("étau", "voisin"), inc("bissextile", "an", "en", "an")]),
@@ -132,7 +132,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
     m(1, "plateau", [syn("estrade"), inc("assiette", "plat", "pla", "plat")], { famille: ["plat", "plateaux"] }),
     m(2, "chevaux", [syn("montures"), inc("perruque", "cheveux", "chev", "chev")], { variantes: ["cheval"], famille: ["chevalin", "chevalier", "chevaucher"] }),
     m(3, "musique", [syn("mélodie"), inc("Berlin", "mur", "mu", "mu")], { famille: ["musical", "musicien"] }),
-    m(4, "pompon", [assoc("bonnet"), assoc("marin")], { famille: ["pomponner"] }),
+    m(4, "pompon", [assoc("bonnet", "voisin"), inc("Avignon", "pont", "pom", "pont")], { famille: ["pomponner"] }),
     m(5, "tour", [syn("rotation"), inc("Eiffel", "tour", "tour")], { famille: ["tourner", "tournée", "tourelle"] }),
   ]),
   moyen("e-566", "Grasse", "Dans un {1} de cristal, une {2} de rose ; ses {3} de tête s'envolent ; un {4} l'a composé ; il laisse un {5} derrière lui.", "le parfum", ["parfum", "un parfum"], [
@@ -143,7 +143,7 @@ export const LOT7_ENIGMES_MOYEN: Enigme[] = [
     m(5, "sillage", [syn("trace"), inc("la", "si", "si")], { famille: ["sillon", "sillonner"] }),
   ]),
   moyen("e-567", "Au bout du monde, tout en haut", "Cette immense étendue de {1} flotte sur l'{2} ; l'{3} blanc y chasse le {4} ; mais le {5} la fait fondre.", "la banquise", ["banquise"], [
-    m(1, "glace", [syn("miroir"), assoc("vanille")], { famille: ["glacier", "glacial", "glacer", "glaçon"] }),
+    m(1, "glace", [syn("miroir"), inc("tocsin", "glas", "gla", "glas")], { famille: ["glacier", "glacial", "glacer", "glaçon"] }),
     m(2, "océan", [assoc("Pacifique", "exemple"), inc("bas", "haut", "o", "au")], { variantes: ["ocean"], famille: ["océanique", "océanographie"] }),
     m(3, "ours", [assoc("grizzli", "exemple"), assoc("miel")], { famille: ["ourson", "nounours", "ourse"] }),
     m(4, "phoque", [assoc("otarie", "voisin"), assoc("Bardot")]),

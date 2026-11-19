@@ -106,7 +106,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
   e("e-413", "Chandeleur", "On mélange la {1}, les œufs et le {2}, on verse la {3} dans la {4} bien chaude, puis on la fait {5} en l'air.", "la crêpe", ["crêpe", "crepe", "une crêpe", "les crêpes"], [
     m(1, "farine", [assoc("semoule", "voisin"), inc("blague", "farce", "far")], { famille: ["fariner", "enfariné", "farineux"] }),
     m(2, "lait", [assoc("crème", "voisin"), inc("beau", "laid", "lai")], { famille: ["laitier", "laiterie", "allaiter", "laitue", "lacté", "lactose"] }),
-    m(3, "pâte", [syn("préparation"), inc("Noël", "Pâques", "pâ", "pâ")], { variantes: ["pate"], famille: ["pâtisserie", "pâtissier", "pâté", "pâtée"] }),
+    m(3, "pâte", [syn("préparation"), assoc("Panzani", "marque")], { variantes: ["pate"], famille: ["pâtisserie", "pâtissier", "pâté", "pâtée"] }),
     m(4, "poêle", [assoc("casserole", "voisin"), inc("pomme", "poire", "poê", "poi")], { variantes: ["poele"], famille: ["poêlon", "poêlée"] }),
     m(5, "sauter", [syn("bondir"), inc("pelle", "seau", "sau", "seau")], { famille: ["saut", "sautiller", "sauterelle", "sauteur"] }),
   ]),
