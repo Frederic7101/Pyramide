@@ -93,7 +93,7 @@ export const LOT4A_ENIGMES: Enigme[] = [
     m(1, "appareil", [syn("machine"), assoc("photo"), inc("disparaître", "apparaître", "appar")], { famille: ["appareiller", "pareil"] }),
     m(2, "poussière", [assoc("cendre", "voisin"), assoc("plumeau"), inc("index", "pouce", "pous", "pouc")], { variantes: ["poussiere"], famille: ["poussiéreux", "dépoussiérer", "poudre"] }),
     m(3, "poils", [syn("duvet"), assoc("rasoir"), inc("casserole", "poêle", "poil", "poêl")], { variantes: ["poil"], famille: ["poilu", "épiler"] }),
-    m(4, "bruit", [syn("vacarme"), inc("jour", "nuit", "uit", undefined, "fin")], { famille: ["bruyant", "bruitage", "ébruiter"] }),
+    m(4, "bruit", [syn("vacarme"), inc("gendre", "bru", "bru", "bru")], { famille: ["bruyant", "bruitage", "ébruiter"] }),
     m(5, "sac", [syn("besace"), inc("ta", "sa", "sa")], { famille: ["sacoche", "sachet"] }),
   ]),
   e("e-412", "Rien ne sert de courir", "Sous sa {1} couverte d'{2}, elle peut vivre {3} ans, broute les {4} tombées et, chez La Fontaine, bat le {5} à la course.", "la tortue", ["tortue", "une tortue"], [

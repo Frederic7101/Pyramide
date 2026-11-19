@@ -160,7 +160,7 @@ export const LOT5B_ENIGMES: Enigme[] = [
   ]),
   e("e-546", "Jambe de bois", "Un {1} sur l'œil, un {2} au poing, il se lance à l'{3} ; il enterre son {4} sur une île ; un {5} sur l'épaule répète ses jurons.", "le pirate", ["pirate", "le flibustier", "le boucanier", "le corsaire"], [
     m(1, "bandeau", [syn("serre-tête"), assoc("borgne")], { famille: ["bande", "bander"] }),
-    m(2, "sabre", [assoc("épée", "voisin"), assoc("laser")], { famille: ["sabrer"] }),
+    m(2, "sabre", [assoc("épée", "voisin"), inc("ta", "sa", "sa", "sa")], { famille: ["sabrer"] }),
     m(3, "abordage", [syn("assaut"), inc("Caïn", "Abel", "ab", "ab")], { famille: ["bord", "aborder", "abord", "border"] }),
     m(4, "butin", [syn("magot"), inc("avala", "bu", "bu")]),
     m(5, "perroquet", [assoc("ara", "exemple"), inc("guerre", "paix", "pé", "paix")]),

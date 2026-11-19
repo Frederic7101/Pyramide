@@ -37,7 +37,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(2, "voie", [syn("chemin"), inc("tessiture", "voix", "voi", "voix")], { famille: ["voyage", "voirie"] }),
     m(3, "wagon", [syn("voiture"), assoc("compartiment"), inc("taureau", "vache", "wa", "va")]),
     m(4, "contrôleur", [syn("inspecteur"), assoc("amende"), inc("pour", "contre", "contr")], { variantes: ["controleur", "contrôleuse"], famille: ["contrôle", "contrôler"] }),
-    m(5, "billets", [syn("tickets"), assoc("banque")], { variantes: ["billet"], famille: ["billetterie"] }),
+    m(5, "billets", [syn("tickets"), inc("Clinton", "Bill", "bi", "bill")], { variantes: ["billet"], famille: ["billetterie"] }),
   ]),
   e("e-429", "Le jeu des Provençaux", "Sur la place du village, on lance le {1}, puis les {2} ; on choisit de {3} ou de {4} ; la partie se termine à l'heure de l'{5}.", "la pétanque", ["pétanque", "petanque"], [
     m(1, "cochonnet", [syn("bouchon"), inc("poule", "coq", "co")]),
@@ -176,7 +176,7 @@ export const LOT4B_ENIGMES: Enigme[] = [
     m(1, "cloche", [assoc("carillon", "voisin"), assoc("Pâques"), inc("Soissons", "Clovis", "clo", "clo")], { famille: ["clocher", "clochette"] }),
     m(2, "cour", [assoc("jardin", "paire"), inc("long", "court", "cour")], { famille: ["courtisan", "courtois"] }),
     m(3, "marelle", [assoc("élastique", "voisin"), assoc("craie"), inc("époux", "mari", "mar")]),
-    m(4, "billes", [assoc("osselets", "voisin"), inc("garçon", "fille", "illes", "ille", "fin")], { variantes: ["bille"] }),
+    m(4, "billes", [assoc("osselets", "voisin"), inc("Clinton", "Bill", "bi", "bill")], { variantes: ["bille"] }),
     m(5, "préau", [syn("abri"), assoc("école"), inc("prairie", "pré", "pré")], { variantes: ["preau"] }),
   ]),
   e("e-449", "Une coupe, s'il vous plaît", "Après le {1}, il sort ses {2} et son {3} ; il égalise la {4} et dégage la {5}.", "le coiffeur", ["coiffeur", "la coiffeuse", "coiffeuse", "un coiffeur"], [

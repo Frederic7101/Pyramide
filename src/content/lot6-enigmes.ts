@@ -171,7 +171,7 @@ export const LOT6_ENIGMES: Enigme[] = [
     m(2, "voix", [assoc("soprano", "exemple"), assoc("tessiture", "voisin")], { famille: ["vocal", "vocaliser", "voyelle"] }),
     m(3, "imitation", [syn("reproduction"), inc("Brabançonne", "hymne", "im", "hym")], { famille: ["imiter", "imitateur", "inimitable"] }),
     m(4, "contrepoint", [assoc("polyphonie", "voisin"), inc("pour", "contre", "contre")], { famille: ["point", "pointer", "contre", "ponctuer"] }),
-    m(5, "maître", [syn("virtuose"), inc("avril", "mai", "maî", "mai")], { variantes: ["maitre"], famille: ["maîtrise", "maîtresse", "maîtriser"] }),
+    m(5, "maître", [syn("virtuose"), inc("Ornicar", "mais", "maî", "mais")], { variantes: ["maitre"], famille: ["maîtrise", "maîtresse", "maîtriser"] }),
   ]),
   e("e-373", "La reine de Carie", "Artémise, {1} inconsolable, fit bâtir pour son époux un tombeau {2} ; orné de {3} et de frises, il abritait ses {4} ; il compte parmi les sept {5} du monde.", "le mausolée", ["mausolée", "mausolee"], [
     m(1, "veuve", [syn("douairière"), assoc("Clicquot")], { famille: ["veuf", "veuvage"] }),

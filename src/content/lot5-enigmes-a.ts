@@ -154,7 +154,7 @@ export const LOT5A_ENIGMES: Enigme[] = [
     m(1, "diligence", [syn("zèle"), inc("neuf", "dix", "di", "dix")], { famille: ["diligent", "diligenter"] }),
     m(2, "shérif", [assoc("marshal", "voisin"), assoc("étoile")], { variantes: ["sherif"] }),
     m(3, "flèches", [assoc("arc", "paire"), assoc("Cupidon")], { variantes: ["flèche", "fleches"], famille: ["fléchette", "fléché"] }),
-    m(4, "duel", [syn("affrontement"), assoc("témoins")], { famille: ["duelliste"] }),
+    m(4, "duel", [syn("affrontement"), inc("Dupont", "Dupond", "du", "du")], { famille: ["duelliste"] }),
     m(5, "revolver", [syn("pistolet"), inc("do", "ré", "ré")]),
   ]),
   e("e-521", "Avant le parlant", "Pas de {1} : des {2} s'affichent entre les plans ; un {3} accompagne l'image ; Chaplin y triomphe en {4} ; l'arrivée du son le rendit {5}.", "le film muet", ["film muet", "le cinéma muet", "cinéma muet", "le muet"], [

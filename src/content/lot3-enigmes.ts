@@ -327,7 +327,7 @@ export const LOT3_ENIGMES: Enigme[] = [
     m(5, "cicatriser", [syn("refermer"), assoc("plaie"), inc("fourmi", "cigale", "ci")], { famille: ["cicatrice"] }),
   ]),
   e("e-345", "Énigme de Thèbes", "Ce {1} à tête de femme posait une {2} aux voyageurs ; quiconque échouait était {3} ; le fils de Laïos en trouva la {4}, et le monstre se jeta dans un {5}.", "le sphinx", ["sphinx", "la sphinge"], [
-    m(1, "lion", [assoc("tigre", "voisin"), assoc("crinière")], { famille: ["lionne", "lionceau", "léonin"] }),
+    m(1, "lion", [assoc("tigre", "voisin"), inc("matelas", "lit", "li", "lit")], { famille: ["lionne", "lionceau", "léonin"] }),
     m(2, "devinette", [syn("charade"), assoc("rébus")], { famille: ["deviner", "devin"] }),
     m(3, "dévoré", [syn("englouti"), inc("cube", "dé", "dé")], { variantes: ["dévorée", "devore"], famille: ["dévorer", "vorace", "carnivore"] }),
     m(4, "clé", [syn("réponse"), assoc("serrure")], { variantes: ["clef", "cle"], famille: ["clavier", "clavicule"] }),

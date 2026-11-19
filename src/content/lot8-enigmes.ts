@@ -65,7 +65,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
   ]),
   moyen("e-581", "Voie 3, départ imminent", "Au {1}, on achète son {2} ; le {3} siffle ; le {4} s'ébranle ; dans le {5}, chacun cherche sa place.", "la gare", ["gare", "une gare"], [
     m(1, "guichet", [syn("comptoir"), inc("houx", "gui", "gui")], { famille: ["guichetier"] }),
-    m(2, "billet", [syn("ticket"), assoc("aller-retour")], { famille: ["billetterie"] }),
+    m(2, "billet", [syn("ticket"), inc("Clinton", "Bill", "bi", "bill")], { famille: ["billetterie"] }),
     m(3, "contrôleur", [syn("inspecteur"), inc("pour", "contre", "contr", "contre")], { variantes: ["controleur"], famille: ["contrôler", "contrôle"] }),
     m(4, "train", [syn("convoi"), assoc("TGV", "marque")]),
     m(5, "wagon", [assoc("locomotive", "voisin"), inc("vient", "va", "wa", "va")], { famille: ["wagonnet"] }),
@@ -148,7 +148,7 @@ export const LOT8_ENIGMES_MOYEN: Enigme[] = [
     m(5, "règle", [syn("loi"), inc("manta", "raie", "rè", "raie")], { variantes: ["regle"], famille: ["régler", "règlement", "régulier"] }),
   ]),
   moyen("e-593", "Gueules noires", "Il descend au fond du {1} ; sa {2} éclaire la {3} ; il abat le {4} au pic et redoute le {5}.", "le mineur", ["mineur", "la mine", "mine"], [
-    m(1, "puits", [assoc("seau", "voisin"), assoc("pétrole")]),
+    m(1, "puits", [assoc("seau", "voisin"), inc("voulu", "pu", "pu", "pu")]),
     m(2, "lampe", [syn("lanterne"), inc("rapide", "lent", "lam", "lent")], { famille: ["lampadaire", "lampion"] }),
     m(3, "galerie", [syn("souterrain"), inc("courtois", "galant", "gal")], { famille: ["galeriste"] }),
     m(4, "charbon", [syn("houille"), inc("tank", "char", "char")], { famille: ["charbonnier", "charbonnage"] }),
@@ -348,7 +348,7 @@ export const LOT8_ENIGMES_DIFFICILE: Enigme[] = [
   ]),
   difficile("e-471", "Picsou et Harpagon", "Il amasse l'{1}, convoite les {2} d'autrui ; son {3} n'a pas de {4} ; il vendrait son {5} pour un sou. Quel est ce vice ?", "la cupidité", ["cupidité", "cupidite", "le cupide", "cupide"], [
     m(1, "or", [syn("métal"), inc("argent", "or", "or")], { famille: ["doré", "dorure", "dorer"] }),
-    m(2, "biens", [syn("possessions"), assoc("immobiliers")], { variantes: ["bien"] }),
+    m(2, "biens", [syn("possessions"), inc("Clinton", "Bill", "bi", "bill")], { variantes: ["bien"] }),
     m(3, "appétit", [syn("faim"), assoc("ogre")], { variantes: ["appetit"], famille: ["appétissant"] }),
     m(4, "fin", [syn("terme"), inc("début", "fin", "fin")], { famille: ["final", "finir", "finale"] }),
     m(5, "âme", [syn("esprit"), inc("corps", "âme", "âme")], { variantes: ["ame"] }),
