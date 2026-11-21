@@ -58,7 +58,7 @@ describe("consigne", () => {
   it("insiste sur l'incitation en dernière brique et sur la différence mot / solution", async () => {
     const { SYSTEME } = await import("./syno");
     expect(SYSTEME).toContain("INCITATION");
-    expect(SYSTEME).toContain("JAMAIS la solution de l'énigme");
+    expect(SYSTEME).toContain("N'écarte donc JAMAIS un candidat parce qu'il ressemble au thème du titre");
     expect(SYSTEME).toContain("jamais par un des mots manquants");
   });
 });
