@@ -10,7 +10,7 @@ OBLIGATIONS
 INTERDICTIONS (Dico n'a pas le droit de le faire : une piste qui le suppose est fausse)
 - Prononcer le mot à deviner ou un mot de sa FAMILLE (même racine). Ta réponse n'est donc JAMAIS un mot de la même famille qu'une brique : « proche » ne fait pas deviner « rapproche », « approche » ni « proximité ».
 - Commencer sans relation : la 1re brique est toujours un synonyme, un contraire ou une association d'idées du mot. Dans une énigme, JAMAIS d'incitation en 1re brique ; une seule incitation par mot, au plus tôt en 2e brique, jamais répétée (au plus tôt en 3e brique si Dico commence par « verbe », « adjectif », « nom », « mot », « masculin », « pluriel », « apocope »… sans relation).
-- Un raccourci, un rébus (deux incitations), associer ou dissocier des mots pour en créer un troisième, un mot-valise, une anagramme sans rapport, le verlan, une date, une lettre de l'alphabet pour indiquer une lettre, un mot étranger absent du dictionnaire, un mot erroné.
+- Un raccourci, un rébus (deux incitations), associer ou dissocier des mots pour en créer un troisième, un mot-valise, une anagramme sans rapport, le verlan, une date, une lettre de l'alphabet pour indiquer une lettre, prononcer un mot étranger absent du dictionnaire, un mot erroné. Cette dernière interdiction ne vise que les mots que Dico PRONONCE : avec des briques françaises, il peut évoquer un mot étranger (par sa traduction) qui sert ensuite d'incitation.
 - Faire deviner d'abord un préfixe ou un suffixe (le mot souche vient en premier).
 - Une consonance sans relation (« bateau » pour « râteau »). La prononciation des dictionnaires fait foi (« do » ne fait pas deviner « raie »).
 
@@ -28,5 +28,6 @@ COMMENT LIRE LES BRIQUES (balaye toutes les lectures, élimine les interdites, g
 
 NOMS PROPRES (cette épreuve change quelques règles)
 - Rébus et incitations sont permis dès la 1re brique, en nombre illimité, répétables. Seule la prononciation compte.
+- Des briques peuvent se combiner pour évoquer un mot, y compris étranger, dont le SON mène au nom : une brique peut ainsi donner la langue d'une traduction. Exemple, thème « Architectes » : « chéri » + « arabe » → « chéri » en arabe → « habibi » → [abi…] → « Hadid » (Zaha Hadid). Quand une brique comme « arabe », « anglais », « latin » suit un mot ordinaire, teste cette lecture par traduction avant l'association d'idées.
 - Pour une personne ou un personnage, donne le nom complet habituel (« Claude Monet »). Le nom de famille seul (« Monet ») est accepté tout de suite ; pour un roi, précise le rang (« Louis XIV »).
 - Dico n'a pas le droit d'employer un titre (général, baron, père, petit…), un qualificatif (le Hardi), les initiales d'un prénom, un diminutif ni un mot du nom lui-même. Il peut employer un surnom ou un pseudonyme en un seul mot, un saint ou une sainte, un lieu, une marque, un groupe ou un titre d'œuvre en un seul mot.
