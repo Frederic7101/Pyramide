@@ -56,6 +56,12 @@ describe("Syno et arbitre via Claude Code", () => {
     expect(lanceur.appels[0].entree).toContain("blabla");
   });
 
+  it("Syno renvoie aussi son raisonnement quand il en donne un", async () => {
+    const lanceur = lanceurOk({ is_error: false, result: "", structured_output: { reponse: "Jean Nouvel", raisonnement: " « arabe » : Institut du monde arabe. " } });
+    const r = await devinerSynoCli({ type: "nom", theme: "Architectes", briques: ["chéri", "arabe"], reponsesFausses: [] }, lanceur);
+    expect(r).toEqual({ reponse: "Jean Nouvel", raisonnement: "« arabe » : Institut du monde arabe." });
+  });
+
   it("l'arbitre juge la dernière brique", async () => {
     const lanceur = lanceurOk({ is_error: false, result: "", structured_output: { valide: false, certain: true, motif: "racine", regle: "4.3.3", explication: "Même racine." } });
     const v = await arbitrerCli({ type: "mot", motADeviner: "seul", briques: ["isolé"] }, lanceur);

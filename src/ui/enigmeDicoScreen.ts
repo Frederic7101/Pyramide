@@ -38,6 +38,10 @@ export function montrerEnigmeDico(
 ): void {
   let etat: EtatEnigmeDico = creerEnigmeDico(enigme);
   let message = "";
+  /** Raisonnements de Syno, par mot et par rang de proposition (« mot:k »). */
+  const raisonnements = new Map<string, string>();
+  const pourquoi = (index: number, k: number): HTMLElement | string => { const r = raisonnements.get(`${index}:${k}`); return r ? el("p", { class: "qui raisonnement" }, `Raisonnement de Syno : ${r}`) : ""; };
+  const avecRaisonnement = (r?: string): string => (r ? ` Raisonnement de Syno : ${r}` : "");
   let enAttente = false;
   /** Brique en attente de la décision du joueur, après un doute de l'arbitre de niveau 1. */
   let enDecision: { brique: string; analyse: AnalyseNiveau1 } | null = null;
@@ -115,12 +119,13 @@ export function montrerEnigmeDico(
     contestable = null;
     void avecSyno(async () => {
       const briques = [...mot.briques, brique];
-      const { reponse, verdict } = await jouerCoup(
+      const { reponse, raisonnement, verdict } = await jouerCoup(
         { type: "mot", ...contexteSyno(), briques, reponsesFausses: mot.reponsesSyno },
         avecIA ? { type: "mot", motADeviner: attendu.reponse, variantes: attendu.variantes, famille: attendu.famille, briques } : undefined,
       );
       const etatAvant = etat;
       const index = etat.motIndex;
+      if (raisonnement) raisonnements.set(`${index}:${mot.reponsesSyno.length}`, raisonnement);
       if (refuse(verdict)) {
         const signalementId = journaliserRefus(journal, verdict, { contenuId: enigme.id, versionContenu: enigme.version ?? "non-versionne", rangMot: attendu.rang, motADeviner: attendu.reponse, briques });
         onJournal();
@@ -134,7 +139,7 @@ export function montrerEnigmeDico(
       message =
         (statut === "trouve" ? `Syno : « ${reponse} ». Trouvé !` :
         statut === "perdu" ? `Syno : « ${reponse} ». Mise épuisée, mot non trouvé.` :
-        `Syno : « ${reponse} ». Ce n'est pas ça : brique suivante.`) + (verdict === undefined ? noteNiveau1(analyse) : noteArbitre(verdict));
+        `Syno : « ${reponse} ». Ce n'est pas ça : brique suivante.`) + (verdict === undefined ? noteNiveau1(analyse) : noteArbitre(verdict)) + avecRaisonnement(raisonnement);
     });
   }
 
@@ -189,9 +194,10 @@ export function montrerEnigmeDico(
       );
     }
 
-    const historique = mot.briques.map((b, k) =>
+    const historique = mot.briques.flatMap((b, k) => [
       el("div", { class: "indice" }, el("span", {}, el("span", { class: "qui" }, `Brique ${k + 1} `), el("b", {}, b)), el("span", { class: "qui" }, `Syno : « ${mot.reponsesSyno[k]} » ✗`)),
-    );
+      pourquoi(etat.motIndex, k),
+    ]);
     const champ = el("input", { type: "text", placeholder: "Votre brique (une proposition)...", autocomplete: "off", "aria-label": "Votre brique", ...(enAttente ? { disabled: true } : {}) });
     const formulaire = el(
       "form",
@@ -253,9 +259,9 @@ export function montrerEnigmeDico(
           ...(enAttente ? { disabled: true } : {}),
           onclick: () =>
             void avecSyno(async () => {
-              const reponse = await demanderSyno({ type: "solution", titre: enigme.titre, briques: [], reponsesFausses: [...etat.essaisSolution], texte: texteEnigmeDico(etat) });
+              const { reponse, raisonnement } = await demanderSyno({ type: "solution", titre: enigme.titre, briques: [], reponsesFausses: [...etat.essaisSolution], texte: texteEnigmeDico(etat) });
               etat = proposerSolutionDico(etat, reponse);
-              message = etat.solutionTrouvee ? `Syno : « ${reponse} ». Solution trouvée !` : `Syno : « ${reponse} ». Ce n'est pas la solution.`;
+              message = (etat.solutionTrouvee ? `Syno : « ${reponse} ». Solution trouvée !` : `Syno : « ${reponse} ». Ce n'est pas la solution.`) + avecRaisonnement(raisonnement);
             }),
         },
         enAttente ? "Syno réfléchit…" : `Demander la solution à Syno (essai ${etat.essaisSolution.length + 1} sur ${ESSAIS_SOLUTION})`,

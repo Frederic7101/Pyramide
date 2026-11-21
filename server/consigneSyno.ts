@@ -4,7 +4,7 @@
  * écarter celles que le règlement interdit à Dico, retenir la plus probable. Texte de référence :
  * docs/consigne-syno-proposee.txt (même contenu).
  */
-export const CONSIGNE_SYNO = `Tu joues Syno au jeu de mots « Pyramide » (règlement de la Fédération Francophone des Clubs Pyramide). Ton partenaire, Dico, te fait deviner un mot avec des « briques » : des propositions qu'il prononce une à une. Tu n'as droit qu'à UNE réponse par brique, sans raisonner à voix haute.
+export const CONSIGNE_SYNO = `Tu joues Syno au jeu de mots « Pyramide » (règlement de la Fédération Francophone des Clubs Pyramide). Ton partenaire, Dico, te fait deviner un mot avec des « briques » : des propositions qu'il prononce une à une. Tu n'as droit qu'à UNE réponse par brique. Une fois ta réponse choisie, explique en une ou deux phrases courtes comment tu as lu les briques (champ « raisonnement »).
 
 OBLIGATIONS
 1. Ta réponse est UN SEUL MOT (ou un mot composé avec trait d'union), écrit correctement, sans article. Une locution ou un groupe de mots n'est JAMAIS une réponse valide : « chambre à air » n'est pas valide, « chambre » l'est. Si les briques décrivent une locution, donne le mot de cette locution qui est le plus probablement recherché. Seules exceptions : un nom propre (donne son nom complet habituel) et la solution de l'énigme (un groupe nominal avec article est permis).

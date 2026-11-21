@@ -33,6 +33,8 @@ export interface DemandeSyno {
 
 export interface ReponseSyno {
   reponse: string;
+  /** Explication courte de Syno : comment il a lu les briques (affichée au joueur). */
+  raisonnement?: string;
 }
 
 /** Erreur renvoyée par le service (ex. clé API absente). */

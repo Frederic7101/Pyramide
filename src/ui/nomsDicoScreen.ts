@@ -31,6 +31,10 @@ export function montrerNomsDico(
 ): void {
   let etat: EtatNomsDico = creerNomsDico(liste);
   let message = "";
+  /** Raisonnements de Syno, par nom et par rang de proposition (« nom:k »). */
+  const raisonnements = new Map<string, string>();
+  const noterRaisonnement = (index: number, k: number, r?: string): void => { if (r) raisonnements.set(`${index}:${k}`, r); };
+  const pourquoi = (index: number, k: number): HTMLElement | string => { const r = raisonnements.get(`${index}:${k}`); return r ? el("p", { class: "qui raisonnement" }, `Raisonnement de Syno : ${r}`) : ""; };
   let enAttente = false;
   /** Dernier refus de l'arbitre, que le joueur peut contester tant qu'il n'a pas rejoué. */
   let contestable: { etatAvant: EtatNomsDico; brique: string; reponse: string; signalementId: string } | null = null;
@@ -53,12 +57,13 @@ export function montrerNomsDico(
     contestable = null;
     void avecSyno(async () => {
       const briques = [...nom.briques, brique];
-      const { reponse, verdict } = await jouerCoup(
+      const { reponse, raisonnement, verdict } = await jouerCoup(
         { type: "nom", theme: liste.theme, ...contexteSyno(), briques, reponsesFausses: nom.reponsesSyno },
         avecIA ? { type: "nom", motADeviner: attendu.reponse, variantes: (attendu.variantes ?? []).filter((v) => !(attendu.surnoms ?? []).includes(v)), surnoms: attendu.surnoms, theme: liste.theme, briques } : undefined,
       );
       const etatAvant = etat;
       const index = etat.nomIndex;
+      noterRaisonnement(index, nom.reponsesSyno.length, raisonnement);
       if (refuse(verdict)) {
         const signalementId = journaliserRefus(journal, verdict, { contenuId: liste.id, versionContenu: liste.version ?? "non-versionne", rangMot: attendu.rang, motADeviner: attendu.reponse, briques });
         onJournal();
@@ -75,6 +80,7 @@ export function montrerNomsDico(
         peutCompleter(etat) ? `Syno : « ${reponse} ». Réponse incomplète : vous pouvez dire « Complétez ».` :
         `Syno : « ${reponse} ». Ce n'est pas ça : brique suivante.`;
       message += verdict === undefined ? noteNiveau1(analyse) : noteArbitre(verdict);
+      if (raisonnement) message += ` Raisonnement de Syno : ${raisonnement}`;
     });
   }
 
@@ -127,10 +133,11 @@ export function montrerNomsDico(
     const attendu = liste.noms[etat.nomIndex];
     const completer = peutCompleter(etat);
     const briquesEpuisees = nom.briques.length >= BRIQUES_MAX_NOM_PROPRE;
-    const historique = nom.briques.map((b, k) =>
+    const historique = nom.briques.flatMap((b, k) => [
       el("div", { class: "indice" }, el("span", {}, el("span", { class: "qui" }, `Brique ${k + 1} `), el("b", {}, b)), el("span", { class: "qui" }, `Syno : « ${nom.reponsesSyno[k]} » ✗`)),
-    );
-    const autresReponses = nom.reponsesSyno.slice(nom.briques.length).map((r) => el("p", { class: "qui" }, `Après « Complétez », Syno : « ${r} » ✗`));
+      pourquoi(etat.nomIndex, k),
+    ]);
+    const autresReponses = nom.reponsesSyno.slice(nom.briques.length).flatMap((r, j) => [el("p", { class: "qui" }, `Après « Complétez », Syno : « ${r} » ✗`), pourquoi(etat.nomIndex, nom.briques.length + j)]);
 
     const champ = el("input", { type: "text", placeholder: "Votre brique (rébus et incitations permis)...", autocomplete: "off", "aria-label": "Votre brique", ...(enAttente || briquesEpuisees ? { disabled: true } : {}) });
     const formulaire = el(
@@ -191,10 +198,11 @@ export function montrerNomsDico(
                 type: "button",
                 onclick: () =>
                   void avecSyno(async () => {
-                    const reponse = await demanderSyno({ type: "nom", theme: liste.theme, ...contexteSyno(), briques: nom.briques, reponsesFausses: nom.reponsesSyno, completer: true });
+                    const { reponse, raisonnement } = await demanderSyno({ type: "nom", theme: liste.theme, ...contexteSyno(), briques: nom.briques, reponsesFausses: nom.reponsesSyno, completer: true });
                     const index = etat.nomIndex;
+                    noterRaisonnement(index, nom.reponsesSyno.length, raisonnement);
                     etat = completerNom(etat, reponse);
-                    message = etat.noms[index].statut === "trouve" ? `Syno : « ${reponse} ». Trouvé !` : `Syno : « ${reponse} ». Toujours pas.`;
+                    message = (etat.noms[index].statut === "trouve" ? `Syno : « ${reponse} ». Trouvé !` : `Syno : « ${reponse} ». Toujours pas.`) + (raisonnement ? ` Raisonnement de Syno : ${raisonnement}` : "");
                   }),
               },
               "Complétez",

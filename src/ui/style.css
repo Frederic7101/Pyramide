@@ -72,3 +72,6 @@ td.ko { color: var(--ko); }
 td.ok { color: var(--ok); font-weight: 700; }
 tr.moi td { color: var(--or); font-weight: 700; }
 label.case { display: flex; align-items: center; gap: 8px; margin: 0; color: var(--texte); font-size: 15px; cursor: pointer; }
+
+/* Raisonnement de Syno, sous chaque proposition (mode Dico). */
+.raisonnement { margin: -2px 0 6px 12px; font-style: italic; }

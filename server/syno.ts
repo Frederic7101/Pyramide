@@ -16,8 +16,9 @@ export const SCHEMA = {
   type: "object",
   properties: {
     reponse: { type: "string", description: "La proposition de Syno : un seul mot ou nom, sans article ni explication." },
+    raisonnement: { type: "string", description: "Une ou deux phrases courtes : comment Syno a lu chaque brique (sens, incitation, rébus) pour arriver à sa réponse." },
   },
-  required: ["reponse"],
+  required: ["reponse", "raisonnement"],
   additionalProperties: false,
 } as const;
 
@@ -62,6 +63,12 @@ export async function avecGardeFamille(demande: DemandeSyno, deviner: (d: Demand
   return reponse;
 }
 
+/** Réponse nettoyée ; le raisonnement est facultatif (anciens modèles, réponses de repli). */
+function lireReponse(d: ReponseSyno): ReponseSyno {
+  const raisonnement = typeof d.raisonnement === "string" && d.raisonnement.trim() ? d.raisonnement.trim() : undefined;
+  return raisonnement ? { reponse: d.reponse.trim(), raisonnement } : { reponse: d.reponse.trim() };
+}
+
 /** Erreur de configuration (clé API absente), à signaler clairement au joueur. */
 export class ConfigurationSynoError extends Error {}
 
@@ -89,7 +96,7 @@ export async function devinerSyno(client: Anthropic, demande: DemandeSyno): Prom
   if (typeof donnees !== "object" || donnees === null || typeof (donnees as ReponseSyno).reponse !== "string") {
     throw new Error("Réponse de Syno mal formée.");
   }
-  return { reponse: (donnees as ReponseSyno).reponse.trim() };
+  return lireReponse(donnees as ReponseSyno);
 }
 
 /** Modèle du mode sans clé (Claude Code). Nom complet : l'alias « sonnet » désignait encore Sonnet 4.6 dans la CLI testée. */
@@ -101,5 +108,5 @@ export async function devinerSynoCli(demande: DemandeSyno, lanceur?: Lanceur): P
   if (typeof donnees !== "object" || donnees === null || typeof (donnees as ReponseSyno).reponse !== "string") {
     throw new Error("Réponse de Syno mal formée.");
   }
-  return { reponse: (donnees as ReponseSyno).reponse.trim() };
+  return lireReponse(donnees as ReponseSyno);
 }

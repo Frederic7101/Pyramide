@@ -21,6 +21,8 @@ export async function demanderArbitre(demande: DemandeArbitre): Promise<VerdictA
 
 export interface Coup {
   reponse: string;
+  /** Explication de Syno, s'il en a donné une. */
+  raisonnement?: string;
   /** Verdict de l'arbitre IA ; null s'il n'a pas pu se prononcer ; undefined s'il n'a pas été demandé. */
   verdict?: VerdictArbitre | null;
 }
@@ -31,9 +33,9 @@ export interface Coup {
  * l'arbitre seul ne bloque pas le jeu.
  */
 export async function jouerCoup(syno: DemandeSyno, arbitre?: DemandeArbitre): Promise<Coup> {
-  if (!arbitre) return { reponse: await demanderSyno(syno) };
-  const [verdict, reponse] = await Promise.all([demanderArbitre(arbitre).catch(() => null), demanderSyno(syno)]);
-  return { reponse, verdict };
+  if (!arbitre) return { ...(await demanderSyno(syno)) };
+  const [verdict, syn] = await Promise.all([demanderArbitre(arbitre).catch(() => null), demanderSyno(syno)]);
+  return { ...syn, verdict };
 }
 
 /** Le verdict refuse-t-il la brique ? Seulement s'il est certain : le doute profite au joueur (art. 4). */
